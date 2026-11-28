@@ -202,12 +202,46 @@ def main() -> int:
         release_lock()
 
 
+def _key_rates_snapshot(d: dict | None) -> dict | None:
+    """The portal's key-rates set, taken from the `dbie_getPublicationDataImpala` response.
+
+    This is the strip the portal's own home page renders (`body.result`, one row per setting with its
+    own `timeDate`). It used to be a hand-saved copy in raw/key_rates.json that NOTHING refreshed:
+    the daily job re-fetched this very same payload and then read the October file, so the USD/INR
+    tile shipped a six-week-old rate and `usdinr_cross_feed` eventually failed the build once the
+    rupee had moved more than its 1% cross-date band away from the frozen number.
+
+    Returns None (caller keeps the previous file) unless the payload actually carries the rows the
+    dashboard reads - a truncated or renamed response must not overwrite a good snapshot.
+    """
+    rows = ((d or {}).get("body") or {}).get("result")
+    if not isinstance(rows, list):
+        return None
+    named = {(r.get("name") or "").replace("\xa0", " ").strip() for r in rows if isinstance(r, dict)}
+    required = {"Policy Repo Rate", "Cash Reserve Ratio", "Statutory Liquidity Ratio",
+                "CPI Inflation", "Exchange Rate"}
+    missing = required - named
+    if missing:
+        log.error("[ERROR] [KeyRates] the key-rates payload is missing %s - keeping the previous "
+                  "raw/key_rates.json", sorted(missing))
+        return None
+    fx = next((r for r in rows if (r.get("name") or "").replace("\xa0", " ").strip() == "Exchange Rate"), None)
+    if not fx or not fx.get("rate") or not fx.get("timeDate"):
+        log.error("[ERROR] [KeyRates] the key-rates payload has no usable Exchange Rate - keeping "
+                  "the previous raw/key_rates.json")
+        return None
+    log.info("[INFO] [KeyRates] %s rows; Exchange Rate %.4f dated %s",
+             len(rows), float(fx["rate"]), ist_date(fx["timeDate"]))
+    return {"header": (d or {}).get("header"), "body": {"result": rows}}
+
+
 def _main_locked() -> int:
     c = DBieClient()
     c.warm_up()
     c.mint()
     summary = {}
     payloads: dict[str, dict] = {}
+    aux: dict[str, dict] = {}     # non-report endpoints, buffered until the completeness gate passes
 
     for rid, why in WANT.items():
         try:
@@ -241,6 +275,7 @@ def _main_locked() -> int:
         try:
             d = c.call(name, {"body": {}})
             (RAW / f"{name}.json").write_text(json.dumps(d, ensure_ascii=False))
+            aux[name] = d
             log.info("[INFO] [Fetch] %s ok", name)
         except Exception:
             log.error("[ERROR] [Fetch] %s failed:\n%s", name, traceback.format_exc())
@@ -282,6 +317,15 @@ def _main_locked() -> int:
     # mid-write can never leave a truncated report beside this week's other tables.
     for rid, payload in payloads.items():
         _atomic_write(RAW / f"report_{rid}.json", json.dumps(payload, ensure_ascii=False))
+    # The key-rates snapshot is derived from the payload fetched a few lines above, so the tile, the
+    # cross-feed checks and the portal's own home page all quote the same observation. Written after
+    # the gate: a rejected fetch must not leave a fresh FX rate beside last week's WSS table.
+    snap = _key_rates_snapshot(aux.get("dbie_getPublicationDataImpala"))
+    if snap:
+        _atomic_write(RAW / "key_rates.json", json.dumps(snap, ensure_ascii=False))
+    else:
+        log.warning("[WARN] [KeyRates] no fresh key-rates snapshot this run - raw/key_rates.json "
+                    "keeps its previous value and usdinr_cross_feed will report it as stale")
     log.info("[INFO] [Gate] all %s reports complete (partial-by-nature: %s); wrote %s table(s) to raw/",
              len(summary), sorted(KNOWN_PARTIAL), len(payloads))
     return 0

@@ -225,9 +225,17 @@ def chk_slr_cross():
 
 
 def chk_usdinr_cross():
-    """The two feeds are different observation dates (weekly row vs daily FBIL), so equality is
-    only asserted when the dates actually match; otherwise the difference is reported, not failed."""
+    """The two feeds carry different observation dates (weekly row vs daily FBIL), so equality is
+    only asserted when the dates actually match; otherwise a 1% band over the gap is reported.
+
+    A third failure mode is checked first: a daily rate that lags the weekly row by more than
+    STALE_AFTER_DAYS is not "a disagreement between feeds", it is a snapshot nobody refreshed. That
+    case used to surface as a bare 2%-off mismatch, which reads like a data error; it is really the
+    raw/key_rates.json file having gone six weeks without an update. The two are reported apart so
+    the failure names its own cause.
+    """
     import datetime as dt
+    STALE_AFTER_DAYS = 10      # a Mumbai business-day feed should never lag the weekly row by more
     kr = _key_rates().get("Exchange Rate")
     if not kr:
         return False, float("nan"), "key-rates snapshot has no Exchange Rate"
@@ -236,6 +244,11 @@ def chk_usdinr_cross():
     kr_date = dt.datetime.fromtimestamp(kr["timeDate"] / 1000,
                                         dt.timezone(dt.timedelta(hours=5, minutes=30))).strftime("%Y-%m-%d")
     wss_date = str(r[0])[:10]
+    lag = (dt.date.fromisoformat(wss_date) - dt.date.fromisoformat(kr_date)).days
+    if lag > STALE_AFTER_DAYS:
+        return False, float("nan"), (
+            f"key-rates snapshot is STALE: its daily FX rate is dated {kr_date}, {lag} days behind the "
+            f"weekly row ({wss_date}) - raw/key_rates.json is not being refreshed by the fetch")
     if kr_date != wss_date:
         diff = abs(float(kr["rate"]) - (wss or 0)) / (wss or 1) * 100
         if diff <= 1.0:

@@ -98,7 +98,14 @@ verification gate, so a genuine derivation error cannot hide behind "rounding".
 
 The same principle applies to freshness: the weekly table's INR–US$ row lags up to a week, while the
 portal's key-rates set carries the daily FBIL rate, so the daily rate is appended to that series and the
-tile shows 95.07 for 15 Oct rather than the weekly 96.61 for 9 Oct.
+tile shows the newest daily rate (92.91 for 27 Nov) rather than the week-old 92.97 for 20 Nov.
+
+That key-rates set is **re-derived on every fetch** from the `dbie_getPublicationDataImpala` response
+(`fetch_series.py` → `raw/key_rates.json`). It used to be a hand-saved copy that nothing refreshed, which
+is how the tile came to publish a 15 Oct rate in late November and how `usdinr_cross_feed` began failing:
+the cross-feed band is 1% and the rupee had moved 2.2% away from the frozen number. The check now
+separates the two failure modes — a snapshot lagging the weekly row by more than 10 days is reported as
+STALE (the file is not being refreshed), a fresh pair on different dates is compared inside the 1% band.
 
 ### Two defensible "when" dates for a policy setting
 

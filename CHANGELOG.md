@@ -4,6 +4,31 @@ All notable changes to the pipeline, dataset and dashboard.
 The dataset itself changes daily (see `api/v1/status.json` for the current as-of date); this file
 records changes to the *project*.
 
+## [1.2.1] — 2026-11-28
+
+### Fixed — the key-rates snapshot was never fetched, and the daily refresh went red over it
+
+Two consecutive daily runs (27 and 28 Nov) failed at *Verify the numbers against the RBI source tables*
+with `usdinr_cross_feed`: 92.97 (20 Nov, weekly WSS) vs 95.07 (15 Oct, key rates). The dashboard was not
+lying about the weekly table — it was publishing a six-week-old USD/INR as the *current* rate.
+
+`raw/key_rates.json` was a hand-saved copy of the portal's `dbie_getPublicationDataImpala` response taken
+in mid-October, and **no script ever refreshed it** — the daily fetch downloaded that same payload every
+morning and then read the October file for the tile, the snapshot strip and the cross-feed checks. The
+1%-over-a-date-gap band held while the rupee drifted slowly (it was at 0.92% by 13 Nov), then broke for
+good once the rate moved 2.2% away from the frozen 95.07.
+
+- `fetch_series.py` now derives `raw/key_rates.json` from the payload it already fetches, atomically and
+  only after the completeness gate passes, so the tile, the strip, the checks and the portal's home page
+  quote one observation. A response that has lost a required row (or the FX rate's value/date) leaves the
+  previous file alone rather than replacing it with something emptier.
+- `usdinr_cross_feed` reports the two failure modes apart: a snapshot lagging the weekly row by more than
+  10 days is `STALE` (the file is not being refreshed), a fresh pair on different dates is compared inside
+  the 1% band as before. The 28 Nov run failed with a bare 2%-off mismatch that read like a data error.
+- Unit tests pin the derivation (`tests/test_key_rates_snapshot.py`), including the refusals.
+
+USD/INR on the page: 95.07 (15 Oct) → 92.91 (27 Nov). 19/19 provenance checks, 25 verified indicators.
+
 ## [1.2.0] — 2026-11-11
 
 ### Added — producer prices and the IIP use-based split
