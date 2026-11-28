@@ -10,6 +10,13 @@
   "group": "Money",
   "history": [
    {
+    "change": -0.56,
+    "date": "2026-11-20",
+    "prev": 15.27,
+    "previous": 15.27,
+    "value": 14.71
+   },
+   {
     "change": 0.19,
     "date": "2026-11-13",
     "prev": 15.08,
@@ -141,13 +148,6 @@
     "prev": 12.49,
     "previous": 12.49,
     "value": 12.58
-   },
-   {
-    "change": -0.24,
-    "date": "2026-07-03",
-    "prev": 12.73,
-    "previous": 12.73,
-    "value": 12.49
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "Notes in circulation growth",
   "latest": {
-   "change": 0.19,
-   "date": "2026-11-13",
-   "value": 15.27
+   "change": -0.56,
+   "date": "2026-11-20",
+   "value": 14.71
   },
   "links": {
    "csv": "series/notes.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2022-04-15",
-    10.44
-   ],
    [
     "2022-04-22",
     10.46
@@ -1125,6 +1121,10 @@
    [
     "2026-11-13",
     15.27
+   ],
+   [
+    "2026-11-20",
+    14.71
    ]
   ],
   "release_date": null,
@@ -1132,9 +1132,9 @@
   "series": "notes_yoy",
   "source": "RBI r39",
   "stale": false,
-  "stale_days": 2,
+  "stale_days": 7,
   "status": "bad",
-  "status_reason": "15.3% - cash demand surging - outside money system",
+  "status_reason": "14.7% - cash demand surging - outside money system",
   "unit": "%"
  },
  "meta": {
@@ -1153,19 +1153,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-15",
+  "dataset_as_of": "2026-11-27",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-15",
+   "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
    "monthly": "2026-10-31",
    "quarterly": "2026-04-01",
-   "weekly": "2026-11-13"
+   "weekly": "2026-11-20"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-26T16:37:02Z",
+  "retrieved_at": "2026-11-28T16:19:39Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

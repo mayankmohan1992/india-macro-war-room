@@ -10,6 +10,13 @@
   "group": "Fiscal",
   "history": [
    {
+    "change": 560.0,
+    "date": "2026-11-20",
+    "prev": 785524.0,
+    "previous": 785524.0,
+    "value": 786084.0
+   },
+   {
     "change": 4060.0,
     "date": "2026-11-13",
     "prev": 781464.0,
@@ -141,13 +148,6 @@
     "prev": 820089.0,
     "previous": 820089.0,
     "value": 809647.0
-   },
-   {
-    "change": 21462.0,
-    "date": "2026-07-03",
-    "prev": 798627.0,
-    "previous": 798627.0,
-    "value": 820089.0
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "T-bill outstanding",
   "latest": {
-   "change": 4060.0,
-   "date": "2026-11-13",
-   "value": 785524.0
+   "change": 560.0,
+   "date": "2026-11-20",
+   "value": 786084.0
   },
   "links": {
    "csv": "series/tbill.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2021-10-29",
-    759982.0
-   ],
    [
     "2021-11-05",
     753497.0
@@ -1205,6 +1201,10 @@
    [
     "2026-11-13",
     785524.0
+   ],
+   [
+    "2026-11-20",
+    786084.0
    ]
   ],
   "release_date": null,
@@ -1212,9 +1212,9 @@
   "series": "tbill",
   "source": "RBI r2",
   "stale": false,
-  "stale_days": 2,
+  "stale_days": 7,
   "status": "watch",
-  "status_reason": "785,524 cr (-3.9% over 3m) - stable short-term borrowing",
+  "status_reason": "786,084 cr (-3.7% over 3m) - stable short-term borrowing",
   "unit": "₹ crore"
  },
  "meta": {
@@ -1233,19 +1233,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-15",
+  "dataset_as_of": "2026-11-27",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-15",
+   "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
    "monthly": "2026-10-31",
    "quarterly": "2026-04-01",
-   "weekly": "2026-11-13"
+   "weekly": "2026-11-20"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-26T16:37:02Z",
+  "retrieved_at": "2026-11-28T16:19:39Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-13",
+ "as_of": "2026-11-20",
  "tolerance_pct": 0.01,
  "summary": {
   "checks": 19,
@@ -22,7 +22,7 @@
    "description": "currency with public + demand + time + other deposits = M3",
    "status": "pass",
    "residual": 3e-06,
-   "detail": "33,768,415 vs 33,768,416"
+   "detail": "33,644,450 vs 33,644,451"
   },
   {
    "id": "m3_sources",
@@ -33,8 +33,8 @@
    ],
    "description": "net bank credit to govt + credit to commercial sector + net FX assets + govt currency liability - non-monetary liabilities = M3",
    "status": "pass",
-   "residual": 3e-06,
-   "detail": "33,768,415 vs 33,768,416"
+   "residual": 0.0,
+   "detail": "33,644,451 vs 33,644,451"
   },
   {
    "id": "m1_against_m3",
@@ -45,7 +45,7 @@
    "description": "(currency with public + demand deposits + other deposits with RBI) + time deposits = M3",
    "status": "pass",
    "residual": 3e-06,
-   "detail": "33,768,415 vs 33,768,416"
+   "detail": "33,644,450 vs 33,644,451"
   },
   {
    "id": "rm_components",
@@ -56,8 +56,8 @@
    ],
    "description": "currency in circulation + bankers' deposits + other deposits = reserve money",
    "status": "pass",
-   "residual": 0.0,
-   "detail": "5,402,423 vs 5,402,423"
+   "residual": 1.8e-05,
+   "detail": "5,462,815 vs 5,462,816"
   },
   {
    "id": "rm_sources",
@@ -67,8 +67,8 @@
    ],
    "description": "net RBI credit to govt + RBI credit to banks & commercial sector + net FX assets + govt currency liabilities - non-monetary liabilities = reserve money",
    "status": "pass",
-   "residual": 1.9e-05,
-   "detail": "5,402,422 vs 5,402,423"
+   "residual": 1.8e-05,
+   "detail": "5,462,815 vs 5,462,816"
   },
   {
    "id": "scb_food_nonfood",
@@ -138,8 +138,8 @@
    ],
    "description": "each tenor total = banks + primary dealers + state govts + others",
    "status": "pass",
-   "residual": 0.000481,
-   "detail": "91d: 222,007 vs 222,007; 182d: 207,812 vs 207,813; 364d: 355,704 vs 355,704"
+   "residual": 0.0,
+   "detail": "91d: 220,367 vs 220,367; 182d: 209,213 vs 209,213; 364d: 356,504 vs 356,504"
   },
   {
    "id": "repo_cross_feed",
@@ -182,8 +182,8 @@
    ],
    "description": "weekly WSS INR/US$ = portal daily FBIL reference rate",
    "status": "pass",
-   "residual": 0.922611,
-   "detail": "different observation dates (2026-11-13 weekly vs 2026-10-15 daily) - values 94.2000 vs 95.0691, consistent"
+   "residual": 0.060342,
+   "detail": "different observation dates (2026-11-20 weekly vs 2026-11-27 daily) - values 92.9700 vs 92.9139, consistent"
   },
   {
    "id": "cpi_published_vs_derived",

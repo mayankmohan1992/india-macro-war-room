@@ -10,6 +10,13 @@
   "group": "External",
   "history": [
    {
+    "change": -2.39,
+    "date": "2026-11-20",
+    "prev": 10.08,
+    "previous": 10.08,
+    "value": 7.69
+   },
+   {
     "change": -1.24,
     "date": "2026-11-13",
     "prev": 11.32,
@@ -141,13 +148,6 @@
     "prev": 2.77,
     "previous": 2.77,
     "value": 2.97
-   },
-   {
-    "change": 2.47,
-    "date": "2026-07-03",
-    "prev": 0.3,
-    "previous": 0.3,
-    "value": 2.77
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "RBI foreign currency assets",
   "latest": {
-   "change": -1.24,
-   "date": "2026-11-13",
-   "value": 10.08
+   "change": -2.39,
+   "date": "2026-11-20",
+   "value": 7.69
   },
   "links": {
    "csv": "series/fca.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2022-04-15",
-    1.68
-   ],
    [
     "2022-04-22",
     0.46
@@ -1125,6 +1121,10 @@
    [
     "2026-11-13",
     10.08
+   ],
+   [
+    "2026-11-20",
+    7.69
    ]
   ],
   "release_date": null,
@@ -1132,9 +1132,9 @@
   "series": "fca_yoy",
   "source": "RBI r39",
   "stale": false,
-  "stale_days": 2,
+  "stale_days": 7,
   "status": "good",
-  "status_reason": "10.1% - foreign currency assets building",
+  "status_reason": "7.7% - foreign currency assets building",
   "unit": "%"
  },
  "meta": {
@@ -1153,19 +1153,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-15",
+  "dataset_as_of": "2026-11-27",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-15",
+   "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
    "monthly": "2026-10-31",
    "quarterly": "2026-04-01",
-   "weekly": "2026-11-13"
+   "weekly": "2026-11-20"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-26T16:37:02Z",
+  "retrieved_at": "2026-11-28T16:19:39Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

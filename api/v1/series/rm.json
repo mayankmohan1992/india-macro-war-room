@@ -10,6 +10,13 @@
   "group": "Money",
   "history": [
    {
+    "change": 2.13,
+    "date": "2026-11-15",
+    "prev": 11.76,
+    "previous": 11.76,
+    "value": 13.89
+   },
+   {
     "change": 1.43,
     "date": "2026-10-31",
     "prev": 10.33,
@@ -141,13 +148,6 @@
     "prev": 3.85,
     "previous": 3.85,
     "value": 4.99
-   },
-   {
-    "change": 0.25,
-    "date": "2026-01-15",
-    "prev": 3.6,
-    "previous": 3.6,
-    "value": 3.85
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "Reserve money growth",
   "latest": {
-   "change": 1.43,
-   "date": "2026-10-31",
-   "value": 11.76
+   "change": 2.13,
+   "date": "2026-11-15",
+   "value": 13.89
   },
   "links": {
    "csv": "series/rm.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2022-07-29",
-    11.25
-   ],
    [
     "2022-08-05",
     10.58
@@ -965,6 +961,10 @@
    [
     "2026-10-31",
     11.76
+   ],
+   [
+    "2026-11-15",
+    13.89
    ]
   ],
   "release_date": null,
@@ -972,9 +972,9 @@
   "series": "rm_yoy",
   "source": "RBI r7",
   "stale": false,
-  "stale_days": 15,
+  "stale_days": 12,
   "status": "good",
-  "status_reason": "11.8% - ample base-money expansion",
+  "status_reason": "13.9% - ample base-money expansion",
   "unit": "%"
  },
  "meta": {
@@ -993,19 +993,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-15",
+  "dataset_as_of": "2026-11-27",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-15",
+   "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
    "monthly": "2026-10-31",
    "quarterly": "2026-04-01",
-   "weekly": "2026-11-13"
+   "weekly": "2026-11-20"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-26T16:37:02Z",
+  "retrieved_at": "2026-11-28T16:19:39Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

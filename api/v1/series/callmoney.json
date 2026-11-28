@@ -10,6 +10,13 @@
   "group": "Policy",
   "history": [
    {
+    "change": 0.06,
+    "date": "2026-11-20",
+    "prev": 5.55,
+    "previous": 5.55,
+    "value": 5.61
+   },
+   {
     "change": 0.01,
     "date": "2026-11-13",
     "prev": 5.54,
@@ -141,13 +148,6 @@
     "prev": 5.31,
     "previous": 5.31,
     "value": 5.29
-   },
-   {
-    "change": -0.05,
-    "date": "2026-07-03",
-    "prev": 5.36,
-    "previous": 5.36,
-    "value": 5.31
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "Call money rate",
   "latest": {
-   "change": 0.01,
-   "date": "2026-11-13",
-   "value": 5.55
+   "change": 0.06,
+   "date": "2026-11-20",
+   "value": 5.61
   },
   "links": {
    "csv": "series/callmoney.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2021-11-19",
-    3.26
-   ],
    [
     "2021-11-26",
     3.35
@@ -1205,6 +1201,10 @@
    [
     "2026-11-13",
     5.55
+   ],
+   [
+    "2026-11-20",
+    5.61
    ]
   ],
   "release_date": null,
@@ -1212,9 +1212,9 @@
   "series": "call_rate",
   "source": "RBI r10",
   "stale": false,
-  "stale_days": 2,
+  "stale_days": 7,
   "status": "good",
-  "status_reason": "5.55% vs the same week's repo 5.50% (spread +0.05pp) - anchored to the repo rate",
+  "status_reason": "5.61% vs the same week's repo 5.50% (spread +0.11pp) - anchored to the repo rate",
   "unit": "%"
  },
  "meta": {
@@ -1233,19 +1233,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-15",
+  "dataset_as_of": "2026-11-27",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-15",
+   "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
    "monthly": "2026-10-31",
    "quarterly": "2026-04-01",
-   "weekly": "2026-11-13"
+   "weekly": "2026-11-20"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-26T16:37:02Z",
+  "retrieved_at": "2026-11-28T16:19:39Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

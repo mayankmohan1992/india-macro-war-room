@@ -10,6 +10,13 @@
   "group": "Markets",
   "history": [
    {
+    "change": 501239.0,
+    "date": "2026-11-20",
+    "prev": 1571002.0,
+    "previous": 1571002.0,
+    "value": 2072241.0
+   },
+   {
     "change": -70681.0,
     "date": "2026-11-13",
     "prev": 1641683.0,
@@ -141,13 +148,6 @@
     "prev": 1719120.0,
     "previous": 1719120.0,
     "value": 1435329.0
-   },
-   {
-    "change": 313060.0,
-    "date": "2026-07-03",
-    "prev": 1406060.0,
-    "previous": 1406060.0,
-    "value": 1719120.0
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "Money-market turnover",
   "latest": {
-   "change": -70681.0,
-   "date": "2026-11-13",
-   "value": 1571002.0
+   "change": 501239.0,
+   "date": "2026-11-20",
+   "value": 2072241.0
   },
   "links": {
    "csv": "series/turnover.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2023-01-13",
-    1067767.0
-   ],
    [
     "2023-01-20",
     1315776.0
@@ -965,6 +961,10 @@
    [
     "2026-11-13",
     1571002.0
+   ],
+   [
+    "2026-11-20",
+    2072241.0
    ]
   ],
   "release_date": null,
@@ -972,9 +972,9 @@
   "series": "turnover",
   "source": "RBI r12",
   "stale": false,
-  "stale_days": 2,
+  "stale_days": 7,
   "status": "good",
-  "status_reason": "1,571,002 cr/day (-7% y-o-y) - money-market turnover in line with last year",
+  "status_reason": "2,072,241 cr/day (+44% y-o-y) - money-market turnover expanding",
   "unit": "₹ crore"
  },
  "meta": {
@@ -993,19 +993,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-15",
+  "dataset_as_of": "2026-11-27",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-15",
+   "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
    "monthly": "2026-10-31",
    "quarterly": "2026-04-01",
-   "weekly": "2026-11-13"
+   "weekly": "2026-11-20"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-26T16:37:02Z",
+  "retrieved_at": "2026-11-28T16:19:39Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

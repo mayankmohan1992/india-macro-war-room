@@ -10,6 +10,13 @@
   "group": "Markets",
   "history": [
    {
+    "change": -0.06,
+    "date": "2026-11-20",
+    "prev": 7.34,
+    "previous": 7.34,
+    "value": 7.28
+   },
+   {
     "change": 0.13,
     "date": "2026-11-13",
     "prev": 7.21,
@@ -141,13 +148,6 @@
     "prev": 6.72,
     "previous": 6.72,
     "value": 6.72
-   },
-   {
-    "change": -0.07,
-    "date": "2026-07-03",
-    "prev": 6.79,
-    "previous": 6.79,
-    "value": 6.72
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "10-year G-sec yield",
   "latest": {
-   "change": 0.13,
-   "date": "2026-11-13",
-   "value": 7.34
+   "change": -0.06,
+   "date": "2026-11-20",
+   "value": 7.28
   },
   "links": {
    "csv": "series/gsec.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2021-11-19",
-    6.34
-   ],
    [
     "2021-11-26",
     6.34
@@ -1205,6 +1201,10 @@
    [
     "2026-11-13",
     7.34
+   ],
+   [
+    "2026-11-20",
+    7.28
    ]
   ],
   "release_date": null,
@@ -1212,9 +1212,9 @@
   "series": "gsec10y",
   "source": "RBI r10",
   "stale": false,
-  "stale_days": 2,
+  "stale_days": 7,
   "status": "bad",
-  "status_reason": "7.34% (+57 bp over 3m) - yields rising, tightening conditions",
+  "status_reason": "7.28% (+39 bp over 3m) - yields rising, tightening conditions",
   "unit": "%"
  },
  "meta": {
@@ -1233,19 +1233,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-15",
+  "dataset_as_of": "2026-11-27",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-15",
+   "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
    "monthly": "2026-10-31",
    "quarterly": "2026-04-01",
-   "weekly": "2026-11-13"
+   "weekly": "2026-11-20"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-26T16:37:02Z",
+  "retrieved_at": "2026-11-28T16:19:39Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

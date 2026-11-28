@@ -10,6 +10,13 @@
   "group": "External",
   "history": [
    {
+    "change": -3.99,
+    "date": "2026-11-20",
+    "prev": -1.99,
+    "previous": -1.99,
+    "value": -5.98
+   },
+   {
     "change": -11.34,
     "date": "2026-11-13",
     "prev": 9.35,
@@ -141,13 +148,6 @@
     "prev": 38.28,
     "previous": 38.28,
     "value": 38.6
-   },
-   {
-    "change": 4.31,
-    "date": "2026-07-03",
-    "prev": 33.97,
-    "previous": 33.97,
-    "value": 38.28
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "RBI gold holdings",
   "latest": {
-   "change": -11.34,
-   "date": "2026-11-13",
-   "value": -1.99
+   "change": -3.99,
+   "date": "2026-11-20",
+   "value": -5.98
   },
   "links": {
    "csv": "series/gold.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2022-04-15",
-    25.04
-   ],
    [
     "2022-04-22",
     21.24
@@ -1125,6 +1121,10 @@
    [
     "2026-11-13",
     -1.99
+   ],
+   [
+    "2026-11-20",
+    -5.98
    ]
   ],
   "release_date": null,
@@ -1132,9 +1132,9 @@
   "series": "gold_growth",
   "source": "RBI r39",
   "stale": false,
-  "stale_days": 2,
+  "stale_days": 7,
   "status": "bad",
-  "status_reason": "-2.0% - RBI gold holdings shrinking",
+  "status_reason": "-6.0% - RBI gold holdings shrinking",
   "unit": "%"
  },
  "meta": {
@@ -1153,19 +1153,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-15",
+  "dataset_as_of": "2026-11-27",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-15",
+   "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
    "monthly": "2026-10-31",
    "quarterly": "2026-04-01",
-   "weekly": "2026-11-13"
+   "weekly": "2026-11-20"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-26T16:37:02Z",
+  "retrieved_at": "2026-11-28T16:19:39Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

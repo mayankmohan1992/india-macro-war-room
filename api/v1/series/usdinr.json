@@ -10,6 +10,20 @@
   "group": "External",
   "history": [
    {
+    "change": -0.056,
+    "date": "2026-11-27",
+    "prev": 92.97,
+    "previous": 92.97,
+    "value": 92.9139
+   },
+   {
+    "change": -1.23,
+    "date": "2026-11-20",
+    "prev": 94.2,
+    "previous": 94.2,
+    "value": 92.97
+   },
+   {
     "change": 0.06,
     "date": "2026-11-13",
     "prev": 94.14,
@@ -134,31 +148,17 @@
     "prev": 95.31,
     "previous": 95.31,
     "value": 96.37
-   },
-   {
-    "change": 0.07,
-    "date": "2026-07-10",
-    "prev": 95.24,
-    "previous": 95.24,
-    "value": 95.31
-   },
-   {
-    "change": 0.76,
-    "date": "2026-07-03",
-    "prev": 94.48,
-    "previous": 94.48,
-    "value": 95.24
    }
   ],
   "history_kind": "reading",
-  "history_note": "last 20 published observations of 260 stored",
+  "history_note": "last 20 published observations of 261 stored",
   "id": "usdinr",
   "kind": "reading",
   "label": "USD/INR",
   "latest": {
-   "change": 0.06,
-   "date": "2026-11-13",
-   "value": 94.2
+   "change": -0.056,
+   "date": "2026-11-27",
+   "value": 92.9139
   },
   "links": {
    "csv": "series/usdinr.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2021-11-19",
-    74.16
-   ],
    [
     "2021-11-26",
     74.71
@@ -1205,16 +1201,24 @@
    [
     "2026-11-13",
     94.2
+   ],
+   [
+    "2026-11-20",
+    92.97
+   ],
+   [
+    "2026-11-27",
+    92.9139
    ]
   ],
   "release_date": null,
   "scoring_rule": "Direction read over 3 months: a weaker rupee (higher USD/INR) is a stress signal.",
   "series": "inr_usd",
-  "source": "RBI r10 (weekly WSS)",
+  "source": "RBI r10 (weekly) + DBIE key rates (daily)",
   "stale": false,
-  "stale_days": 2,
+  "stale_days": 0,
   "status": "good",
-  "status_reason": "94.20 (-1.29% over 3m) - rupee appreciating",
+  "status_reason": "92.91 (-2.77% over 3m) - rupee appreciating",
   "unit": "₹"
  },
  "meta": {
@@ -1233,19 +1237,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-15",
+  "dataset_as_of": "2026-11-27",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-15",
+   "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
    "monthly": "2026-10-31",
    "quarterly": "2026-04-01",
-   "weekly": "2026-11-13"
+   "weekly": "2026-11-20"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-26T16:37:02Z",
+  "retrieved_at": "2026-11-28T16:19:39Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

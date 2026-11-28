@@ -283,7 +283,7 @@
    "series": "cpi_yoy_official",
    "source": "RBI DBIE indicator series (RBIB18)",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "bad",
    "status_reason": "6.09% - above the 6% upper tolerance limit (an index-derived y-o-y for the same month gives 6.17%; the two differ because the published index is rounded to one decimal)",
    "unit": "%"
@@ -315,7 +315,7 @@
    "series": "wpi_yoy",
    "source": "RBI r11 (WPI 2023=100)",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "bad",
    "status_reason": "12.29% - high wholesale inflation. Caveat: the series carries an unusual +4% month-on-month step in Apr-2026 (both index bases show it), so treat the level as provisional.",
    "unit": "%"
@@ -328,13 +328,13 @@
    "frequency": "weekly",
    "group": "Policy",
    "history_kind": "setting",
-   "history_note": "815 published rows in the source table; the setting changed 39 time(s) in that window, the newest 14 are listed",
+   "history_note": "816 published rows in the source table; the setting changed 39 time(s) in that window, the newest 14 are listed",
    "id": "repo",
    "kind": "setting",
    "label": "Policy repo rate",
    "latest": {
     "change": null,
-    "date": "2026-11-13",
+    "date": "2026-11-20",
     "value": 5.5
    },
    "links": {
@@ -353,7 +353,7 @@
    },
    "source": "RBI r10 (weekly WSS)",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "bad",
    "status_reason": "a 25bp hike on 2026-10-09 took it from 5.25% to 5.50%; the weekly table has not published a newer week yet",
    "unit": "%"
@@ -371,9 +371,9 @@
    "kind": "reading",
    "label": "M3 (broad money) growth",
    "latest": {
-    "change": 0.48,
-    "date": "2026-10-31",
-    "value": 16.45
+    "change": -0.22,
+    "date": "2026-11-15",
+    "value": 16.23
    },
    "links": {
     "csv": "series/m3.csv",
@@ -385,9 +385,9 @@
    "series": "m3_yoy",
    "source": "RBI r13",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 12,
    "status": "watch",
-   "status_reason": "16.4% - very fast money growth - inflation risk",
+   "status_reason": "16.2% - very fast money growth - inflation risk",
    "unit": "%"
   },
   {
@@ -403,9 +403,9 @@
    "kind": "reading",
    "label": "Reserve money growth",
    "latest": {
-    "change": 1.43,
-    "date": "2026-10-31",
-    "value": 11.76
+    "change": 2.13,
+    "date": "2026-11-15",
+    "value": 13.89
    },
    "links": {
     "csv": "series/rm.csv",
@@ -417,9 +417,9 @@
    "series": "rm_yoy",
    "source": "RBI r7",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 12,
    "status": "good",
-   "status_reason": "11.8% - ample base-money expansion",
+   "status_reason": "13.9% - ample base-money expansion",
    "unit": "%"
   },
   {
@@ -449,7 +449,7 @@
    "series": "credit_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "watch",
    "status_reason": "19.5% - very fast credit growth",
    "unit": "%"
@@ -481,7 +481,7 @@
    "series": "deposit_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "watch",
    "status_reason": "16.9% - deposit surge - could signal risk aversion",
    "unit": "%"
@@ -513,7 +513,7 @@
    "series": "cd_ratio",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "good",
    "status_reason": "82.1% - credit deployment in the usual range",
    "unit": "%"
@@ -531,9 +531,9 @@
    "kind": "reading",
    "label": "Liquidity (1-month avg net ops)",
    "latest": {
-    "change": 1562.818,
-    "date": "2026-11-15",
-    "value": -161541.182
+    "change": 3850.636,
+    "date": "2026-11-22",
+    "value": -150433.0
    },
    "links": {
     "csv": "series/liquidity.csv",
@@ -545,9 +545,9 @@
    "series": "laf_net_30d",
    "source": "RBI r8",
    "stale": false,
-   "stale_days": 0,
+   "stale_days": 5,
    "status": "good",
-   "status_reason": "-161,541 cr (-1.6 lakh cr), +70,619 cr vs 3 months ago - liquidity easing - the 1-month average is over ₹25k cr less absorbed than a quarter ago",
+   "status_reason": "-150,433 cr (-1.5 lakh cr), +109,997 cr vs 3 months ago - liquidity easing - the 1-month average is over ₹25k cr less absorbed than a quarter ago",
    "unit": "₹ crore"
   },
   {
@@ -563,9 +563,9 @@
    "kind": "reading",
    "label": "Call money rate",
    "latest": {
-    "change": 0.01,
-    "date": "2026-11-13",
-    "value": 5.55
+    "change": 0.06,
+    "date": "2026-11-20",
+    "value": 5.61
    },
    "links": {
     "csv": "series/callmoney.csv",
@@ -577,9 +577,9 @@
    "series": "call_rate",
    "source": "RBI r10",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "good",
-   "status_reason": "5.55% vs the same week's repo 5.50% (spread +0.05pp) - anchored to the repo rate",
+   "status_reason": "5.61% vs the same week's repo 5.50% (spread +0.11pp) - anchored to the repo rate",
    "unit": "%"
   },
   {
@@ -595,9 +595,9 @@
    "kind": "reading",
    "label": "10-year G-sec yield",
    "latest": {
-    "change": 0.13,
-    "date": "2026-11-13",
-    "value": 7.34
+    "change": -0.06,
+    "date": "2026-11-20",
+    "value": 7.28
    },
    "links": {
     "csv": "series/gsec.csv",
@@ -609,9 +609,9 @@
    "series": "gsec10y",
    "source": "RBI r10",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "bad",
-   "status_reason": "7.34% (+57 bp over 3m) - yields rising, tightening conditions",
+   "status_reason": "7.28% (+39 bp over 3m) - yields rising, tightening conditions",
    "unit": "%"
   },
   {
@@ -627,9 +627,9 @@
    "kind": "reading",
    "label": "Net FX assets (banking sector)",
    "latest": {
-    "change": 0.04,
-    "date": "2026-10-31",
-    "value": 13.74
+    "change": -2.36,
+    "date": "2026-11-15",
+    "value": 11.38
    },
    "links": {
     "csv": "series/fxa.csv",
@@ -641,9 +641,9 @@
    "series": "fxa_yoy",
    "source": "RBI r13",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 12,
    "status": "good",
-   "status_reason": "13.7% - net FX assets building",
+   "status_reason": "11.4% - net FX assets building",
    "unit": "%"
   },
   {
@@ -659,9 +659,9 @@
    "kind": "reading",
    "label": "RBI foreign currency assets",
    "latest": {
-    "change": -1.24,
-    "date": "2026-11-13",
-    "value": 10.08
+    "change": -2.39,
+    "date": "2026-11-20",
+    "value": 7.69
    },
    "links": {
     "csv": "series/fca.csv",
@@ -673,9 +673,9 @@
    "series": "fca_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "good",
-   "status_reason": "10.1% - foreign currency assets building",
+   "status_reason": "7.7% - foreign currency assets building",
    "unit": "%"
   },
   {
@@ -691,9 +691,9 @@
    "kind": "reading",
    "label": "T-bill outstanding",
    "latest": {
-    "change": 4060.0,
-    "date": "2026-11-13",
-    "value": 785524.0
+    "change": 560.0,
+    "date": "2026-11-20",
+    "value": 786084.0
    },
    "links": {
     "csv": "series/tbill.csv",
@@ -705,9 +705,9 @@
    "series": "tbill",
    "source": "RBI r2",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "watch",
-   "status_reason": "785,524 cr (-3.9% over 3m) - stable short-term borrowing",
+   "status_reason": "786,084 cr (-3.7% over 3m) - stable short-term borrowing",
    "unit": "₹ crore"
   },
   {
@@ -737,7 +737,7 @@
    "series": "cd_out",
    "source": "RBI r4",
    "stale": false,
-   "stale_days": 0,
+   "stale_days": 12,
    "status": "good",
    "status_reason": "610,028 cr (+14% y-o-y) - CD market functioning normally",
    "unit": "₹ crore"
@@ -769,7 +769,7 @@
    "series": "cp_out",
    "source": "RBI r5",
    "stale": false,
-   "stale_days": 0,
+   "stale_days": 12,
    "status": "watch",
    "status_reason": "661,916 cr (+32% y-o-y) - surging CP issuance",
    "unit": "₹ crore"
@@ -787,9 +787,9 @@
    "kind": "reading",
    "label": "Money-market turnover",
    "latest": {
-    "change": -70681.0,
-    "date": "2026-11-13",
-    "value": 1571002.0
+    "change": 501239.0,
+    "date": "2026-11-20",
+    "value": 2072241.0
    },
    "links": {
     "csv": "series/turnover.csv",
@@ -801,9 +801,9 @@
    "series": "turnover",
    "source": "RBI r12",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "good",
-   "status_reason": "1,571,002 cr/day (-7% y-o-y) - money-market turnover in line with last year",
+   "status_reason": "2,072,241 cr/day (+44% y-o-y) - money-market turnover expanding",
    "unit": "₹ crore"
   },
   {
@@ -819,9 +819,9 @@
    "kind": "reading",
    "label": "91-day T-bill yield",
    "latest": {
-    "change": -0.03,
-    "date": "2026-11-13",
-    "value": 5.87
+    "change": -0.01,
+    "date": "2026-11-20",
+    "value": 5.86
    },
    "links": {
     "csv": "series/yld91.csv",
@@ -833,9 +833,9 @@
    "series": "yld91",
    "source": "RBI r10 (weekly WSS)",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "bad",
-   "status_reason": "5.87% (+61 bp over 3 months) - short-end yields rising, tighter funding conditions",
+   "status_reason": "5.86% (+60 bp over 3 months) - short-end yields rising, tighter funding conditions",
    "unit": "%"
   },
   {
@@ -851,9 +851,9 @@
    "kind": "reading",
    "label": "3-month US$ forward premia",
    "latest": {
-    "change": 0.4,
-    "date": "2026-11-13",
-    "value": 5.12
+    "change": 0.41,
+    "date": "2026-11-20",
+    "value": 5.53
    },
    "links": {
     "csv": "series/fwd3m.csv",
@@ -865,9 +865,9 @@
    "series": "fwd3m",
    "source": "RBI r10 (weekly WSS)",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "watch",
-   "status_reason": "5.12% - premia elevated - hedging demand or depreciation expectations building",
+   "status_reason": "5.53% - premia elevated - hedging demand or depreciation expectations building",
    "unit": "%"
   },
   {
@@ -897,7 +897,7 @@
    "series": "wpi_fuel_yoy",
    "source": "RBI r11",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "bad",
    "status_reason": "32.84% - very high - pushes the headline up",
    "unit": "%"
@@ -929,7 +929,7 @@
    "series": "wpi_manu_yoy",
    "source": "RBI r11",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "bad",
    "status_reason": "9.54% - very high - pushes the headline up",
    "unit": "%"
@@ -961,7 +961,7 @@
    "series": "wpi_primary_yoy",
    "source": "RBI r11",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "bad",
    "status_reason": "9.24% - very high - pushes the headline up",
    "unit": "%"
@@ -993,7 +993,7 @@
    "series": "cpi_rural_yoy",
    "source": "RBI r11",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "bad",
    "status_reason": "6.54% - above the upper tolerance limit",
    "unit": "%"
@@ -1025,7 +1025,7 @@
    "series": "cpi_urban_yoy",
    "source": "RBI r11",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "watch",
    "status_reason": "5.41% - above target",
    "unit": "%"
@@ -1043,9 +1043,9 @@
    "kind": "reading",
    "label": "M1 (narrow money) growth",
    "latest": {
-    "change": 0.83,
-    "date": "2026-10-31",
-    "value": 13.39
+    "change": 0.69,
+    "date": "2026-11-15",
+    "value": 14.08
    },
    "links": {
     "csv": "series/m1.csv",
@@ -1057,9 +1057,9 @@
    "series": "m1_yoy",
    "source": "RBI r13",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 12,
    "status": "good",
-   "status_reason": "13.4% - healthy transactions demand",
+   "status_reason": "14.1% - healthy transactions demand",
    "unit": "%"
   },
   {
@@ -1075,9 +1075,9 @@
    "kind": "reading",
    "label": "Money multiplier",
    "latest": {
-    "change": 0.0,
-    "date": "2026-10-31",
-    "value": 6.25
+    "change": -0.09,
+    "date": "2026-11-15",
+    "value": 6.16
    },
    "links": {
     "csv": "series/moneymult.csv",
@@ -1089,9 +1089,9 @@
    "series": "money_mult",
    "source": "derived (r13 ÷ r7)",
    "stale": false,
-   "stale_days": 15,
-   "status": "watch",
-   "status_reason": "6.25x (+0.25 vs a year ago) - multiplier rising - banks creating money faster",
+   "stale_days": 12,
+   "status": "good",
+   "status_reason": "6.16x (+0.13 vs a year ago) - multiplier stable",
    "unit": "x"
   },
   {
@@ -1107,9 +1107,9 @@
    "kind": "reading",
    "label": "Bankers' deposits with RBI",
    "latest": {
-    "change": -1.01,
-    "date": "2026-11-13",
-    "value": 7.98
+    "change": 2.25,
+    "date": "2026-11-20",
+    "value": 10.23
    },
    "links": {
     "csv": "series/bankdep.csv",
@@ -1121,9 +1121,9 @@
    "series": "bankers_dep_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "good",
-   "status_reason": "8.0% - bank reserves building - ample system liquidity",
+   "status_reason": "10.2% - bank reserves building - ample system liquidity",
    "unit": "%"
   },
   {
@@ -1153,7 +1153,7 @@
    "series": "rbi_govt_level",
    "source": "RBI r39",
    "stale": true,
-   "stale_days": 212,
+   "stale_days": 224,
    "status": "watch",
    "status_reason": "₹93,392 cr as last reported on 2026-04-17; the RBI table carries no value for this line on any later date (a nil balance is published as a blank cell)",
    "unit": "₹ crore"
@@ -1171,9 +1171,9 @@
    "kind": "reading",
    "label": "RBI rupee securities",
    "latest": {
-    "change": -1.6,
-    "date": "2026-11-13",
-    "value": 21.87
+    "change": 0.6,
+    "date": "2026-11-20",
+    "value": 22.47
    },
    "links": {
     "csv": "series/rupeesec.csv",
@@ -1185,9 +1185,9 @@
    "series": "rupeesec_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "watch",
-   "status_reason": "21.9% - fast growth - heavy government paper absorption",
+   "status_reason": "22.5% - fast growth - heavy government paper absorption",
    "unit": "%"
   },
   {
@@ -1198,13 +1198,13 @@
    "frequency": "weekly",
    "group": "Policy",
    "history_kind": "setting",
-   "history_note": "815 published rows in the source table; the setting changed 15 time(s) in that window, the newest 14 are listed",
+   "history_note": "816 published rows in the source table; the setting changed 15 time(s) in that window, the newest 14 are listed",
    "id": "crr",
    "kind": "setting",
    "label": "Cash Reserve Ratio",
    "latest": {
     "change": null,
-    "date": "2026-11-13",
+    "date": "2026-11-20",
     "value": 3.0
    },
    "links": {
@@ -1223,9 +1223,9 @@
    },
    "source": "RBI r10",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "good",
-   "status_reason": "a 25bp cut on 2025-12-05 took it from 3.25% to 3.00%; the rate has been unchanged in all 49 weekly rows published since",
+   "status_reason": "a 25bp cut on 2025-12-05 took it from 3.25% to 3.00%; the rate has been unchanged in all 50 weekly rows published since",
    "unit": "%"
   },
   {
@@ -1236,13 +1236,13 @@
    "frequency": "weekly",
    "group": "Policy",
    "history_kind": "setting",
-   "history_note": "815 published rows in the source table; the setting changed 16 time(s) in that window, the newest 14 are listed",
+   "history_note": "816 published rows in the source table; the setting changed 16 time(s) in that window, the newest 14 are listed",
    "id": "slr",
    "kind": "setting",
    "label": "Statutory Liquidity Ratio",
    "latest": {
     "change": null,
-    "date": "2026-11-13",
+    "date": "2026-11-20",
     "value": 18.0
    },
    "links": {
@@ -1261,9 +1261,9 @@
    },
    "source": "RBI r10",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "watch",
-   "status_reason": "a 25bp cut on 2020-04-17 took it from 18.25% to 18.00%; the rate has been unchanged in all 343 weekly rows published since",
+   "status_reason": "a 25bp cut on 2020-04-17 took it from 18.25% to 18.00%; the rate has been unchanged in all 344 weekly rows published since",
    "unit": "%"
   },
   {
@@ -1274,14 +1274,14 @@
    "frequency": "weekly",
    "group": "External",
    "history_kind": "reading",
-   "history_note": "last 20 published observations of 260 stored",
+   "history_note": "last 20 published observations of 261 stored",
    "id": "usdinr",
    "kind": "reading",
    "label": "USD/INR",
    "latest": {
-    "change": 0.06,
-    "date": "2026-11-13",
-    "value": 94.2
+    "change": -0.056,
+    "date": "2026-11-27",
+    "value": 92.9139
    },
    "links": {
     "csv": "series/usdinr.csv",
@@ -1291,11 +1291,11 @@
    "release_date": null,
    "scoring_rule": "Direction read over 3 months: a weaker rupee (higher USD/INR) is a stress signal.",
    "series": "inr_usd",
-   "source": "RBI r10 (weekly WSS)",
+   "source": "RBI r10 (weekly) + DBIE key rates (daily)",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 0,
    "status": "good",
-   "status_reason": "94.20 (-1.29% over 3m) - rupee appreciating",
+   "status_reason": "92.91 (-2.77% over 3m) - rupee appreciating",
    "unit": "₹"
   },
   {
@@ -1311,9 +1311,9 @@
    "kind": "reading",
    "label": "Term spread (10y − 91d)",
    "latest": {
-    "change": 0.16,
-    "date": "2026-11-13",
-    "value": 1.47
+    "change": -0.05,
+    "date": "2026-11-20",
+    "value": 1.42
    },
    "links": {
     "csv": "series/termspread.csv",
@@ -1325,9 +1325,9 @@
    "series": "term_spread",
    "source": "derived (r10)",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "good",
-   "status_reason": "+1.47pp - normally sloped",
+   "status_reason": "+1.42pp - normally sloped",
    "unit": "pp"
   },
   {
@@ -1343,9 +1343,9 @@
    "kind": "reading",
    "label": "RBI gold holdings",
    "latest": {
-    "change": -11.34,
-    "date": "2026-11-13",
-    "value": -1.99
+    "change": -3.99,
+    "date": "2026-11-20",
+    "value": -5.98
    },
    "links": {
     "csv": "series/gold.csv",
@@ -1357,9 +1357,9 @@
    "series": "gold_growth",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "bad",
-   "status_reason": "-2.0% - RBI gold holdings shrinking",
+   "status_reason": "-6.0% - RBI gold holdings shrinking",
    "unit": "%"
   },
   {
@@ -1389,7 +1389,7 @@
    "series": "invest_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "good",
    "status_reason": "9.3% - banks funding government borrowing at a normal pace",
    "unit": "%"
@@ -1421,7 +1421,7 @@
    "series": "nonfood_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "watch",
    "status_reason": "19.3% - very fast non-food credit growth",
    "unit": "%"
@@ -1453,7 +1453,7 @@
    "series": "food_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 15,
+   "stale_days": 27,
    "status": "watch",
    "status_reason": "75.2% - food credit surging - heavy procurement financing",
    "unit": "%"
@@ -1471,9 +1471,9 @@
    "kind": "reading",
    "label": "Notes in circulation growth",
    "latest": {
-    "change": 0.19,
-    "date": "2026-11-13",
-    "value": 15.27
+    "change": -0.56,
+    "date": "2026-11-20",
+    "value": 14.71
    },
    "links": {
     "csv": "series/notes.csv",
@@ -1485,9 +1485,9 @@
    "series": "notes_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 2,
+   "stale_days": 7,
    "status": "bad",
-   "status_reason": "15.3% - cash demand surging - outside money system",
+   "status_reason": "14.7% - cash demand surging - outside money system",
    "unit": "%"
   },
   {
@@ -1517,7 +1517,7 @@
    "series": "act_ur",
    "source": "MoSPI PLFS monthly (CWS), both",
    "stale": false,
-   "stale_days": 45,
+   "stale_days": 57,
    "status": "good",
    "status_reason": "4.9% - below 6% - inside India's recent structural range",
    "unit": "%"
@@ -1549,7 +1549,7 @@
    "series": "act_lfpr",
    "source": "MoSPI PLFS monthly (CWS), both",
    "stale": false,
-   "stale_days": 45,
+   "stale_days": 57,
    "status": "good",
    "status_reason": "55.7% - at or above the norm of the past year",
    "unit": "%"
@@ -1581,7 +1581,7 @@
    "series": "act_wpr",
    "source": "MoSPI PLFS monthly (CWS), both",
    "stale": false,
-   "stale_days": 45,
+   "stale_days": 57,
    "status": "good",
    "status_reason": "53.0% - at or above the recent norm",
    "unit": "%"
@@ -1613,7 +1613,7 @@
    "series": "act_iip_growth",
    "source": "MoSPI IIP monthly",
    "stale": false,
-   "stale_days": 75,
+   "stale_days": 87,
    "status": "good",
    "status_reason": "6.7% - healthy industrial growth",
    "unit": "%"
@@ -1644,8 +1644,8 @@
    "scoring_rule": "Computed from published constant-price levels, not a published growth rate. Green 5-8%, watch 3-5% / >8%, red <3%.",
    "series": "act_gva_yoyt",
    "source": "MoSPI NAS quarterly (computed from published levels)",
-   "stale": false,
-   "stale_days": 228,
+   "stale": true,
+   "stale_days": 240,
    "status": "watch",
    "status_reason": "8.2% - above-trend growth - check whether it is a base effect",
    "unit": "%"
@@ -1677,7 +1677,7 @@
    "series": "act_oppi_yoy",
    "source": "MoSPI OPPI monthly (computed from published levels)",
    "stale": false,
-   "stale_days": 45,
+   "stale_days": 57,
    "status": "watch",
    "status_reason": "12.1% - producer prices running hot",
    "unit": "%"
@@ -1709,7 +1709,7 @@
    "series": "act_iip_capital",
    "source": "MoSPI IIP monthly, use-based: Capital Goods",
    "stale": false,
-   "stale_days": 75,
+   "stale_days": 87,
    "status": "good",
    "status_reason": "10.4% - capital goods expanding - investment is running",
    "unit": "%"
@@ -1731,25 +1731,32 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-15",
+  "dataset_as_of": "2026-11-27",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-15",
+   "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
    "monthly": "2026-10-31",
    "quarterly": "2026-04-01",
-   "weekly": "2026-11-13"
+   "weekly": "2026-11-20"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-26T16:37:02Z",
+  "retrieved_at": "2026-11-28T16:19:39Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  },
  "series": {
   "bankdep": {
    "history": [
+    {
+     "change": 2.25,
+     "date": "2026-11-20",
+     "prev": 7.98,
+     "previous": 7.98,
+     "value": 10.23
+    },
     {
      "change": -1.01,
      "date": "2026-11-13",
@@ -1882,20 +1889,9 @@
      "prev": -12.54,
      "previous": -12.54,
      "value": -16.02
-    },
-    {
-     "change": 1.26,
-     "date": "2026-07-03",
-     "prev": -13.8,
-     "previous": -13.8,
-     "value": -12.54
     }
    ],
    "points": [
-    [
-     "2022-04-15",
-     25.87
-    ],
     [
      "2022-04-22",
      23.88
@@ -2851,11 +2847,22 @@
     [
      "2026-11-13",
      7.98
+    ],
+    [
+     "2026-11-20",
+     10.23
     ]
    ]
   },
   "callmoney": {
    "history": [
+    {
+     "change": 0.06,
+     "date": "2026-11-20",
+     "prev": 5.55,
+     "previous": 5.55,
+     "value": 5.61
+    },
     {
      "change": 0.01,
      "date": "2026-11-13",
@@ -2988,20 +2995,9 @@
      "prev": 5.31,
      "previous": 5.31,
      "value": 5.29
-    },
-    {
-     "change": -0.05,
-     "date": "2026-07-03",
-     "prev": 5.36,
-     "previous": 5.36,
-     "value": 5.31
     }
    ],
    "points": [
-    [
-     "2021-11-19",
-     3.26
-    ],
     [
      "2021-11-26",
      3.35
@@ -4037,6 +4033,10 @@
     [
      "2026-11-13",
      5.55
+    ],
+    [
+     "2026-11-20",
+     5.61
     ]
    ]
   },
@@ -12825,6 +12825,10 @@
     [
      "2026-11-13",
      3.0
+    ],
+    [
+     "2026-11-20",
+     3.0
     ]
    ]
   },
@@ -13777,6 +13781,13 @@
   "fca": {
    "history": [
     {
+     "change": -2.39,
+     "date": "2026-11-20",
+     "prev": 10.08,
+     "previous": 10.08,
+     "value": 7.69
+    },
+    {
      "change": -1.24,
      "date": "2026-11-13",
      "prev": 11.32,
@@ -13908,20 +13919,9 @@
      "prev": 2.77,
      "previous": 2.77,
      "value": 2.97
-    },
-    {
-     "change": 2.47,
-     "date": "2026-07-03",
-     "prev": 0.3,
-     "previous": 0.3,
-     "value": 2.77
     }
    ],
    "points": [
-    [
-     "2022-04-15",
-     1.68
-    ],
     [
      "2022-04-22",
      0.46
@@ -14877,6 +14877,10 @@
     [
      "2026-11-13",
      10.08
+    ],
+    [
+     "2026-11-20",
+     7.69
     ]
    ]
   },
@@ -15829,6 +15833,13 @@
   "fwd3m": {
    "history": [
     {
+     "change": 0.41,
+     "date": "2026-11-20",
+     "prev": 5.12,
+     "previous": 5.12,
+     "value": 5.53
+    },
+    {
      "change": 0.4,
      "date": "2026-11-13",
      "prev": 4.72,
@@ -15960,20 +15971,9 @@
      "prev": 2.75,
      "previous": 2.75,
      "value": 3.0
-    },
-    {
-     "change": -0.22,
-     "date": "2026-07-03",
-     "prev": 2.97,
-     "previous": 2.97,
-     "value": 2.75
     }
    ],
    "points": [
-    [
-     "2021-11-19",
-     3.99
-    ],
     [
      "2021-11-26",
      3.8
@@ -17009,11 +17009,22 @@
     [
      "2026-11-13",
      5.12
+    ],
+    [
+     "2026-11-20",
+     5.53
     ]
    ]
   },
   "fxa": {
    "history": [
+    {
+     "change": -2.36,
+     "date": "2026-11-15",
+     "prev": 13.74,
+     "previous": 13.74,
+     "value": 11.38
+    },
     {
      "change": 0.04,
      "date": "2026-10-31",
@@ -17146,20 +17157,9 @@
      "prev": 18.59,
      "previous": 18.59,
      "value": 19.58
-    },
-    {
-     "change": 3.12,
-     "date": "2026-01-15",
-     "prev": 15.47,
-     "previous": 15.47,
-     "value": 18.59
     }
    ],
    "points": [
-    [
-     "2019-05-10",
-     6.03
-    ],
     [
      "2019-05-24",
      5.4
@@ -17955,11 +17955,22 @@
     [
      "2026-10-31",
      13.74
+    ],
+    [
+     "2026-11-15",
+     11.38
     ]
    ]
   },
   "gold": {
    "history": [
+    {
+     "change": -3.99,
+     "date": "2026-11-20",
+     "prev": -1.99,
+     "previous": -1.99,
+     "value": -5.98
+    },
     {
      "change": -11.34,
      "date": "2026-11-13",
@@ -18092,20 +18103,9 @@
      "prev": 38.28,
      "previous": 38.28,
      "value": 38.6
-    },
-    {
-     "change": 4.31,
-     "date": "2026-07-03",
-     "prev": 33.97,
-     "previous": 33.97,
-     "value": 38.28
     }
    ],
    "points": [
-    [
-     "2022-04-15",
-     25.04
-    ],
     [
      "2022-04-22",
      21.24
@@ -19061,11 +19061,22 @@
     [
      "2026-11-13",
      -1.99
+    ],
+    [
+     "2026-11-20",
+     -5.98
     ]
    ]
   },
   "gsec": {
    "history": [
+    {
+     "change": -0.06,
+     "date": "2026-11-20",
+     "prev": 7.34,
+     "previous": 7.34,
+     "value": 7.28
+    },
     {
      "change": 0.13,
      "date": "2026-11-13",
@@ -19198,20 +19209,9 @@
      "prev": 6.72,
      "previous": 6.72,
      "value": 6.72
-    },
-    {
-     "change": -0.07,
-     "date": "2026-07-03",
-     "prev": 6.79,
-     "previous": 6.79,
-     "value": 6.72
     }
    ],
    "points": [
-    [
-     "2021-11-19",
-     6.34
-    ],
     [
      "2021-11-26",
      6.34
@@ -20247,6 +20247,10 @@
     [
      "2026-11-13",
      7.34
+    ],
+    [
+     "2026-11-20",
+     7.28
     ]
    ]
   },
@@ -21953,6 +21957,55 @@
   "liquidity": {
    "history": [
     {
+     "change": 3850.636,
+     "date": "2026-11-22",
+     "prev": -154283.636,
+     "previous": -154283.636,
+     "value": -150433.0
+    },
+    {
+     "change": 2339.637,
+     "date": "2026-11-21",
+     "prev": -156623.273,
+     "previous": -156623.273,
+     "value": -154283.636
+    },
+    {
+     "change": 4457.5,
+     "date": "2026-11-20",
+     "prev": -161080.773,
+     "previous": -161080.773,
+     "value": -156623.273
+    },
+    {
+     "change": 2262.136,
+     "date": "2026-11-19",
+     "prev": -163342.909,
+     "previous": -163342.909,
+     "value": -161080.773
+    },
+    {
+     "change": 2600.591,
+     "date": "2026-11-18",
+     "prev": -165943.5,
+     "previous": -165943.5,
+     "value": -163342.909
+    },
+    {
+     "change": -5650.364,
+     "date": "2026-11-17",
+     "prev": -160293.136,
+     "previous": -160293.136,
+     "value": -165943.5
+    },
+    {
+     "change": 1248.046,
+     "date": "2026-11-16",
+     "prev": -161541.182,
+     "previous": -161541.182,
+     "value": -160293.136
+    },
+    {
      "change": 1562.818,
      "date": "2026-11-15",
      "prev": -163104.0,
@@ -22042,86 +22095,9 @@
      "prev": -145698.5,
      "previous": -145698.5,
      "value": -143394.818
-    },
-    {
-     "change": -2152.273,
-     "date": "2026-11-02",
-     "prev": -143546.227,
-     "previous": -143546.227,
-     "value": -145698.5
-    },
-    {
-     "change": -1975.591,
-     "date": "2026-11-01",
-     "prev": -141570.636,
-     "previous": -141570.636,
-     "value": -143546.227
-    },
-    {
-     "change": 6132.591,
-     "date": "2026-10-31",
-     "prev": -147703.227,
-     "previous": -147703.227,
-     "value": -141570.636
-    },
-    {
-     "change": 12263.0,
-     "date": "2026-10-30",
-     "prev": -159966.227,
-     "previous": -159966.227,
-     "value": -147703.227
-    },
-    {
-     "change": 12012.773,
-     "date": "2026-10-29",
-     "prev": -171979.0,
-     "previous": -171979.0,
-     "value": -159966.227
-    },
-    {
-     "change": 9611.682,
-     "date": "2026-10-28",
-     "prev": -181590.682,
-     "previous": -181590.682,
-     "value": -171979.0
-    },
-    {
-     "change": 10266.863,
-     "date": "2026-10-27",
-     "prev": -191857.545,
-     "previous": -191857.545,
-     "value": -181590.682
     }
    ],
    "points": [
-    [
-     "2026-04-30",
-     -335688.0
-    ],
-    [
-     "2026-05-01",
-     -319817.227
-    ],
-    [
-     "2026-05-02",
-     -301899.273
-    ],
-    [
-     "2026-05-03",
-     -294030.5
-    ],
-    [
-     "2026-05-04",
-     -288303.0
-    ],
-    [
-     "2026-05-05",
-     -282749.909
-    ],
-    [
-     "2026-05-06",
-     -278040.636
-    ],
     [
      "2026-05-07",
      -270604.091
@@ -22893,11 +22869,46 @@
     [
      "2026-11-15",
      -161541.182
+    ],
+    [
+     "2026-11-16",
+     -160293.136
+    ],
+    [
+     "2026-11-17",
+     -165943.5
+    ],
+    [
+     "2026-11-18",
+     -163342.909
+    ],
+    [
+     "2026-11-19",
+     -161080.773
+    ],
+    [
+     "2026-11-20",
+     -156623.273
+    ],
+    [
+     "2026-11-21",
+     -154283.636
+    ],
+    [
+     "2026-11-22",
+     -150433.0
     ]
    ]
   },
   "m1": {
    "history": [
+    {
+     "change": 0.69,
+     "date": "2026-11-15",
+     "prev": 13.39,
+     "previous": 13.39,
+     "value": 14.08
+    },
     {
      "change": 0.83,
      "date": "2026-10-31",
@@ -23030,20 +23041,9 @@
      "prev": 14.86,
      "previous": 14.86,
      "value": 16.42
-    },
-    {
-     "change": -2.58,
-     "date": "2026-01-15",
-     "prev": 17.44,
-     "previous": 17.44,
-     "value": 14.86
     }
    ],
    "points": [
-    [
-     "2018-08-17",
-     16.71
-    ],
     [
      "2018-08-31",
      18.01
@@ -23826,7 +23826,7 @@
     ],
     [
      "2025-11-14",
-     12.74
+     12.73
     ],
     [
      "2025-11-28",
@@ -23919,11 +23919,22 @@
     [
      "2026-10-31",
      13.39
+    ],
+    [
+     "2026-11-15",
+     14.08
     ]
    ]
   },
   "m3": {
    "history": [
+    {
+     "change": -0.22,
+     "date": "2026-11-15",
+     "prev": 16.45,
+     "previous": 16.45,
+     "value": 16.23
+    },
     {
      "change": 0.48,
      "date": "2026-10-31",
@@ -24056,20 +24067,9 @@
      "prev": 10.45,
      "previous": 10.45,
      "value": 11.03
-    },
-    {
-     "change": -1.66,
-     "date": "2026-01-15",
-     "prev": 12.11,
-     "previous": 12.11,
-     "value": 10.45
     }
    ],
    "points": [
-    [
-     "2017-11-24",
-     8.37
-    ],
     [
      "2017-12-08",
      9.34
@@ -25025,11 +25025,22 @@
     [
      "2026-10-31",
      16.45
+    ],
+    [
+     "2026-11-15",
+     16.23
     ]
    ]
   },
   "moneymult": {
    "history": [
+    {
+     "change": -0.09,
+     "date": "2026-11-15",
+     "prev": 6.25,
+     "previous": 6.25,
+     "value": 6.16
+    },
     {
      "change": 0.0,
      "date": "2026-10-31",
@@ -25162,20 +25173,9 @@
      "prev": 6.07,
      "previous": 6.07,
      "value": 6.07
-    },
-    {
-     "change": -0.14,
-     "date": "2026-01-15",
-     "prev": 6.21,
-     "previous": 6.21,
-     "value": 6.07
     }
    ],
    "points": [
-    [
-     "2018-08-17",
-     5.75
-    ],
     [
      "2018-08-31",
      5.8
@@ -26051,6 +26051,10 @@
     [
      "2026-10-31",
      6.25
+    ],
+    [
+     "2026-11-15",
+     6.16
     ]
    ]
   },
@@ -27003,6 +27007,13 @@
   "notes": {
    "history": [
     {
+     "change": -0.56,
+     "date": "2026-11-20",
+     "prev": 15.27,
+     "previous": 15.27,
+     "value": 14.71
+    },
+    {
      "change": 0.19,
      "date": "2026-11-13",
      "prev": 15.08,
@@ -27134,20 +27145,9 @@
      "prev": 12.49,
      "previous": 12.49,
      "value": 12.58
-    },
-    {
-     "change": -0.24,
-     "date": "2026-07-03",
-     "prev": 12.73,
-     "previous": 12.73,
-     "value": 12.49
     }
    ],
    "points": [
-    [
-     "2022-04-15",
-     10.44
-    ],
     [
      "2022-04-22",
      10.46
@@ -28103,6 +28103,10 @@
     [
      "2026-11-13",
      15.27
+    ],
+    [
+     "2026-11-20",
+     14.71
     ]
    ]
   },
@@ -32689,11 +32693,22 @@
     [
      "2026-11-13",
      5.5
+    ],
+    [
+     "2026-11-20",
+     5.5
     ]
    ]
   },
   "rm": {
    "history": [
+    {
+     "change": 2.13,
+     "date": "2026-11-15",
+     "prev": 11.76,
+     "previous": 11.76,
+     "value": 13.89
+    },
     {
      "change": 1.43,
      "date": "2026-10-31",
@@ -32826,20 +32841,9 @@
      "prev": 3.85,
      "previous": 3.85,
      "value": 4.99
-    },
-    {
-     "change": 0.25,
-     "date": "2026-01-15",
-     "prev": 3.6,
-     "previous": 3.6,
-     "value": 3.85
     }
    ],
    "points": [
-    [
-     "2022-07-29",
-     11.25
-    ],
     [
      "2022-08-05",
      10.58
@@ -33635,11 +33639,22 @@
     [
      "2026-10-31",
      11.76
+    ],
+    [
+     "2026-11-15",
+     13.89
     ]
    ]
   },
   "rupeesec": {
    "history": [
+    {
+     "change": 0.6,
+     "date": "2026-11-20",
+     "prev": 21.87,
+     "previous": 21.87,
+     "value": 22.47
+    },
     {
      "change": -1.6,
      "date": "2026-11-13",
@@ -33772,20 +33787,9 @@
      "prev": 28.37,
      "previous": 28.37,
      "value": 28.56
-    },
-    {
-     "change": 0.0,
-     "date": "2026-07-03",
-     "prev": 28.37,
-     "previous": 28.37,
-     "value": 28.37
     }
    ],
    "points": [
-    [
-     "2022-04-15",
-     7.43
-    ],
     [
      "2022-04-22",
      6.14
@@ -34741,6 +34745,10 @@
     [
      "2026-11-13",
      21.87
+    ],
+    [
+     "2026-11-20",
+     22.47
     ]
    ]
   },
@@ -38105,11 +38113,22 @@
     [
      "2026-11-13",
      18.0
+    ],
+    [
+     "2026-11-20",
+     18.0
     ]
    ]
   },
   "tbill": {
    "history": [
+    {
+     "change": 560.0,
+     "date": "2026-11-20",
+     "prev": 785524.0,
+     "previous": 785524.0,
+     "value": 786084.0
+    },
     {
      "change": 4060.0,
      "date": "2026-11-13",
@@ -38242,20 +38261,9 @@
      "prev": 820089.0,
      "previous": 820089.0,
      "value": 809647.0
-    },
-    {
-     "change": 21462.0,
-     "date": "2026-07-03",
-     "prev": 798627.0,
-     "previous": 798627.0,
-     "value": 820089.0
     }
    ],
    "points": [
-    [
-     "2021-10-29",
-     759982.0
-    ],
     [
      "2021-11-05",
      753497.0
@@ -39291,11 +39299,22 @@
     [
      "2026-11-13",
      785524.0
+    ],
+    [
+     "2026-11-20",
+     786084.0
     ]
    ]
   },
   "termspread": {
    "history": [
+    {
+     "change": -0.05,
+     "date": "2026-11-20",
+     "prev": 1.47,
+     "previous": 1.47,
+     "value": 1.42
+    },
     {
      "change": 0.16,
      "date": "2026-11-13",
@@ -39428,20 +39447,9 @@
      "prev": 1.54,
      "previous": 1.54,
      "value": 1.47
-    },
-    {
-     "change": -0.07,
-     "date": "2026-06-26",
-     "prev": 1.61,
-     "previous": 1.61,
-     "value": 1.54
     }
    ],
    "points": [
-    [
-     "2021-09-24",
-     2.87
-    ],
     [
      "2021-10-01",
      2.82
@@ -40477,11 +40485,22 @@
     [
      "2026-11-13",
      1.47
+    ],
+    [
+     "2026-11-20",
+     1.42
     ]
    ]
   },
   "turnover": {
    "history": [
+    {
+     "change": 501239.0,
+     "date": "2026-11-20",
+     "prev": 1571002.0,
+     "previous": 1571002.0,
+     "value": 2072241.0
+    },
     {
      "change": -70681.0,
      "date": "2026-11-13",
@@ -40614,20 +40633,9 @@
      "prev": 1719120.0,
      "previous": 1719120.0,
      "value": 1435329.0
-    },
-    {
-     "change": 313060.0,
-     "date": "2026-07-03",
-     "prev": 1406060.0,
-     "previous": 1406060.0,
-     "value": 1719120.0
     }
    ],
    "points": [
-    [
-     "2023-01-13",
-     1067767.0
-    ],
     [
      "2023-01-20",
      1315776.0
@@ -41423,6 +41431,10 @@
     [
      "2026-11-13",
      1571002.0
+    ],
+    [
+     "2026-11-20",
+     2072241.0
     ]
    ]
   },
@@ -41633,6 +41645,20 @@
   "usdinr": {
    "history": [
     {
+     "change": -0.056,
+     "date": "2026-11-27",
+     "prev": 92.97,
+     "previous": 92.97,
+     "value": 92.9139
+    },
+    {
+     "change": -1.23,
+     "date": "2026-11-20",
+     "prev": 94.2,
+     "previous": 94.2,
+     "value": 92.97
+    },
+    {
      "change": 0.06,
      "date": "2026-11-13",
      "prev": 94.14,
@@ -41757,27 +41783,9 @@
      "prev": 95.31,
      "previous": 95.31,
      "value": 96.37
-    },
-    {
-     "change": 0.07,
-     "date": "2026-07-10",
-     "prev": 95.24,
-     "previous": 95.24,
-     "value": 95.31
-    },
-    {
-     "change": 0.76,
-     "date": "2026-07-03",
-     "prev": 94.48,
-     "previous": 94.48,
-     "value": 95.24
     }
    ],
    "points": [
-    [
-     "2021-11-19",
-     74.16
-    ],
     [
      "2021-11-26",
      74.71
@@ -42813,6 +42821,14 @@
     [
      "2026-11-13",
      94.2
+    ],
+    [
+     "2026-11-20",
+     92.97
+    ],
+    [
+     "2026-11-27",
+     92.9139
     ]
    ]
   },
@@ -44103,6 +44119,13 @@
   "yld91": {
    "history": [
     {
+     "change": -0.01,
+     "date": "2026-11-20",
+     "prev": 5.87,
+     "previous": 5.87,
+     "value": 5.86
+    },
+    {
      "change": -0.03,
      "date": "2026-11-13",
      "prev": 5.9,
@@ -44234,20 +44257,9 @@
      "prev": 5.25,
      "previous": 5.25,
      "value": 5.25
-    },
-    {
-     "change": -0.01,
-     "date": "2026-06-26",
-     "prev": 5.26,
-     "previous": 5.26,
-     "value": 5.25
     }
    ],
    "points": [
-    [
-     "2021-09-24",
-     3.34
-    ],
     [
      "2021-10-01",
      3.45
@@ -45283,6 +45295,10 @@
     [
      "2026-11-13",
      5.87
+    ],
+    [
+     "2026-11-20",
+     5.86
     ]
    ]
   }
@@ -45291,7 +45307,7 @@
   {
    "announced_from": "2026-10-07",
    "bp": 25.0,
-   "date": "2026-11-13",
+   "date": "2026-11-20",
    "kind": "setting",
    "name": "Policy repo rate",
    "prev": 5.25,
@@ -45303,7 +45319,7 @@
   {
    "announced_from": "2026-10-07",
    "bp": 25.0,
-   "date": "2026-11-13",
+   "date": "2026-11-20",
    "kind": "setting",
    "name": "SDF rate",
    "prev": 5.0,
@@ -45314,7 +45330,7 @@
   },
   {
    "bp": 25.0,
-   "date": "2026-11-13",
+   "date": "2026-11-20",
    "kind": "setting",
    "name": "MSF rate",
    "prev": 5.5,
@@ -45325,7 +45341,7 @@
   },
   {
    "bp": 25.0,
-   "date": "2026-11-13",
+   "date": "2026-11-20",
    "kind": "setting",
    "name": "Bank rate",
    "prev": 5.5,
@@ -45335,25 +45351,25 @@
    "value": 5.75
   },
   {
-   "date": "2026-11-13",
+   "date": "2026-11-20",
    "kind": "reading",
    "name": "Call money (wtd avg)",
    "src": "weekly WSS",
    "unit": "%",
-   "value": 5.55
+   "value": 5.61
   },
   {
-   "date": "2026-10-15",
+   "date": "2026-11-27",
    "kind": "reading",
    "name": "USD/INR",
    "src": "key rates",
    "unit": "₹/US$",
-   "value": 95.0691
+   "value": 92.9139
   },
   {
    "announced_from": "2025-11-29",
    "bp": -25.0,
-   "date": "2026-11-13",
+   "date": "2026-11-20",
    "kind": "setting",
    "name": "CRR",
    "prev": 3.25,
@@ -45365,7 +45381,7 @@
   {
    "announced_from": "2020-04-11",
    "bp": -25.0,
-   "date": "2026-11-13",
+   "date": "2026-11-20",
    "kind": "setting",
    "name": "SLR",
    "prev": 18.25,
@@ -45375,20 +45391,20 @@
    "value": 18.0
   },
   {
-   "date": "2026-09-30",
+   "date": "2026-10-31",
    "kind": "reading",
    "name": "CPI inflation (released)",
    "src": "key rates",
    "unit": "%",
-   "value": 5.54
+   "value": 6.09
   },
   {
-   "date": "2026-10-02",
+   "date": "2026-11-20",
    "kind": "reading",
    "name": "WACR",
    "src": "key rates",
    "unit": "%",
-   "value": 5.116586
+   "value": 5.60805567
   }
  ]
 }
