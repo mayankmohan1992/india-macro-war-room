@@ -10,6 +10,13 @@
   "group": "Activity",
   "history": [
    {
+    "change": -0.43,
+    "date": "2026-07-01",
+    "prev": 8.23,
+    "previous": 8.23,
+    "value": 7.8
+   },
+   {
     "change": -0.46,
     "date": "2026-04-01",
     "prev": 8.69,
@@ -74,20 +81,20 @@
    }
   ],
   "history_kind": "reading",
-  "history_note": "last 9 published observations of 9 stored",
+  "history_note": "last 10 published observations of 10 stored",
   "id": "gva",
   "kind": "reading",
   "label": "GVA growth, y-o-y (computed)",
   "latest": {
-   "change": -0.46,
-   "date": "2026-04-01",
-   "value": 8.23
+   "change": -0.43,
+   "date": "2026-07-01",
+   "value": 7.8
   },
   "links": {
    "csv": "series/gva.csv",
    "self": "series/gva.json"
   },
-  "period_label": "Q1 FY2026-27",
+  "period_label": "Q2 FY2026-27",
   "points": [
    [
     "2024-04-01",
@@ -124,16 +131,20 @@
    [
     "2026-04-01",
     8.23
+   ],
+   [
+    "2026-07-01",
+    7.8
    ]
   ],
   "release_date": null,
   "scoring_rule": "Computed from published constant-price levels, not a published growth rate. Green 5-8%, watch 3-5% / >8%, red <3%.",
   "series": "act_gva_yoyt",
   "source": "MoSPI NAS quarterly (computed from published levels)",
-  "stale": true,
-  "stale_days": 240,
-  "status": "watch",
-  "status_reason": "8.2% - above-trend growth - check whether it is a base effect",
+  "stale": false,
+  "stale_days": 152,
+  "status": "good",
+  "status_reason": "7.8% - growth in the healthy range",
   "unit": "%"
  },
  "meta": {
@@ -152,19 +163,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-27",
+  "dataset_as_of": "2026-11-30",
   "dataset_as_of_by_frequency": {
    "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
    "monthly": "2026-10-31",
-   "quarterly": "2026-04-01",
+   "quarterly": "2026-07-01",
    "weekly": "2026-11-20"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-28T16:19:39Z",
+  "retrieved_at": "2026-11-30T18:45:39Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

@@ -594,14 +594,14 @@
   "oppi": "oppi",
   "iipcap": "iip_use_based"
  },
- "generated": "2026-11-28 21:49 IST",
- "as_of": "2026-11-27",
+ "generated": "2026-11-30 18:45 UTC",
+ "as_of": "2026-11-30",
  "as_of_by_frequency": {
   "daily": "2026-11-22",
   "weekly": "2026-11-20",
   "fortnightly": "2026-11-15",
   "monthly": "2026-10-31",
-  "quarterly": "2026-04-01"
+  "quarterly": "2026-07-01"
  },
  "cross_checks": [
   {
@@ -619,8 +619,8 @@
  ],
  "verdict": "Stress signals in core indicators",
  "counts": {
-  "good": 20,
-  "watch": 14,
+  "good": 19,
+  "watch": 15,
   "bad": 11
  },
  "tiles": [
@@ -728,7 +728,7 @@
    ],
    "history_note": "last 10 published observations of 10 stored",
    "freq": "monthly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -926,7 +926,7 @@
    ],
    "history_note": "last 20 published observations of 31 stored",
    "freq": "monthly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -1092,7 +1092,7 @@
    ],
    "history_note": "816 published rows in the source table; the setting changed 39 time(s) in that window, the newest 14 are listed",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -1295,7 +1295,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "fortnightly",
-   "stale_days": 12,
+   "stale_days": 15,
    "stale": false
   },
   {
@@ -1498,7 +1498,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "weekly",
-   "stale_days": 12,
+   "stale_days": 15,
    "stale": false
   },
   {
@@ -1701,7 +1701,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -1904,7 +1904,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -2107,7 +2107,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -2310,7 +2310,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "daily",
-   "stale_days": 5,
+   "stale_days": 8,
    "stale": false
   },
   {
@@ -2513,7 +2513,7 @@
    ],
    "history_note": "last 20 published observations of 260 stored",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -2716,7 +2716,7 @@
    ],
    "history_note": "last 20 published observations of 260 stored",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -2919,7 +2919,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 12,
+   "stale_days": 15,
    "stale": false
   },
   {
@@ -3122,7 +3122,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -3325,7 +3325,7 @@
    ],
    "history_note": "last 20 published observations of 260 stored",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -3528,7 +3528,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 12,
+   "stale_days": 15,
    "stale": false
   },
   {
@@ -3731,7 +3731,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 12,
+   "stale_days": 15,
    "stale": false
   },
   {
@@ -3934,7 +3934,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -4137,7 +4137,7 @@
    ],
    "history_note": "last 20 published observations of 260 stored",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -4340,7 +4340,7 @@
    ],
    "history_note": "last 20 published observations of 260 stored",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -4538,7 +4538,7 @@
    ],
    "history_note": "last 20 published observations of 31 stored",
    "freq": "monthly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -4736,7 +4736,7 @@
    ],
    "history_note": "last 20 published observations of 31 stored",
    "freq": "monthly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -4934,7 +4934,7 @@
    ],
    "history_note": "last 20 published observations of 31 stored",
    "freq": "monthly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -5137,7 +5137,7 @@
    ],
    "history_note": "last 20 published observations of 154 stored",
    "freq": "monthly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -5340,7 +5340,7 @@
    ],
    "history_note": "last 20 published observations of 154 stored",
    "freq": "monthly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -5543,7 +5543,7 @@
    ],
    "history_note": "last 20 published observations of 220 stored",
    "freq": "fortnightly",
-   "stale_days": 12,
+   "stale_days": 15,
    "stale": false
   },
   {
@@ -5746,7 +5746,7 @@
    ],
    "history_note": "last 20 published observations of 220 stored",
    "freq": "fortnightly",
-   "stale_days": 12,
+   "stale_days": 15,
    "stale": false
   },
   {
@@ -5949,7 +5949,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -6152,7 +6152,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 224,
+   "stale_days": 227,
    "stale": true
   },
   {
@@ -6355,7 +6355,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -6521,7 +6521,7 @@
    ],
    "history_note": "816 published rows in the source table; the setting changed 15 time(s) in that window, the newest 14 are listed",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -6687,7 +6687,7 @@
    ],
    "history_note": "816 published rows in the source table; the setting changed 16 time(s) in that window, the newest 14 are listed",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -6696,16 +6696,16 @@
    "series_key": "inr_usd",
    "label": "USD/INR",
    "group": "External",
-   "value": 92.9139,
+   "value": 92.5699,
    "unit": "₹",
    "fmt": "num",
-   "period": "2026-11-27",
+   "period": "2026-11-30",
    "period_label": null,
    "released": null,
    "status": "good",
-   "reason": "92.91 (-2.77% over 3m) - rupee appreciating",
+   "reason": "92.57 (-3.13% over 3m) - rupee appreciating",
    "rule": "Direction read over 3 months: a weaker rupee (higher USD/INR) is a stress signal.",
-   "change": -0.056,
+   "change": -0.4,
    "spark": [
     94.6,
     93.21,
@@ -6742,17 +6742,17 @@
     94.14,
     94.2,
     92.97,
-    92.914
+    92.57
    ],
    "chart": "spark",
    "history_kind": "reading",
    "history": [
     {
-     "date": "2026-11-27",
-     "value": 92.9139,
+     "date": "2026-11-30",
+     "value": 92.5699,
      "previous": 92.97,
      "prev": 92.97,
-     "change": -0.056
+     "change": -0.4
     },
     {
      "date": "2026-11-20",
@@ -7093,7 +7093,7 @@
    ],
    "history_note": "last 20 published observations of 260 stored",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -7296,7 +7296,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -7499,7 +7499,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -7702,7 +7702,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -7905,7 +7905,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 27,
+   "stale_days": 30,
    "stale": false
   },
   {
@@ -8108,7 +8108,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 7,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -8279,7 +8279,7 @@
    ],
    "history_note": "last 18 published observations of 18 stored",
    "freq": "monthly",
-   "stale_days": 57,
+   "stale_days": 60,
    "stale": false
   },
   {
@@ -8450,7 +8450,7 @@
    ],
    "history_note": "last 18 published observations of 18 stored",
    "freq": "monthly",
-   "stale_days": 57,
+   "stale_days": 60,
    "stale": false
   },
   {
@@ -8621,7 +8621,7 @@
    ],
    "history_note": "last 18 published observations of 18 stored",
    "freq": "monthly",
-   "stale_days": 57,
+   "stale_days": 60,
    "stale": false
   },
   {
@@ -8630,16 +8630,16 @@
    "series_key": "act_iip_growth",
    "label": "IIP growth, y-o-y",
    "group": "Activity",
-   "value": 6.7,
+   "value": 13.2,
    "unit": "%",
    "fmt": "pct",
-   "period": "2026-09-01",
-   "period_label": "Sep 2026",
-   "released": "2026-10-28",
-   "status": "good",
-   "reason": "6.7% - healthy industrial growth",
+   "period": "2026-10-01",
+   "period_label": "Oct 2026",
+   "released": null,
+   "status": "watch",
+   "reason": "13.2% - very fast - often a base effect rather than real momentum",
    "rule": "The growth rate MoSPI publishes with each month, not one derived here. Green 4-10%, watch 0-4% / >10%, red <0%.",
-   "change": -1.1,
+   "change": 6.9,
    "spark": [
     5.8,
     4.8,
@@ -8659,17 +8659,25 @@
     8.8,
     7.4,
     7.8,
-    6.7
+    6.3,
+    13.2
    ],
    "chart": "spark",
    "history_kind": "reading",
    "history": [
     {
+     "date": "2026-10-01",
+     "value": 13.2,
+     "previous": 6.3,
+     "prev": 6.3,
+     "change": 6.9
+    },
+    {
      "date": "2026-09-01",
-     "value": 6.7,
+     "value": 6.3,
      "previous": 7.8,
      "prev": 7.8,
-     "change": -1.1
+     "change": -1.5
     },
     {
      "date": "2026-08-01",
@@ -8798,9 +8806,9 @@
      "change": null
     }
    ],
-   "history_note": "last 19 published observations of 19 stored",
+   "history_note": "last 20 published observations of 20 stored",
    "freq": "monthly",
-   "stale_days": 87,
+   "stale_days": 60,
    "stale": false
   },
   {
@@ -8809,16 +8817,16 @@
    "series_key": "act_gva_yoyt",
    "label": "GVA growth, y-o-y (computed)",
    "group": "Activity",
-   "value": 8.23,
+   "value": 7.8,
    "unit": "%",
    "fmt": "pct",
-   "period": "2026-04-01",
-   "period_label": "Q1 FY2026-27",
+   "period": "2026-07-01",
+   "period_label": "Q2 FY2026-27",
    "released": null,
-   "status": "watch",
-   "reason": "8.2% - above-trend growth - check whether it is a base effect",
+   "status": "good",
+   "reason": "7.8% - growth in the healthy range",
    "rule": "Computed from published constant-price levels, not a published growth rate. Green 5-8%, watch 3-5% / >8%, red <3%.",
-   "change": -0.46,
+   "change": -0.43,
    "spark": [
     7.46,
     7.01,
@@ -8828,11 +8836,19 @@
     8.31,
     7.59,
     8.69,
-    8.23
+    8.23,
+    7.8
    ],
    "chart": "spark",
    "history_kind": "reading",
    "history": [
+    {
+     "date": "2026-07-01",
+     "value": 7.8,
+     "previous": 8.23,
+     "prev": 8.23,
+     "change": -0.43
+    },
     {
      "date": "2026-04-01",
      "value": 8.23,
@@ -8897,10 +8913,10 @@
      "change": null
     }
    ],
-   "history_note": "last 9 published observations of 9 stored",
+   "history_note": "last 10 published observations of 10 stored",
    "freq": "quarterly",
-   "stale_days": 240,
-   "stale": true
+   "stale_days": 152,
+   "stale": false
   },
   {
    "id": "oppi",
@@ -9006,7 +9022,7 @@
    ],
    "history_note": "last 10 published observations of 10 stored",
    "freq": "monthly",
-   "stale_days": 57,
+   "stale_days": 60,
    "stale": false
   },
   {
@@ -9015,16 +9031,16 @@
    "series_key": "act_iip_capital",
    "label": "IIP capital goods growth, y-o-y",
    "group": "Activity",
-   "value": 10.4,
+   "value": 22.5,
    "unit": "%",
    "fmt": "pct",
-   "period": "2026-09-01",
-   "period_label": "Sep 2026",
-   "released": "2026-10-28",
-   "status": "good",
-   "reason": "10.4% - capital goods expanding - investment is running",
+   "period": "2026-10-01",
+   "period_label": "Oct 2026",
+   "released": null,
+   "status": "watch",
+   "reason": "22.5% - very fast - check the base before reading it as a boom",
    "rule": "The use-based category MoSPI publishes, not a figure derived here. Green 4-15%, watch 0-4% / >15%, red <0%.",
-   "change": -5.5,
+   "change": 11.3,
    "spark": [
     8.3,
     8.3,
@@ -9046,17 +9062,25 @@
     17.9,
     19.0,
     15.9,
-    10.4
+    11.2,
+    22.5
    ],
    "chart": "spark",
    "history_kind": "reading",
    "history": [
     {
+     "date": "2026-10-01",
+     "value": 22.5,
+     "previous": 11.2,
+     "prev": 11.2,
+     "change": 11.3
+    },
+    {
      "date": "2026-09-01",
-     "value": 10.4,
+     "value": 11.2,
      "previous": 15.9,
      "prev": 15.9,
-     "change": -5.5
+     "change": -4.7
     },
     {
      "date": "2026-08-01",
@@ -9183,25 +9207,18 @@
      "previous": 8.3,
      "prev": 8.3,
      "change": 5.9
-    },
-    {
-     "date": "2025-02-01",
-     "value": 8.3,
-     "previous": 8.3,
-     "prev": 8.3,
-     "change": 0.0
     }
    ],
-   "history_note": "last 20 published observations of 21 stored",
+   "history_note": "last 20 published observations of 22 stored",
    "freq": "monthly",
-   "stale_days": 87,
+   "stale_days": 60,
    "stale": false
   }
  ],
  "dead_series": {
   "tbcmb": {
    "last": "2020-08-14",
-   "days": 2296,
+   "days": 2299,
    "label": "Cash Management Bills outstanding"
   }
  },
@@ -9996,7 +10013,11 @@
     ],
     [
      "2026-09-01",
-     124.3
+     123.8
+    ],
+    [
+     "2026-10-01",
+     126.3
     ]
    ]
   },
@@ -10079,7 +10100,11 @@
     ],
     [
      "2026-09-01",
-     6.7
+     6.3
+    ],
+    [
+     "2026-10-01",
+     13.2
     ]
    ]
   },
@@ -10170,7 +10195,11 @@
     ],
     [
      "2026-09-01",
-     4.0
+     4.2
+    ],
+    [
+     "2026-10-01",
+     8.0
     ]
    ]
   },
@@ -10261,7 +10290,11 @@
     ],
     [
      "2026-09-01",
-     10.4
+     11.2
+    ],
+    [
+     "2026-10-01",
+     22.5
     ]
    ]
   },
@@ -10352,7 +10385,11 @@
     ],
     [
      "2026-09-01",
-     12.2
+     9.7
+    ],
+    [
+     "2026-10-01",
+     15.4
     ]
    ]
   },
@@ -10443,7 +10480,11 @@
     ],
     [
      "2026-09-01",
-     6.0
+     6.5
+    ],
+    [
+     "2026-10-01",
+     21.4
     ]
    ]
   },
@@ -10534,7 +10575,11 @@
     ],
     [
      "2026-09-01",
-     1.4
+     1.0
+    ],
+    [
+     "2026-10-01",
+     11.4
     ]
    ]
   },
@@ -10594,6 +10639,10 @@
     [
      "2026-04-01",
      7382453.0
+    ],
+    [
+     "2026-07-01",
+     7402618.0
     ]
    ]
   },
@@ -10637,6 +10686,10 @@
     [
      "2026-04-01",
      8.23
+    ],
+    [
+     "2026-07-01",
+     7.8
     ]
    ]
   },
@@ -40437,8 +40490,8 @@
      92.97
     ],
     [
-     "2026-11-27",
-     92.9139
+     "2026-11-30",
+     92.5699
     ]
    ]
   },
@@ -72343,13 +72396,6 @@
  "key_rates": [
   {
    "currencyDesc": null,
-   "rate": 3,
-   "name": "Cash Reserve Ratio",
-   "timeMonth": null,
-   "timeDate": 1764354600000
-  },
-  {
-   "currencyDesc": null,
    "rate": 5.5,
    "name": "Policy Repo Rate",
    "timeMonth": null,
@@ -72364,10 +72410,10 @@
   },
   {
    "currencyDesc": null,
-   "rate": 5.25,
-   "name": "Standing Deposit Facility (SDF) Rate",
+   "rate": 3,
+   "name": "Cash Reserve Ratio",
    "timeMonth": null,
-   "timeDate": 1791311400000
+   "timeDate": 1764354600000
   },
   {
    "currencyDesc": null,
@@ -72375,6 +72421,13 @@
    "name": "Reverse Repo Rate",
    "timeMonth": null,
    "timeDate": 1590085800000
+  },
+  {
+   "currencyDesc": null,
+   "rate": 5.25,
+   "name": "Standing Deposit Facility (SDF) Rate",
+   "timeMonth": null,
+   "timeDate": 1791311400000
   },
   {
    "currencyDesc": null,
@@ -72392,10 +72445,10 @@
   },
   {
    "currencyDesc": "US Dollar",
-   "rate": 92.9139,
+   "rate": 92.5699,
    "name": "Exchange Rate",
    "timeMonth": "NOV-2026",
-   "timeDate": 1795717800000
+   "timeDate": 1795977000000
   }
  ],
  "snapshot": [
@@ -72457,8 +72510,8 @@
    "name": "USD/INR",
    "unit": "₹/US$",
    "kind": "reading",
-   "value": 92.9139,
-   "date": "2026-11-27",
+   "value": 92.5699,
+   "date": "2026-11-30",
    "src": "key rates"
   },
   {

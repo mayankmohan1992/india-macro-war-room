@@ -30,7 +30,7 @@ rbicredit,RBI credit to the Centre,93392.0,₹ crore,2026-04-17,watch,-6882.0
 rupeesec,RBI rupee securities,22.47,%,2026-11-20,watch,0.6
 crr,Cash Reserve Ratio,3.0,%,2026-11-20,good,
 slr,Statutory Liquidity Ratio,18.0,%,2026-11-20,watch,
-usdinr,USD/INR,92.9139,₹,2026-11-27,good,-0.056
+usdinr,USD/INR,92.5699,₹,2026-11-30,good,-0.4
 termspread,Term spread (10y − 91d),1.42,pp,2026-11-20,good,-0.05
 gold,RBI gold holdings,-5.98,%,2026-11-20,bad,-3.99
 invest,SCB investments growth,9.26,%,2026-10-31,good,-0.23
@@ -40,7 +40,7 @@ notes,Notes in circulation growth,14.71,%,2026-11-20,bad,-0.56
 ur,Unemployment rate (15+),4.9,%,2026-10-01,good,-0.1
 lfpr,Labour force participation (15+),55.7,%,2026-10-01,good,0.2
 wpr,Worker population ratio (15+),53.0,%,2026-10-01,good,0.3
-iip,"IIP growth, y-o-y",6.7,%,2026-09-01,good,-1.1
-gva,"GVA growth, y-o-y (computed)",8.23,%,2026-04-01,watch,-0.46
+iip,"IIP growth, y-o-y",13.2,%,2026-10-01,watch,6.9
+gva,"GVA growth, y-o-y (computed)",7.8,%,2026-07-01,good,-0.43
 oppi,"Producer price inflation, y-o-y",12.07,%,2026-10-01,watch,0.68
-iipcap,"IIP capital goods growth, y-o-y",10.4,%,2026-09-01,good,-5.5
+iipcap,"IIP capital goods growth, y-o-y",22.5,%,2026-10-01,watch,11.3

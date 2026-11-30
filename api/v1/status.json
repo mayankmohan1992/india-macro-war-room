@@ -1,13 +1,13 @@
 {
- "bytes": 1480173,
+ "bytes": 1480968,
  "counts": {
   "bad": 11,
-  "good": 20,
-  "watch": 14
+  "good": 19,
+  "watch": 15
  },
- "dataset_sha256": "fbd5846d5480c31cc8258ac6d17743e95d4f3f3b86a4808a8636dfdd066a6238",
+ "dataset_sha256": "ea8c9e9718ce1c383b52f73b8453e477ec2afae0f6ee611bfafa65d1d7614084",
  "files": 101,
- "generated_at": "2026-11-28T16:19:39Z",
+ "generated_at": "2026-11-30T18:45:39Z",
  "meta": {
   "api_version": "v1",
   "cross_checks": [
@@ -24,23 +24,23 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-27",
+  "dataset_as_of": "2026-11-30",
   "dataset_as_of_by_frequency": {
    "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
    "monthly": "2026-10-31",
-   "quarterly": "2026-04-01",
+   "quarterly": "2026-07-01",
    "weekly": "2026-11-20"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-28T16:19:39Z",
+  "retrieved_at": "2026-11-30T18:45:39Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  },
  "project_version": "1.2.0",
- "series_points": 9344,
+ "series_points": 9347,
  "verdict": "Stress signals in core indicators"
 }

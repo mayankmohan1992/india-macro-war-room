@@ -182,8 +182,8 @@
    ],
    "description": "weekly WSS INR/US$ = portal daily FBIL reference rate",
    "status": "pass",
-   "residual": 0.060342,
-   "detail": "different observation dates (2026-11-20 weekly vs 2026-11-27 daily) - values 92.9700 vs 92.9139, consistent"
+   "residual": 0.430354,
+   "detail": "different observation dates (2026-11-20 weekly vs 2026-11-30 daily) - values 92.9700 vs 92.5699, consistent"
   },
   {
    "id": "cpi_published_vs_derived",
@@ -218,7 +218,7 @@
    "description": "MoSPI's published IIP growth = growth recomputed from MoSPI's own index",
    "status": "pass",
    "residual": 0.049573,
-   "detail": "7 months compared; worst gap 0.050pp at 2026-07-01"
+   "detail": "8 months compared; worst gap 0.050pp at 2026-07-01"
   },
   {
    "id": "mospi_oppi_yoy",
