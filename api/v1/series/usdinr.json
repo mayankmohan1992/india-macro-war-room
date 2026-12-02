@@ -10,11 +10,11 @@
   "group": "External",
   "history": [
    {
-    "change": -0.4,
-    "date": "2026-11-30",
+    "change": -0.924,
+    "date": "2026-12-01",
     "prev": 92.97,
     "previous": 92.97,
-    "value": 92.5699
+    "value": 92.0456
    },
    {
     "change": -1.23,
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "USD/INR",
   "latest": {
-   "change": -0.4,
-   "date": "2026-11-30",
-   "value": 92.5699
+   "change": -0.924,
+   "date": "2026-12-01",
+   "value": 92.0456
   },
   "links": {
    "csv": "series/usdinr.csv",
@@ -1207,8 +1207,8 @@
     92.97
    ],
    [
-    "2026-11-30",
-    92.5699
+    "2026-12-01",
+    92.0456
    ]
   ],
   "release_date": null,
@@ -1218,7 +1218,7 @@
   "stale": false,
   "stale_days": 0,
   "status": "good",
-  "status_reason": "92.57 (-3.13% over 3m) - rupee appreciating",
+  "status_reason": "92.05 (-2.59% over 3m) - rupee appreciating",
   "unit": "₹"
  },
  "meta": {
@@ -1237,7 +1237,7 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-11-30",
+  "dataset_as_of": "2026-12-01",
   "dataset_as_of_by_frequency": {
    "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
@@ -1249,7 +1249,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-11-30T18:45:39Z",
+  "retrieved_at": "2026-12-02T01:38:57Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }
