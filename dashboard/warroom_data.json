@@ -594,8 +594,8 @@
   "oppi": "oppi",
   "iipcap": "iip_use_based"
  },
- "generated": "2026-12-02 01:38 UTC",
- "as_of": "2026-12-01",
+ "generated": "2026-12-03 06:35 UTC",
+ "as_of": "2026-12-02",
  "as_of_by_frequency": {
   "daily": "2026-11-22",
   "weekly": "2026-11-20",
@@ -728,7 +728,7 @@
    ],
    "history_note": "last 10 published observations of 10 stored",
    "freq": "monthly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -926,7 +926,7 @@
    ],
    "history_note": "last 20 published observations of 31 stored",
    "freq": "monthly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -1092,7 +1092,7 @@
    ],
    "history_note": "816 published rows in the source table; the setting changed 39 time(s) in that window, the newest 14 are listed",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -1295,7 +1295,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "fortnightly",
-   "stale_days": 16,
+   "stale_days": 17,
    "stale": false
   },
   {
@@ -1498,7 +1498,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "weekly",
-   "stale_days": 16,
+   "stale_days": 17,
    "stale": false
   },
   {
@@ -1701,7 +1701,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -1904,7 +1904,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -2107,7 +2107,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -2310,7 +2310,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "daily",
-   "stale_days": 9,
+   "stale_days": 10,
    "stale": false
   },
   {
@@ -2513,7 +2513,7 @@
    ],
    "history_note": "last 20 published observations of 260 stored",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -2716,7 +2716,7 @@
    ],
    "history_note": "last 20 published observations of 260 stored",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -2919,7 +2919,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 16,
+   "stale_days": 17,
    "stale": false
   },
   {
@@ -3122,7 +3122,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -3325,7 +3325,7 @@
    ],
    "history_note": "last 20 published observations of 260 stored",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -3528,7 +3528,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 16,
+   "stale_days": 17,
    "stale": false
   },
   {
@@ -3731,7 +3731,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 16,
+   "stale_days": 17,
    "stale": false
   },
   {
@@ -3934,7 +3934,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -4137,7 +4137,7 @@
    ],
    "history_note": "last 20 published observations of 260 stored",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -4340,7 +4340,7 @@
    ],
    "history_note": "last 20 published observations of 260 stored",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -4538,7 +4538,7 @@
    ],
    "history_note": "last 20 published observations of 31 stored",
    "freq": "monthly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -4736,7 +4736,7 @@
    ],
    "history_note": "last 20 published observations of 31 stored",
    "freq": "monthly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -4934,7 +4934,7 @@
    ],
    "history_note": "last 20 published observations of 31 stored",
    "freq": "monthly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -5137,7 +5137,7 @@
    ],
    "history_note": "last 20 published observations of 154 stored",
    "freq": "monthly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -5340,7 +5340,7 @@
    ],
    "history_note": "last 20 published observations of 154 stored",
    "freq": "monthly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -5543,7 +5543,7 @@
    ],
    "history_note": "last 20 published observations of 220 stored",
    "freq": "fortnightly",
-   "stale_days": 16,
+   "stale_days": 17,
    "stale": false
   },
   {
@@ -5746,7 +5746,7 @@
    ],
    "history_note": "last 20 published observations of 220 stored",
    "freq": "fortnightly",
-   "stale_days": 16,
+   "stale_days": 17,
    "stale": false
   },
   {
@@ -5949,7 +5949,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -6152,7 +6152,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 228,
+   "stale_days": 229,
    "stale": true
   },
   {
@@ -6355,7 +6355,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -6521,7 +6521,7 @@
    ],
    "history_note": "816 published rows in the source table; the setting changed 15 time(s) in that window, the newest 14 are listed",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -6687,7 +6687,7 @@
    ],
    "history_note": "816 published rows in the source table; the setting changed 16 time(s) in that window, the newest 14 are listed",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -6696,16 +6696,16 @@
    "series_key": "inr_usd",
    "label": "USD/INR",
    "group": "External",
-   "value": 92.0456,
+   "value": 92.9318,
    "unit": "₹",
    "fmt": "num",
-   "period": "2026-12-01",
+   "period": "2026-12-02",
    "period_label": null,
    "released": null,
    "status": "good",
-   "reason": "92.05 (-2.59% over 3m) - rupee appreciating",
+   "reason": "92.93 (-1.65% over 3m) - rupee appreciating",
    "rule": "Direction read over 3 months: a weaker rupee (higher USD/INR) is a stress signal.",
-   "change": -0.924,
+   "change": -0.038,
    "spark": [
     94.6,
     93.21,
@@ -6742,17 +6742,17 @@
     94.14,
     94.2,
     92.97,
-    92.046
+    92.932
    ],
    "chart": "spark",
    "history_kind": "reading",
    "history": [
     {
-     "date": "2026-12-01",
-     "value": 92.0456,
+     "date": "2026-12-02",
+     "value": 92.9318,
      "previous": 92.97,
      "prev": 92.97,
-     "change": -0.924
+     "change": -0.038
     },
     {
      "date": "2026-11-20",
@@ -7093,7 +7093,7 @@
    ],
    "history_note": "last 20 published observations of 260 stored",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -7296,7 +7296,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -7499,7 +7499,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -7702,7 +7702,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -7905,7 +7905,7 @@
    ],
    "history_note": "last 20 published observations of 200 stored",
    "freq": "fortnightly",
-   "stale_days": 31,
+   "stale_days": 32,
    "stale": false
   },
   {
@@ -8108,7 +8108,7 @@
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 11,
+   "stale_days": 12,
    "stale": false
   },
   {
@@ -8279,7 +8279,7 @@
    ],
    "history_note": "last 18 published observations of 18 stored",
    "freq": "monthly",
-   "stale_days": 61,
+   "stale_days": 62,
    "stale": false
   },
   {
@@ -8450,7 +8450,7 @@
    ],
    "history_note": "last 18 published observations of 18 stored",
    "freq": "monthly",
-   "stale_days": 61,
+   "stale_days": 62,
    "stale": false
   },
   {
@@ -8621,7 +8621,7 @@
    ],
    "history_note": "last 18 published observations of 18 stored",
    "freq": "monthly",
-   "stale_days": 61,
+   "stale_days": 62,
    "stale": false
   },
   {
@@ -8808,7 +8808,7 @@
    ],
    "history_note": "last 20 published observations of 20 stored",
    "freq": "monthly",
-   "stale_days": 61,
+   "stale_days": 62,
    "stale": false
   },
   {
@@ -8915,7 +8915,7 @@
    ],
    "history_note": "last 10 published observations of 10 stored",
    "freq": "quarterly",
-   "stale_days": 153,
+   "stale_days": 154,
    "stale": false
   },
   {
@@ -9022,7 +9022,7 @@
    ],
    "history_note": "last 10 published observations of 10 stored",
    "freq": "monthly",
-   "stale_days": 61,
+   "stale_days": 62,
    "stale": false
   },
   {
@@ -9211,14 +9211,14 @@
    ],
    "history_note": "last 20 published observations of 22 stored",
    "freq": "monthly",
-   "stale_days": 61,
+   "stale_days": 62,
    "stale": false
   }
  ],
  "dead_series": {
   "tbcmb": {
    "last": "2020-08-14",
-   "days": 2300,
+   "days": 2301,
    "label": "Cash Management Bills outstanding"
   }
  },
@@ -40494,8 +40494,8 @@
      92.97
     ],
     [
-     "2026-12-01",
-     92.0456
+     "2026-12-02",
+     92.9318
     ]
    ]
   },
@@ -72400,17 +72400,10 @@
  "key_rates": [
   {
    "currencyDesc": null,
-   "rate": 3.35,
-   "name": "Reverse Repo Rate",
+   "rate": 18,
+   "name": "Statutory Liquidity Ratio",
    "timeMonth": null,
-   "timeDate": 1590085800000
-  },
-  {
-   "currencyDesc": null,
-   "rate": 5.5,
-   "name": "Policy Repo Rate",
-   "timeMonth": null,
-   "timeDate": 1791311400000
+   "timeDate": 1586543400000
   },
   {
    "currencyDesc": null,
@@ -72428,10 +72421,17 @@
   },
   {
    "currencyDesc": null,
-   "rate": 18,
-   "name": "Statutory Liquidity Ratio",
+   "rate": 5.5,
+   "name": "Policy Repo Rate",
    "timeMonth": null,
-   "timeDate": 1586543400000
+   "timeDate": 1791311400000
+  },
+  {
+   "currencyDesc": null,
+   "rate": 3.35,
+   "name": "Reverse Repo Rate",
+   "timeMonth": null,
+   "timeDate": 1590085800000
   },
   {
    "currencyDesc": null,
@@ -72449,10 +72449,10 @@
   },
   {
    "currencyDesc": "US Dollar",
-   "rate": 92.0456,
+   "rate": 92.9318,
    "name": "Exchange Rate",
    "timeMonth": "DEC-2026",
-   "timeDate": 1796063400000
+   "timeDate": 1796149800000
   }
  ],
  "snapshot": [
@@ -72514,8 +72514,8 @@
    "name": "USD/INR",
    "unit": "₹/US$",
    "kind": "reading",
-   "value": 92.0456,
-   "date": "2026-12-01",
+   "value": 92.9318,
+   "date": "2026-12-02",
    "src": "key rates"
   },
   {

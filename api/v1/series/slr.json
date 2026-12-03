@@ -3400,7 +3400,7 @@
   },
   "source": "RBI r10",
   "stale": false,
-  "stale_days": 11,
+  "stale_days": 12,
   "status": "watch",
   "status_reason": "a 25bp cut on 2020-04-17 took it from 18.25% to 18.00%; the rate has been unchanged in all 344 weekly rows published since",
   "unit": "%"
@@ -3421,7 +3421,7 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-01",
+  "dataset_as_of": "2026-12-02",
   "dataset_as_of_by_frequency": {
    "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
@@ -3433,7 +3433,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-02T01:38:57Z",
+  "retrieved_at": "2026-12-03T06:35:58Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

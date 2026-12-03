@@ -2,7 +2,7 @@
 
 # Data dictionary
 
-**45 indicators** · dataset as-of **2026-12-01** · generated 2026-12-02 01:38 UTC
+**45 indicators** · dataset as-of **2026-12-02** · generated 2026-12-03 06:35 UTC
 
 Every series is derived from a published RBI table; `kind` distinguishes a policy **setting** (a rate that changes occasionally, dated by when it took effect) from a **reading** (an observation dated by the period it covers). Values are in the unit shown; growth rates are year-on-year per cent unless stated otherwise.
 
@@ -40,7 +40,7 @@ Machine-readable equivalents: `api/v1/index.json` (catalogue), `api/v1/series/<i
 | `fwd3m` | 3-month US$ forward premia | % | reading | weekly | 5.53 | 2026-11-20 | RBI r10 (weekly WSS) | [US dollar forward premia (1, 3 and 6 months), per cent per annum](https://www.fbil.org.in/uploads/REVISED_ETHODOLOGY_FOR_FORWARD_PREMIA_AND_MIFOR_CURVE_4b25a32468.pdf) |
 | `fxa` | Net FX assets (banking sector) | % | reading | fortnightly | 11.38 | 2026-11-15 | RBI r13 | [Net foreign exchange assets of the banking sector](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=17618) |
 | `gold` | RBI gold holdings | % | reading | weekly | -5.98 | 2026-11-20 | RBI r39 | [RBI gold holdings (gold component of the reserves)](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
-| `usdinr` | USD/INR | ₹ | reading | weekly | 92.0456 | 2026-12-01 | RBI r10 (weekly) + DBIE key rates (daily) | [USD/INR and EUR/INR spot exchange rates (Reference Rate)](https://www.fbil.org.in/securities?mq=o&op=referencerate) |
+| `usdinr` | USD/INR | ₹ | reading | weekly | 92.9318 | 2026-12-02 | RBI r10 (weekly) + DBIE key rates (daily) | [USD/INR and EUR/INR spot exchange rates (Reference Rate)](https://www.fbil.org.in/securities?mq=o&op=referencerate) |
 
 ## Fiscal
 

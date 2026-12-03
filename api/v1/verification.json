@@ -182,8 +182,8 @@
    ],
    "description": "weekly WSS INR/US$ = portal daily FBIL reference rate",
    "status": "pass",
-   "residual": 0.994299,
-   "detail": "different observation dates (2026-11-20 weekly vs 2026-12-01 daily) - values 92.9700 vs 92.0456, consistent"
+   "residual": 0.041089,
+   "detail": "different observation dates (2026-11-20 weekly vs 2026-12-02 daily) - values 92.9700 vs 92.9318, consistent"
   },
   {
    "id": "cpi_published_vs_derived",

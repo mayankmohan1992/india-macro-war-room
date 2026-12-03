@@ -1132,7 +1132,7 @@
   "series": "rbi_govt_level",
   "source": "RBI r39",
   "stale": true,
-  "stale_days": 228,
+  "stale_days": 229,
   "status": "watch",
   "status_reason": "₹93,392 cr as last reported on 2026-04-17; the RBI table carries no value for this line on any later date (a nil balance is published as a blank cell)",
   "unit": "₹ crore"
@@ -1153,7 +1153,7 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-01",
+  "dataset_as_of": "2026-12-02",
   "dataset_as_of_by_frequency": {
    "daily": "2026-11-22",
    "fortnightly": "2026-11-15",
@@ -1165,7 +1165,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-02T01:38:57Z",
+  "retrieved_at": "2026-12-03T06:35:58Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }
