@@ -10,144 +10,144 @@
   "group": "Liquidity",
   "history": [
    {
-    "change": 3850.636,
-    "date": "2026-11-22",
-    "prev": -154283.636,
-    "previous": -154283.636,
-    "value": -150433.0
+    "change": -3647.182,
+    "date": "2026-12-13",
+    "prev": -71629.045,
+    "previous": -71629.045,
+    "value": -75276.227
    },
    {
-    "change": 2339.637,
-    "date": "2026-11-21",
-    "prev": -156623.273,
-    "previous": -156623.273,
-    "value": -154283.636
+    "change": -3870.272,
+    "date": "2026-12-12",
+    "prev": -67758.773,
+    "previous": -67758.773,
+    "value": -71629.045
    },
    {
-    "change": 4457.5,
-    "date": "2026-11-20",
-    "prev": -161080.773,
-    "previous": -161080.773,
-    "value": -156623.273
+    "change": -2624.682,
+    "date": "2026-12-11",
+    "prev": -65134.091,
+    "previous": -65134.091,
+    "value": -67758.773
    },
    {
-    "change": 2262.136,
-    "date": "2026-11-19",
-    "prev": -163342.909,
-    "previous": -163342.909,
-    "value": -161080.773
+    "change": -1240.909,
+    "date": "2026-12-10",
+    "prev": -63893.182,
+    "previous": -63893.182,
+    "value": -65134.091
    },
    {
-    "change": 2600.591,
-    "date": "2026-11-18",
-    "prev": -165943.5,
-    "previous": -165943.5,
-    "value": -163342.909
+    "change": 1087.454,
+    "date": "2026-12-09",
+    "prev": -64980.636,
+    "previous": -64980.636,
+    "value": -63893.182
    },
    {
-    "change": -5650.364,
-    "date": "2026-11-17",
-    "prev": -160293.136,
-    "previous": -160293.136,
-    "value": -165943.5
+    "change": 5192.909,
+    "date": "2026-12-08",
+    "prev": -70173.545,
+    "previous": -70173.545,
+    "value": -64980.636
    },
    {
-    "change": 1248.046,
-    "date": "2026-11-16",
-    "prev": -161541.182,
-    "previous": -161541.182,
-    "value": -160293.136
+    "change": 3398.682,
+    "date": "2026-12-07",
+    "prev": -73572.227,
+    "previous": -73572.227,
+    "value": -70173.545
    },
    {
-    "change": 1562.818,
-    "date": "2026-11-15",
-    "prev": -163104.0,
-    "previous": -163104.0,
-    "value": -161541.182
+    "change": -525.772,
+    "date": "2026-12-06",
+    "prev": -73046.455,
+    "previous": -73046.455,
+    "value": -73572.227
    },
    {
-    "change": -793.864,
-    "date": "2026-11-14",
-    "prev": -162310.136,
-    "previous": -162310.136,
-    "value": -163104.0
+    "change": 1557.545,
+    "date": "2026-12-05",
+    "prev": -74604.0,
+    "previous": -74604.0,
+    "value": -73046.455
    },
    {
-    "change": -3314.545,
-    "date": "2026-11-13",
-    "prev": -158995.591,
-    "previous": -158995.591,
-    "value": -162310.136
+    "change": 3369.045,
+    "date": "2026-12-04",
+    "prev": -77973.045,
+    "previous": -77973.045,
+    "value": -74604.0
    },
    {
-    "change": -4802.727,
-    "date": "2026-11-12",
-    "prev": -154192.864,
-    "previous": -154192.864,
-    "value": -158995.591
+    "change": 8709.0,
+    "date": "2026-12-03",
+    "prev": -86682.045,
+    "previous": -86682.045,
+    "value": -77973.045
    },
    {
-    "change": -3487.728,
-    "date": "2026-11-11",
-    "prev": -150705.136,
-    "previous": -150705.136,
-    "value": -154192.864
+    "change": 9089.91,
+    "date": "2026-12-02",
+    "prev": -95771.955,
+    "previous": -95771.955,
+    "value": -86682.045
    },
    {
-    "change": -5175.727,
-    "date": "2026-11-10",
-    "prev": -145529.409,
-    "previous": -145529.409,
-    "value": -150705.136
+    "change": 4894.363,
+    "date": "2026-12-01",
+    "prev": -100666.318,
+    "previous": -100666.318,
+    "value": -95771.955
    },
    {
-    "change": -643.409,
-    "date": "2026-11-09",
-    "prev": -144886.0,
-    "previous": -144886.0,
-    "value": -145529.409
+    "change": 4732.591,
+    "date": "2026-11-30",
+    "prev": -105398.909,
+    "previous": -105398.909,
+    "value": -100666.318
    },
    {
-    "change": -477.318,
-    "date": "2026-11-08",
-    "prev": -144408.682,
-    "previous": -144408.682,
-    "value": -144886.0
+    "change": 3342.409,
+    "date": "2026-11-29",
+    "prev": -108741.318,
+    "previous": -108741.318,
+    "value": -105398.909
    },
    {
-    "change": 148.454,
-    "date": "2026-11-07",
-    "prev": -144557.136,
-    "previous": -144557.136,
-    "value": -144408.682
+    "change": 6401.409,
+    "date": "2026-11-28",
+    "prev": -115142.727,
+    "previous": -115142.727,
+    "value": -108741.318
    },
    {
-    "change": -1270.045,
-    "date": "2026-11-06",
-    "prev": -143287.091,
-    "previous": -143287.091,
-    "value": -144557.136
+    "change": 8542.046,
+    "date": "2026-11-27",
+    "prev": -123684.773,
+    "previous": -123684.773,
+    "value": -115142.727
    },
    {
-    "change": -1260.0,
-    "date": "2026-11-05",
-    "prev": -142027.091,
-    "previous": -142027.091,
-    "value": -143287.091
+    "change": 7473.136,
+    "date": "2026-11-26",
+    "prev": -131157.909,
+    "previous": -131157.909,
+    "value": -123684.773
    },
    {
-    "change": 1367.727,
-    "date": "2026-11-04",
-    "prev": -143394.818,
-    "previous": -143394.818,
-    "value": -142027.091
+    "change": 7472.273,
+    "date": "2026-11-25",
+    "prev": -138630.182,
+    "previous": -138630.182,
+    "value": -131157.909
    },
    {
-    "change": 2303.682,
-    "date": "2026-11-03",
-    "prev": -145698.5,
-    "previous": -145698.5,
-    "value": -143394.818
+    "change": 3708.727,
+    "date": "2026-11-24",
+    "prev": -142338.909,
+    "previous": -142338.909,
+    "value": -138630.182
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "Liquidity (1-month avg net ops)",
   "latest": {
-   "change": 3850.636,
-   "date": "2026-11-22",
-   "value": -150433.0
+   "change": -3647.182,
+   "date": "2026-12-13",
+   "value": -75276.227
   },
   "links": {
    "csv": "series/liquidity.csv",
@@ -166,90 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2026-05-07",
-    -270604.091
-   ],
-   [
-    "2026-05-08",
-    -267796.091
-   ],
-   [
-    "2026-05-09",
-    -254811.045
-   ],
-   [
-    "2026-05-10",
-    -252560.227
-   ],
-   [
-    "2026-05-11",
-    -250747.318
-   ],
-   [
-    "2026-05-12",
-    -249824.318
-   ],
-   [
-    "2026-05-13",
-    -252545.591
-   ],
-   [
-    "2026-05-14",
-    -254966.773
-   ],
-   [
-    "2026-05-15",
-    -259887.545
-   ],
-   [
-    "2026-05-16",
-    -253558.136
-   ],
-   [
-    "2026-05-17",
-    -245885.727
-   ],
-   [
-    "2026-05-18",
-    -240260.636
-   ],
-   [
-    "2026-05-19",
-    -233455.955
-   ],
-   [
-    "2026-05-20",
-    -226431.136
-   ],
-   [
-    "2026-05-21",
-    -218910.636
-   ],
-   [
-    "2026-05-22",
-    -211159.227
-   ],
-   [
-    "2026-05-23",
-    -209361.818
-   ],
-   [
-    "2026-05-24",
-    -206088.227
-   ],
-   [
-    "2026-05-25",
-    -199454.909
-   ],
-   [
-    "2026-05-26",
-    -194337.818
-   ],
-   [
-    "2026-05-27",
-    -188714.727
-   ],
    [
     "2026-05-28",
     -183553.045
@@ -965,6 +881,90 @@
    [
     "2026-11-22",
     -150433.0
+   ],
+   [
+    "2026-11-23",
+    -142338.909
+   ],
+   [
+    "2026-11-24",
+    -138630.182
+   ],
+   [
+    "2026-11-25",
+    -131157.909
+   ],
+   [
+    "2026-11-26",
+    -123684.773
+   ],
+   [
+    "2026-11-27",
+    -115142.727
+   ],
+   [
+    "2026-11-28",
+    -108741.318
+   ],
+   [
+    "2026-11-29",
+    -105398.909
+   ],
+   [
+    "2026-11-30",
+    -100666.318
+   ],
+   [
+    "2026-12-01",
+    -95771.955
+   ],
+   [
+    "2026-12-02",
+    -86682.045
+   ],
+   [
+    "2026-12-03",
+    -77973.045
+   ],
+   [
+    "2026-12-04",
+    -74604.0
+   ],
+   [
+    "2026-12-05",
+    -73046.455
+   ],
+   [
+    "2026-12-06",
+    -73572.227
+   ],
+   [
+    "2026-12-07",
+    -70173.545
+   ],
+   [
+    "2026-12-08",
+    -64980.636
+   ],
+   [
+    "2026-12-09",
+    -63893.182
+   ],
+   [
+    "2026-12-10",
+    -65134.091
+   ],
+   [
+    "2026-12-11",
+    -67758.773
+   ],
+   [
+    "2026-12-12",
+    -71629.045
+   ],
+   [
+    "2026-12-13",
+    -75276.227
    ]
   ],
   "release_date": null,
@@ -972,9 +972,9 @@
   "series": "laf_net_30d",
   "source": "RBI r8",
   "stale": false,
-  "stale_days": 10,
+  "stale_days": 5,
   "status": "good",
-  "status_reason": "-150,433 cr (-1.5 lakh cr), +109,997 cr vs 3 months ago - liquidity easing - the 1-month average is over ₹25k cr less absorbed than a quarter ago",
+  "status_reason": "-75,276 cr (-0.8 lakh cr), +398,140 cr vs 3 months ago - liquidity easing - the 1-month average is over ₹25k cr less absorbed than a quarter ago",
   "unit": "₹ crore"
  },
  "meta": {
@@ -985,7 +985,7 @@
     "computed_series": "cpi_yoy",
     "indicator": "cpi",
     "max_abs_diff_pp": 0.08,
-    "months_compared": 10,
+    "months_compared": 11,
     "note": "The published figure is quoted on the headline; the index-derived series is the long history drawn on the chart. The index is published rounded to one decimal, so a computed y-o-y carries a quantisation of about +/-0.05pp.",
     "published": 6.09,
     "published_series": "cpi_yoy_official",
@@ -993,19 +993,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-02",
+  "dataset_as_of": "2026-12-18",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-22",
-   "fortnightly": "2026-11-15",
-   "monthly": "2026-10-31",
+   "daily": "2026-12-13",
+   "fortnightly": "2026-12-15",
+   "monthly": "2026-11-30",
    "quarterly": "2026-07-01",
-   "weekly": "2026-11-20"
+   "weekly": "2026-12-11"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-03T06:35:58Z",
+  "retrieved_at": "2026-12-18T12:18:16Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

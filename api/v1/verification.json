@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-20",
+ "as_of": "2026-12-11",
  "tolerance_pct": 0.01,
  "summary": {
   "checks": 19,
@@ -22,7 +22,7 @@
    "description": "currency with public + demand + time + other deposits = M3",
    "status": "pass",
    "residual": 3e-06,
-   "detail": "33,644,450 vs 33,644,451"
+   "detail": "33,924,025 vs 33,924,024"
   },
   {
    "id": "m3_sources",
@@ -34,7 +34,7 @@
    "description": "net bank credit to govt + credit to commercial sector + net FX assets + govt currency liability - non-monetary liabilities = M3",
    "status": "pass",
    "residual": 0.0,
-   "detail": "33,644,451 vs 33,644,451"
+   "detail": "33,924,024 vs 33,924,024"
   },
   {
    "id": "m1_against_m3",
@@ -45,7 +45,7 @@
    "description": "(currency with public + demand deposits + other deposits with RBI) + time deposits = M3",
    "status": "pass",
    "residual": 3e-06,
-   "detail": "33,644,450 vs 33,644,451"
+   "detail": "33,924,025 vs 33,924,024"
   },
   {
    "id": "rm_components",
@@ -56,8 +56,8 @@
    ],
    "description": "currency in circulation + bankers' deposits + other deposits = reserve money",
    "status": "pass",
-   "residual": 1.8e-05,
-   "detail": "5,462,815 vs 5,462,816"
+   "residual": 0.0,
+   "detail": "5,491,649 vs 5,491,649"
   },
   {
    "id": "rm_sources",
@@ -67,8 +67,8 @@
    ],
    "description": "net RBI credit to govt + RBI credit to banks & commercial sector + net FX assets + govt currency liabilities - non-monetary liabilities = reserve money",
    "status": "pass",
-   "residual": 1.8e-05,
-   "detail": "5,462,815 vs 5,462,816"
+   "residual": 0.0,
+   "detail": "5,491,649 vs 5,491,649"
   },
   {
    "id": "scb_food_nonfood",
@@ -81,7 +81,7 @@
    "description": "food credit + non-food credit = bank credit",
    "status": "pass",
    "residual": 0.0,
-   "detail": "23,182,680 vs 23,182,680"
+   "detail": "23,111,541 vs 23,111,541"
   },
   {
    "id": "scb_deposits",
@@ -92,7 +92,7 @@
    "description": "demand deposits + time deposits = aggregate deposits",
    "status": "pass",
    "residual": 0.0,
-   "detail": "28,251,076 vs 28,251,076"
+   "detail": "28,046,926 vs 28,046,926"
   },
   {
    "id": "scb_investments",
@@ -102,8 +102,8 @@
    ],
    "description": "government securities + other approved securities = investments",
    "status": "pass",
-   "residual": 0.0,
-   "detail": "7,527,600 vs 7,527,600"
+   "residual": 1.3e-05,
+   "detail": "7,574,712 vs 7,574,711"
   },
   {
    "id": "notes_split",
@@ -139,7 +139,7 @@
    "description": "each tenor total = banks + primary dealers + state govts + others",
    "status": "pass",
    "residual": 0.0,
-   "detail": "91d: 220,367 vs 220,367; 182d: 209,213 vs 209,213; 364d: 356,504 vs 356,504"
+   "detail": "91d: 250,864 vs 250,864; 182d: 219,613 vs 219,613; 364d: 360,018 vs 360,018"
   },
   {
    "id": "repo_cross_feed",
@@ -182,8 +182,8 @@
    ],
    "description": "weekly WSS INR/US$ = portal daily FBIL reference rate",
    "status": "pass",
-   "residual": 0.041089,
-   "detail": "different observation dates (2026-11-20 weekly vs 2026-12-02 daily) - values 92.9700 vs 92.9318, consistent"
+   "residual": 0.36041,
+   "detail": "different observation dates (2026-12-11 weekly vs 2026-12-18 daily) - values 92.7000 vs 92.3659, consistent"
   },
   {
    "id": "cpi_published_vs_derived",
@@ -193,8 +193,8 @@
    ],
    "description": "RBI's published CPI inflation = the figure recomputed from the CPI index",
    "status": "pass",
-   "residual": 0.081649,
-   "detail": "published 6.09% vs index-derived 6.17% for 2026-10-31 (0.082pp)"
+   "residual": 0.016154,
+   "detail": "published 6.17% vs index-derived 6.15% for 2026-11-30 (0.016pp)"
   },
   {
    "id": "mospi_ur_identity",
@@ -207,7 +207,7 @@
    "description": "UR = (LFPR - WPR) / LFPR on every month the three PLFS bullets publish together",
    "status": "pass",
    "residual": 0.134657,
-   "detail": "18 months compared; worst gap 0.135pp at 2026-07-01"
+   "detail": "20 months compared; worst gap 0.135pp at 2026-07-01"
   },
   {
    "id": "mospi_iip_growth",

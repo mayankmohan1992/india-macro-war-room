@@ -10,6 +10,20 @@
   "group": "Fiscal",
   "history": [
    {
+    "change": -0.34,
+    "date": "2026-12-04",
+    "prev": 22.0,
+    "previous": 22.0,
+    "value": 21.66
+   },
+   {
+    "change": -0.47,
+    "date": "2026-11-27",
+    "prev": 22.47,
+    "previous": 22.47,
+    "value": 22.0
+   },
+   {
     "change": 0.6,
     "date": "2026-11-20",
     "prev": 21.87,
@@ -134,20 +148,6 @@
     "prev": 28.29,
     "previous": 28.29,
     "value": 28.18
-   },
-   {
-    "change": -0.27,
-    "date": "2026-07-17",
-    "prev": 28.56,
-    "previous": 28.56,
-    "value": 28.29
-   },
-   {
-    "change": 0.19,
-    "date": "2026-07-10",
-    "prev": 28.37,
-    "previous": 28.37,
-    "value": 28.56
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "RBI rupee securities",
   "latest": {
-   "change": 0.6,
-   "date": "2026-11-20",
-   "value": 22.47
+   "change": -0.34,
+   "date": "2026-12-04",
+   "value": 21.66
   },
   "links": {
    "csv": "series/rupeesec.csv",
@@ -166,14 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2022-04-22",
-    6.14
-   ],
-   [
-    "2022-04-29",
-    4.8
-   ],
    [
     "2022-05-06",
     2.57
@@ -1125,6 +1117,14 @@
    [
     "2026-11-20",
     22.47
+   ],
+   [
+    "2026-11-27",
+    22.0
+   ],
+   [
+    "2026-12-04",
+    21.66
    ]
   ],
   "release_date": null,
@@ -1132,9 +1132,9 @@
   "series": "rupeesec_yoy",
   "source": "RBI r39",
   "stale": false,
-  "stale_days": 12,
+  "stale_days": 14,
   "status": "watch",
-  "status_reason": "22.5% - fast growth - heavy government paper absorption",
+  "status_reason": "21.7% - fast growth - heavy government paper absorption",
   "unit": "%"
  },
  "meta": {
@@ -1145,7 +1145,7 @@
     "computed_series": "cpi_yoy",
     "indicator": "cpi",
     "max_abs_diff_pp": 0.08,
-    "months_compared": 10,
+    "months_compared": 11,
     "note": "The published figure is quoted on the headline; the index-derived series is the long history drawn on the chart. The index is published rounded to one decimal, so a computed y-o-y carries a quantisation of about +/-0.05pp.",
     "published": 6.09,
     "published_series": "cpi_yoy_official",
@@ -1153,19 +1153,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-02",
+  "dataset_as_of": "2026-12-18",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-22",
-   "fortnightly": "2026-11-15",
-   "monthly": "2026-10-31",
+   "daily": "2026-12-13",
+   "fortnightly": "2026-12-15",
+   "monthly": "2026-11-30",
    "quarterly": "2026-07-01",
-   "weekly": "2026-11-20"
+   "weekly": "2026-12-11"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-03T06:35:58Z",
+  "retrieved_at": "2026-12-18T12:18:16Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

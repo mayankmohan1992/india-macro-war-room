@@ -1,89 +1,89 @@
 {
  "latest": {
   "bankdep": {
-   "change": 2.25,
-   "date": "2026-11-20",
+   "change": 5.95,
+   "date": "2026-12-04",
    "kind": "reading",
    "label": "Bankers' deposits with RBI",
    "status": "good",
    "unit": "%",
-   "value": 10.23
+   "value": 17.1
   },
   "callmoney": {
-   "change": 0.06,
-   "date": "2026-11-20",
+   "change": 0.24,
+   "date": "2026-12-11",
    "kind": "reading",
    "label": "Call money rate",
    "status": "good",
    "unit": "%",
-   "value": 5.61
+   "value": 5.93
   },
   "cdout": {
-   "change": 15824.0,
-   "date": "2026-11-15",
+   "change": -22804.0,
+   "date": "2026-12-15",
    "kind": "reading",
    "label": "CD outstanding",
    "status": "good",
    "unit": "₹ crore",
-   "value": 610028.0
+   "value": 613802.0
   },
   "cdr": {
-   "change": 0.47,
-   "date": "2026-10-31",
+   "change": 0.34,
+   "date": "2026-11-15",
    "kind": "reading",
    "label": "Credit-to-deposit ratio",
    "status": "good",
    "unit": "%",
-   "value": 82.06
+   "value": 82.4
   },
   "cpi": {
-   "change": 0.55,
-   "date": "2026-10-31",
+   "change": 0.08,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "CPI inflation",
    "status": "bad",
    "unit": "%",
-   "value": 6.09
+   "value": 6.17
   },
   "cpirural": {
-   "change": 0.47,
-   "date": "2026-10-31",
+   "change": 0.18,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "CPI rural",
    "status": "bad",
    "unit": "%",
-   "value": 6.54
+   "value": 6.72
   },
   "cpiurban": {
-   "change": 0.59,
-   "date": "2026-10-31",
+   "change": 0.08,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "CPI urban",
    "status": "watch",
    "unit": "%",
-   "value": 5.41
+   "value": 5.49
   },
   "cpout": {
-   "change": 657.0,
-   "date": "2026-11-15",
+   "change": -34152.0,
+   "date": "2026-12-15",
    "kind": "reading",
    "label": "Commercial paper outstanding",
-   "status": "watch",
+   "status": "good",
    "unit": "₹ crore",
-   "value": 661916.0
+   "value": 609635.0
   },
   "credit": {
-   "change": 1.31,
-   "date": "2026-10-31",
+   "change": -0.23,
+   "date": "2026-11-15",
    "kind": "reading",
    "label": "Bank credit growth",
    "status": "watch",
    "unit": "%",
-   "value": 19.54
+   "value": 19.31
   },
   "crr": {
    "change": null,
-   "date": "2026-11-20",
+   "date": "2026-12-11",
    "kind": "setting",
    "label": "Cash Reserve Ratio",
    "status": "good",
@@ -91,67 +91,67 @@
    "value": 3.0
   },
   "deposit": {
-   "change": 0.14,
-   "date": "2026-10-31",
+   "change": -0.45,
+   "date": "2026-11-15",
    "kind": "reading",
    "label": "Aggregate deposit growth",
    "status": "watch",
    "unit": "%",
-   "value": 16.86
+   "value": 16.41
   },
   "fca": {
-   "change": -2.39,
-   "date": "2026-11-20",
+   "change": -1.65,
+   "date": "2026-12-04",
    "kind": "reading",
    "label": "RBI foreign currency assets",
    "status": "good",
    "unit": "%",
-   "value": 7.69
+   "value": 7.42
   },
   "food": {
-   "change": -15.52,
-   "date": "2026-10-31",
+   "change": -2.44,
+   "date": "2026-11-15",
    "kind": "reading",
    "label": "Food credit growth",
    "status": "watch",
    "unit": "%",
-   "value": 75.17
+   "value": 72.73
   },
   "fwd3m": {
-   "change": 0.41,
-   "date": "2026-11-20",
+   "change": -0.47,
+   "date": "2026-12-11",
    "kind": "reading",
    "label": "3-month US$ forward premia",
    "status": "watch",
    "unit": "%",
-   "value": 5.53
+   "value": 5.41
   },
   "fxa": {
-   "change": -2.36,
-   "date": "2026-11-15",
+   "change": -2.78,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "Net FX assets (banking sector)",
    "status": "good",
    "unit": "%",
-   "value": 11.38
+   "value": 8.55
   },
   "gold": {
-   "change": -3.99,
-   "date": "2026-11-20",
+   "change": 3.03,
+   "date": "2026-12-04",
    "kind": "reading",
    "label": "RBI gold holdings",
    "status": "bad",
    "unit": "%",
-   "value": -5.98
+   "value": -7.36
   },
   "gsec": {
-   "change": -0.06,
-   "date": "2026-11-20",
+   "change": -0.14,
+   "date": "2026-12-11",
    "kind": "reading",
    "label": "10-year G-sec yield",
-   "status": "bad",
+   "status": "watch",
    "unit": "%",
-   "value": 7.28
+   "value": 7.2
   },
   "gva": {
    "change": -0.43,
@@ -181,76 +181,76 @@
    "value": 22.5
   },
   "invest": {
-   "change": -0.23,
-   "date": "2026-10-31",
+   "change": 1.57,
+   "date": "2026-11-15",
    "kind": "reading",
    "label": "SCB investments growth",
    "status": "good",
    "unit": "%",
-   "value": 9.26
+   "value": 10.83
   },
   "lfpr": {
-   "change": 0.2,
-   "date": "2026-10-01",
+   "change": 0.6,
+   "date": "2026-11-01",
    "kind": "reading",
    "label": "Labour force participation (15+)",
    "status": "good",
    "unit": "%",
-   "value": 55.7
+   "value": 56.3
   },
   "liquidity": {
-   "change": 3850.636,
-   "date": "2026-11-22",
+   "change": -3647.182,
+   "date": "2026-12-13",
    "kind": "reading",
    "label": "Liquidity (1-month avg net ops)",
    "status": "good",
    "unit": "₹ crore",
-   "value": -150433.0
+   "value": -75276.227
   },
   "m1": {
-   "change": 0.69,
-   "date": "2026-11-15",
+   "change": 1.07,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "M1 (narrow money) growth",
    "status": "good",
    "unit": "%",
-   "value": 14.08
+   "value": 15.15
   },
   "m3": {
-   "change": -0.22,
-   "date": "2026-11-15",
+   "change": 0.2,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "M3 (broad money) growth",
    "status": "watch",
    "unit": "%",
-   "value": 16.23
+   "value": 16.43
   },
   "moneymult": {
-   "change": -0.09,
-   "date": "2026-11-15",
+   "change": 0.02,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "Money multiplier",
    "status": "good",
    "unit": "x",
-   "value": 6.16
+   "value": 6.18
   },
   "nonfood": {
-   "change": 1.3,
-   "date": "2026-10-31",
+   "change": -0.24,
+   "date": "2026-11-15",
    "kind": "reading",
    "label": "Non-food credit growth",
    "status": "watch",
    "unit": "%",
-   "value": 19.33
+   "value": 19.09
   },
   "notes": {
-   "change": -0.56,
-   "date": "2026-11-20",
+   "change": -0.46,
+   "date": "2026-12-04",
    "kind": "reading",
    "label": "Notes in circulation growth",
    "status": "bad",
    "unit": "%",
-   "value": 14.71
+   "value": 14.3
   },
   "oppi": {
    "change": 0.68,
@@ -272,34 +272,34 @@
   },
   "repo": {
    "change": null,
-   "date": "2026-11-20",
+   "date": "2026-12-11",
    "kind": "setting",
    "label": "Policy repo rate",
    "status": "bad",
    "unit": "%",
-   "value": 5.5
+   "value": 6.0
   },
   "rm": {
-   "change": 2.13,
-   "date": "2026-11-15",
+   "change": 0.18,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "Reserve money growth",
-   "status": "good",
+   "status": "watch",
    "unit": "%",
-   "value": 13.89
+   "value": 14.07
   },
   "rupeesec": {
-   "change": 0.6,
-   "date": "2026-11-20",
+   "change": -0.34,
+   "date": "2026-12-04",
    "kind": "reading",
    "label": "RBI rupee securities",
    "status": "watch",
    "unit": "%",
-   "value": 22.47
+   "value": 21.66
   },
   "slr": {
    "change": null,
-   "date": "2026-11-20",
+   "date": "2026-12-11",
    "kind": "setting",
    "label": "Statutory Liquidity Ratio",
    "status": "watch",
@@ -307,103 +307,103 @@
    "value": 18.0
   },
   "tbill": {
-   "change": 560.0,
-   "date": "2026-11-20",
+   "change": 13050.0,
+   "date": "2026-12-11",
    "kind": "reading",
    "label": "T-bill outstanding",
    "status": "watch",
    "unit": "₹ crore",
-   "value": 786084.0
+   "value": 830495.0
   },
   "termspread": {
-   "change": -0.05,
-   "date": "2026-11-20",
+   "change": -0.17,
+   "date": "2026-12-11",
    "kind": "reading",
    "label": "Term spread (10y − 91d)",
    "status": "good",
    "unit": "pp",
-   "value": 1.42
+   "value": 1.06
   },
   "turnover": {
-   "change": 501239.0,
-   "date": "2026-11-20",
+   "change": -351797.0,
+   "date": "2026-12-11",
    "kind": "reading",
    "label": "Money-market turnover",
    "status": "good",
    "unit": "₹ crore",
-   "value": 2072241.0
+   "value": 1634309.0
   },
   "ur": {
-   "change": -0.1,
-   "date": "2026-10-01",
+   "change": -0.2,
+   "date": "2026-11-01",
    "kind": "reading",
    "label": "Unemployment rate (15+)",
    "status": "good",
    "unit": "%",
-   "value": 4.9
+   "value": 4.7
   },
   "usdinr": {
-   "change": -0.038,
-   "date": "2026-12-02",
+   "change": -0.334,
+   "date": "2026-12-18",
    "kind": "reading",
    "label": "USD/INR",
    "status": "good",
    "unit": "₹",
-   "value": 92.9318
+   "value": 92.3659
   },
   "wpi": {
-   "change": 0.9,
-   "date": "2026-10-31",
+   "change": -0.37,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "WPI inflation",
    "status": "bad",
    "unit": "%",
-   "value": 12.29
+   "value": 11.92
   },
   "wpifuel": {
-   "change": 6.99,
-   "date": "2026-10-31",
+   "change": -1.62,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "WPI fuel & power",
    "status": "bad",
    "unit": "%",
-   "value": 32.84
+   "value": 31.22
   },
   "wpimanu": {
-   "change": -0.22,
-   "date": "2026-10-31",
+   "change": -0.49,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "WPI manufactured products",
    "status": "bad",
    "unit": "%",
-   "value": 9.54
+   "value": 9.05
   },
   "wpiprim": {
-   "change": 0.57,
-   "date": "2026-10-31",
+   "change": 0.11,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "WPI primary articles",
    "status": "bad",
    "unit": "%",
-   "value": 9.24
+   "value": 9.35
   },
   "wpr": {
-   "change": 0.3,
-   "date": "2026-10-01",
+   "change": 0.7,
+   "date": "2026-11-01",
    "kind": "reading",
    "label": "Worker population ratio (15+)",
    "status": "good",
    "unit": "%",
-   "value": 53.0
+   "value": 53.7
   },
   "yld91": {
-   "change": -0.01,
-   "date": "2026-11-20",
+   "change": 0.03,
+   "date": "2026-12-11",
    "kind": "reading",
    "label": "91-day T-bill yield",
    "status": "bad",
    "unit": "%",
-   "value": 5.86
+   "value": 6.14
   }
  },
  "meta": {
@@ -414,7 +414,7 @@
     "computed_series": "cpi_yoy",
     "indicator": "cpi",
     "max_abs_diff_pp": 0.08,
-    "months_compared": 10,
+    "months_compared": 11,
     "note": "The published figure is quoted on the headline; the index-derived series is the long history drawn on the chart. The index is published rounded to one decimal, so a computed y-o-y carries a quantisation of about +/-0.05pp.",
     "published": 6.09,
     "published_series": "cpi_yoy_official",
@@ -422,19 +422,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-02",
+  "dataset_as_of": "2026-12-18",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-22",
-   "fortnightly": "2026-11-15",
-   "monthly": "2026-10-31",
+   "daily": "2026-12-13",
+   "fortnightly": "2026-12-15",
+   "monthly": "2026-11-30",
    "quarterly": "2026-07-01",
-   "weekly": "2026-11-20"
+   "weekly": "2026-12-11"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-03T06:35:58Z",
+  "retrieved_at": "2026-12-18T12:18:16Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

@@ -10,18 +10,25 @@
   "group": "Prices",
   "history": [
    {
-    "change": 0.57,
+    "change": 0.11,
+    "date": "2026-11-30",
+    "prev": 9.24,
+    "previous": 9.24,
+    "value": 9.35
+   },
+   {
+    "change": 0.84,
     "date": "2026-10-31",
-    "prev": 8.67,
-    "previous": 8.67,
+    "prev": 8.4,
+    "previous": 8.4,
     "value": 9.24
    },
    {
-    "change": 1.55,
+    "change": 1.28,
     "date": "2026-09-30",
     "prev": 7.12,
     "previous": 7.12,
-    "value": 8.67
+    "value": 8.4
    },
    {
     "change": -1.49,
@@ -141,24 +148,17 @@
     "prev": 0.46,
     "previous": 0.46,
     "value": -0.28
-   },
-   {
-    "change": -1.3,
-    "date": "2025-03-31",
-    "prev": 1.76,
-    "previous": 1.76,
-    "value": 0.46
    }
   ],
   "history_kind": "reading",
-  "history_note": "last 20 published observations of 31 stored",
+  "history_note": "last 20 published observations of 32 stored",
   "id": "wpiprim",
   "kind": "reading",
   "label": "WPI primary articles",
   "latest": {
-   "change": 0.57,
-   "date": "2026-10-31",
-   "value": 9.24
+   "change": 0.11,
+   "date": "2026-11-30",
+   "value": 9.35
   },
   "links": {
    "csv": "series/wpiprim.csv",
@@ -284,11 +284,15 @@
    ],
    [
     "2026-09-30",
-    8.67
+    8.4
    ],
    [
     "2026-10-31",
     9.24
+   ],
+   [
+    "2026-11-30",
+    9.35
    ]
   ],
   "release_date": null,
@@ -296,9 +300,9 @@
   "series": "wpi_primary_yoy",
   "source": "RBI r11",
   "stale": false,
-  "stale_days": 32,
+  "stale_days": 18,
   "status": "bad",
-  "status_reason": "9.24% - very high - pushes the headline up",
+  "status_reason": "9.35% - very high - pushes the headline up",
   "unit": "%"
  },
  "meta": {
@@ -309,7 +313,7 @@
     "computed_series": "cpi_yoy",
     "indicator": "cpi",
     "max_abs_diff_pp": 0.08,
-    "months_compared": 10,
+    "months_compared": 11,
     "note": "The published figure is quoted on the headline; the index-derived series is the long history drawn on the chart. The index is published rounded to one decimal, so a computed y-o-y carries a quantisation of about +/-0.05pp.",
     "published": 6.09,
     "published_series": "cpi_yoy_official",
@@ -317,19 +321,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-02",
+  "dataset_as_of": "2026-12-18",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-22",
-   "fortnightly": "2026-11-15",
-   "monthly": "2026-10-31",
+   "daily": "2026-12-13",
+   "fortnightly": "2026-12-15",
+   "monthly": "2026-11-30",
    "quarterly": "2026-07-01",
-   "weekly": "2026-11-20"
+   "weekly": "2026-12-11"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-03T06:35:58Z",
+  "retrieved_at": "2026-12-18T12:18:16Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

@@ -10,6 +10,13 @@
   "group": "Credit",
   "history": [
    {
+    "change": -2.44,
+    "date": "2026-11-15",
+    "prev": 75.17,
+    "previous": 75.17,
+    "value": 72.73
+   },
+   {
     "change": -15.52,
     "date": "2026-10-31",
     "prev": 90.69,
@@ -141,13 +148,6 @@
     "prev": 52.75,
     "previous": 52.75,
     "value": 65.53
-   },
-   {
-    "change": -3.95,
-    "date": "2026-01-15",
-    "prev": 56.7,
-    "previous": 56.7,
-    "value": 52.75
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "Food credit growth",
   "latest": {
-   "change": -15.52,
-   "date": "2026-10-31",
-   "value": 75.17
+   "change": -2.44,
+   "date": "2026-11-15",
+   "value": 72.73
   },
   "links": {
    "csv": "series/food.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2019-02-15",
-    29.84
-   ],
    [
     "2019-03-01",
     21.93
@@ -965,6 +961,10 @@
    [
     "2026-10-31",
     75.17
+   ],
+   [
+    "2026-11-15",
+    72.73
    ]
   ],
   "release_date": null,
@@ -972,9 +972,9 @@
   "series": "food_yoy",
   "source": "RBI r9",
   "stale": false,
-  "stale_days": 32,
+  "stale_days": 33,
   "status": "watch",
-  "status_reason": "75.2% - food credit surging - heavy procurement financing",
+  "status_reason": "72.7% - food credit surging - heavy procurement financing",
   "unit": "%"
  },
  "meta": {
@@ -985,7 +985,7 @@
     "computed_series": "cpi_yoy",
     "indicator": "cpi",
     "max_abs_diff_pp": 0.08,
-    "months_compared": 10,
+    "months_compared": 11,
     "note": "The published figure is quoted on the headline; the index-derived series is the long history drawn on the chart. The index is published rounded to one decimal, so a computed y-o-y carries a quantisation of about +/-0.05pp.",
     "published": 6.09,
     "published_series": "cpi_yoy_official",
@@ -993,19 +993,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-02",
+  "dataset_as_of": "2026-12-18",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-22",
-   "fortnightly": "2026-11-15",
-   "monthly": "2026-10-31",
+   "daily": "2026-12-13",
+   "fortnightly": "2026-12-15",
+   "monthly": "2026-11-30",
    "quarterly": "2026-07-01",
-   "weekly": "2026-11-20"
+   "weekly": "2026-12-11"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-03T06:35:58Z",
+  "retrieved_at": "2026-12-18T12:18:16Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

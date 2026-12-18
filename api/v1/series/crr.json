@@ -109,13 +109,13 @@
    }
   ],
   "history_kind": "setting",
-  "history_note": "816 published rows in the source table; the setting changed 15 time(s) in that window, the newest 14 are listed",
+  "history_note": "819 published rows in the source table; the setting changed 15 time(s) in that window, the newest 14 are listed",
   "id": "crr",
   "kind": "setting",
   "label": "Cash Reserve Ratio",
   "latest": {
    "change": null,
-   "date": "2026-11-20",
+   "date": "2026-12-11",
    "value": 3.0
   },
   "links": {
@@ -3387,6 +3387,18 @@
    [
     "2026-11-20",
     3.0
+   ],
+   [
+    "2026-11-27",
+    3.0
+   ],
+   [
+    "2026-12-04",
+    3.0
+   ],
+   [
+    "2026-12-11",
+    3.0
    ]
   ],
   "release_date": null,
@@ -3400,9 +3412,9 @@
   },
   "source": "RBI r10",
   "stale": false,
-  "stale_days": 12,
+  "stale_days": 7,
   "status": "good",
-  "status_reason": "a 25bp cut on 2025-12-05 took it from 3.25% to 3.00%; the rate has been unchanged in all 50 weekly rows published since",
+  "status_reason": "a 25bp cut on 2025-12-05 took it from 3.25% to 3.00%; the rate has been unchanged in all 53 weekly rows published since",
   "unit": "%"
  },
  "meta": {
@@ -3413,7 +3425,7 @@
     "computed_series": "cpi_yoy",
     "indicator": "cpi",
     "max_abs_diff_pp": 0.08,
-    "months_compared": 10,
+    "months_compared": 11,
     "note": "The published figure is quoted on the headline; the index-derived series is the long history drawn on the chart. The index is published rounded to one decimal, so a computed y-o-y carries a quantisation of about +/-0.05pp.",
     "published": 6.09,
     "published_series": "cpi_yoy_official",
@@ -3421,19 +3433,19 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-02",
+  "dataset_as_of": "2026-12-18",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-11-22",
-   "fortnightly": "2026-11-15",
-   "monthly": "2026-10-31",
+   "daily": "2026-12-13",
+   "fortnightly": "2026-12-15",
+   "monthly": "2026-11-30",
    "quarterly": "2026-07-01",
-   "weekly": "2026-11-20"
+   "weekly": "2026-12-11"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-03T06:35:58Z",
+  "retrieved_at": "2026-12-18T12:18:16Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }
