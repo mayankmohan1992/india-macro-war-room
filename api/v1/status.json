@@ -1,13 +1,13 @@
 {
- "bytes": 1484778,
+ "bytes": 1484771,
  "counts": {
   "bad": 10,
   "good": 19,
   "watch": 16
  },
- "dataset_sha256": "3e61f901d0ec852ad7880a092cdc9f9d0f56bb578a0a6e5369fe0b1e3f99bfb3",
+ "dataset_sha256": "460cfcac0bb8d5add1b8fa34b35b4845caf67c0bf07fe098706a6ac428f8ee5b",
  "files": 101,
- "generated_at": "2026-12-18T12:18:16Z",
+ "generated_at": "2026-12-19T11:46:32Z",
  "meta": {
   "api_version": "v1",
   "cross_checks": [
@@ -36,7 +36,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-18T12:18:16Z",
+  "retrieved_at": "2026-12-19T11:46:32Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  },

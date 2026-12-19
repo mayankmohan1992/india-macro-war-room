@@ -594,7 +594,7 @@
   "oppi": "oppi",
   "iipcap": "iip_use_based"
  },
- "generated": "2026-12-18 12:18 UTC",
+ "generated": "2026-12-19 11:46 UTC",
  "as_of": "2026-12-18",
  "as_of_by_frequency": {
   "daily": "2026-12-13",
@@ -2937,18 +2937,17 @@
    "series_key": "fca_yoy",
    "label": "RBI foreign currency assets",
    "group": "External",
-   "value": 7.42,
+   "value": 6.88,
    "unit": "%",
    "fmt": "pct",
-   "period": "2026-12-04",
+   "period": "2026-12-11",
    "period_label": null,
    "released": null,
    "status": "good",
-   "reason": "7.4% - foreign currency assets building",
+   "reason": "6.9% - foreign currency assets building",
    "rule": "Green >5% y-o-y, watch 0-5%, red <0%.",
-   "change": -1.65,
+   "change": -0.54,
    "spark": [
-    4.97,
     4.1,
     4.8,
     5.26,
@@ -2983,11 +2982,19 @@
     10.08,
     7.69,
     9.07,
-    7.42
+    7.42,
+    6.88
    ],
    "chart": "spark",
    "history_kind": "reading",
    "history": [
+    {
+     "date": "2026-12-11",
+     "value": 6.88,
+     "previous": 7.42,
+     "prev": 7.42,
+     "change": -0.54
+    },
     {
      "date": "2026-12-04",
      "value": 7.42,
@@ -3120,18 +3127,11 @@
      "previous": 5.18,
      "prev": 5.18,
      "change": 0.49
-    },
-    {
-     "date": "2026-07-24",
-     "value": 5.18,
-     "previous": 4.65,
-     "prev": 4.65,
-     "change": 0.53
     }
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 14,
+   "stale_days": 7,
    "stale": false
   },
   {
@@ -5767,18 +5767,17 @@
    "series_key": "bankers_dep_yoy",
    "label": "Bankers' deposits with RBI",
    "group": "Liquidity",
-   "value": 17.1,
+   "value": 15.24,
    "unit": "%",
    "fmt": "pct",
-   "period": "2026-12-04",
+   "period": "2026-12-11",
    "period_label": null,
    "released": null,
    "status": "good",
-   "reason": "17.1% - bank reserves building - ample system liquidity",
+   "reason": "15.2% - bank reserves building - ample system liquidity",
    "rule": "Green >5% y-o-y, watch 0-5%, red <0%.",
-   "change": 5.95,
+   "change": -1.86,
    "spark": [
-    -14.09,
     -19.47,
     -8.14,
     -16.68,
@@ -5813,11 +5812,19 @@
     7.98,
     10.23,
     11.15,
-    17.1
+    17.1,
+    15.24
    ],
    "chart": "spark",
    "history_kind": "reading",
    "history": [
+    {
+     "date": "2026-12-11",
+     "value": 15.24,
+     "previous": 17.1,
+     "prev": 17.1,
+     "change": -1.86
+    },
     {
      "date": "2026-12-04",
      "value": 17.1,
@@ -5950,18 +5957,11 @@
      "previous": -12.45,
      "prev": -12.45,
      "change": -5.73
-    },
-    {
-     "date": "2026-07-24",
-     "value": -12.45,
-     "previous": -12.67,
-     "prev": -12.67,
-     "change": 0.22
     }
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 14,
+   "stale_days": 7,
    "stale": false
   },
   {
@@ -6173,18 +6173,17 @@
    "series_key": "rupeesec_yoy",
    "label": "RBI rupee securities",
    "group": "Fiscal",
-   "value": 21.66,
+   "value": 19.1,
    "unit": "%",
    "fmt": "pct",
-   "period": "2026-12-04",
+   "period": "2026-12-11",
    "period_label": null,
    "released": null,
    "status": "watch",
-   "reason": "21.7% - fast growth - heavy government paper absorption",
+   "reason": "19.1% - fast growth - heavy government paper absorption",
    "rule": "RBI's holdings of government securities incl. treasury bills (balance-sheet item 3). Green 0-12% y-o-y, watch <0 or >12%.",
-   "change": -0.34,
+   "change": -2.56,
    "spark": [
-    41.75,
     41.2,
     40.82,
     35.3,
@@ -6219,11 +6218,19 @@
     21.87,
     22.47,
     22.0,
-    21.66
+    21.66,
+    19.1
    ],
    "chart": "spark",
    "history_kind": "reading",
    "history": [
+    {
+     "date": "2026-12-11",
+     "value": 19.1,
+     "previous": 21.66,
+     "prev": 21.66,
+     "change": -2.56
+    },
     {
      "date": "2026-12-04",
      "value": 21.66,
@@ -6356,18 +6363,11 @@
      "previous": 28.18,
      "prev": 28.18,
      "change": 0.22
-    },
-    {
-     "date": "2026-07-24",
-     "value": 28.18,
-     "previous": 28.29,
-     "prev": 28.29,
-     "change": -0.11
     }
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 14,
+   "stale_days": 7,
    "stale": false
   },
   {
@@ -7114,18 +7114,17 @@
    "series_key": "gold_growth",
    "label": "RBI gold holdings",
    "group": "External",
-   "value": -7.36,
+   "value": -9.49,
    "unit": "%",
    "fmt": "pct",
-   "period": "2026-12-04",
+   "period": "2026-12-11",
    "period_label": null,
    "released": null,
    "status": "bad",
-   "reason": "-7.4% - RBI gold holdings shrinking",
+   "reason": "-9.5% - RBI gold holdings shrinking",
    "rule": "Green >5% y-o-y, watch 0-5%, red <0% (valuation and purchases both feed this).",
-   "change": 3.03,
+   "change": -2.13,
    "spark": [
-    66.18,
     63.42,
     57.17,
     57.2,
@@ -7160,11 +7159,19 @@
     -1.99,
     -5.98,
     -10.39,
-    -7.36
+    -7.36,
+    -9.49
    ],
    "chart": "spark",
    "history_kind": "reading",
    "history": [
+    {
+     "date": "2026-12-11",
+     "value": -9.49,
+     "previous": -7.36,
+     "prev": -7.36,
+     "change": -2.13
+    },
     {
      "date": "2026-12-04",
      "value": -7.36,
@@ -7297,18 +7304,11 @@
      "previous": 34.18,
      "prev": 34.18,
      "change": 1.76
-    },
-    {
-     "date": "2026-07-24",
-     "value": 34.18,
-     "previous": 34.56,
-     "prev": 34.56,
-     "change": -0.38
     }
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 14,
+   "stale_days": 7,
    "stale": false
   },
   {
@@ -7926,18 +7926,17 @@
    "series_key": "notes_yoy",
    "label": "Notes in circulation growth",
    "group": "Money",
-   "value": 14.3,
+   "value": 14.05,
    "unit": "%",
    "fmt": "pct",
-   "period": "2026-12-04",
+   "period": "2026-12-11",
    "period_label": null,
    "released": null,
    "status": "bad",
-   "reason": "14.3% - cash demand surging - outside money system",
+   "reason": "14.1% - cash demand surging - outside money system",
    "rule": "Green 3-10%, watch <3% / 10-14%, red >14%.",
-   "change": -0.46,
+   "change": -0.25,
    "spark": [
-    11.54,
     11.58,
     11.79,
     11.86,
@@ -7972,11 +7971,19 @@
     15.27,
     14.71,
     14.76,
-    14.3
+    14.3,
+    14.05
    ],
    "chart": "spark",
    "history_kind": "reading",
    "history": [
+    {
+     "date": "2026-12-11",
+     "value": 14.05,
+     "previous": 14.3,
+     "prev": 14.3,
+     "change": -0.25
+    },
     {
      "date": "2026-12-04",
      "value": 14.3,
@@ -8109,18 +8116,11 @@
      "previous": 12.78,
      "prev": 12.78,
      "change": 0.02
-    },
-    {
-     "date": "2026-07-24",
-     "value": 12.78,
-     "previous": 12.71,
-     "prev": 12.71,
-     "change": 0.07
     }
    ],
    "history_note": "last 20 published observations of 240 stored",
    "freq": "weekly",
-   "stale_days": 14,
+   "stale_days": 7,
    "stale": false
   },
   {
@@ -32765,10 +32765,6 @@
    "source": "RBI r39",
    "points": [
     [
-     "2022-05-06",
-     10.0
-    ],
-    [
      "2022-05-13",
      9.69
     ],
@@ -33723,6 +33719,10 @@
     [
      "2026-12-04",
      14.3
+    ],
+    [
+     "2026-12-11",
+     14.05
     ]
    ]
   },
@@ -33731,10 +33731,6 @@
    "unit": "₹ crore",
    "source": "RBI r39",
    "points": [
-    [
-     "2022-05-06",
-     4108351.0
-    ],
     [
      "2022-05-13",
      4129333.0
@@ -34690,6 +34686,10 @@
     [
      "2026-12-04",
      5414899.0
+    ],
+    [
+     "2026-12-11",
+     5421816.0
     ]
    ]
   },
@@ -34698,10 +34698,6 @@
    "unit": "%",
    "source": "RBI r39",
    "points": [
-    [
-     "2022-05-06",
-     1.56
-    ],
     [
      "2022-05-13",
      2.31
@@ -35657,6 +35653,10 @@
     [
      "2026-12-04",
      7.42
+    ],
+    [
+     "2026-12-11",
+     6.88
     ]
    ]
   },
@@ -35665,10 +35665,6 @@
    "unit": "₹ crore",
    "source": "RBI r39",
    "points": [
-    [
-     "2023-02-10",
-     353627.0
-    ],
     [
      "2023-02-17",
      346376.0
@@ -36464,6 +36460,10 @@
     [
      "2026-12-04",
      892016.0
+    ],
+    [
+     "2026-12-11",
+     881741.0
     ]
    ]
   },
@@ -54156,10 +54156,6 @@
    "source": "RBI r39",
    "points": [
     [
-     "2022-05-06",
-     19.68
-    ],
-    [
      "2022-05-13",
      17.0
     ],
@@ -55114,6 +55110,10 @@
     [
      "2026-12-04",
      -7.36
+    ],
+    [
+     "2026-12-11",
+     -9.49
     ]
    ]
   },
@@ -61272,10 +61272,6 @@
    "source": "RBI r39",
    "points": [
     [
-     "2022-05-06",
-     26.81
-    ],
-    [
      "2022-05-13",
      21.79
     ],
@@ -62230,6 +62226,10 @@
     [
      "2026-12-04",
      17.1
+    ],
+    [
+     "2026-12-11",
+     15.24
     ]
    ]
   },
@@ -63206,10 +63206,6 @@
    "source": "RBI r39",
    "points": [
     [
-     "2022-05-06",
-     2.57
-    ],
-    [
      "2022-05-13",
      3.18
     ],
@@ -64164,6 +64160,10 @@
     [
      "2026-12-04",
      21.66
+    ],
+    [
+     "2026-12-11",
+     19.1
     ]
    ]
   },
@@ -72608,13 +72608,6 @@
  "key_rates": [
   {
    "currencyDesc": null,
-   "rate": 3,
-   "name": "Cash Reserve Ratio",
-   "timeMonth": null,
-   "timeDate": 1764354600000
-  },
-  {
-   "currencyDesc": null,
    "rate": 3.35,
    "name": "Reverse Repo Rate",
    "timeMonth": null,
@@ -72622,10 +72615,10 @@
   },
   {
    "currencyDesc": null,
-   "rate": 5.75,
-   "name": "Standing Deposit Facility (SDF) Rate",
+   "rate": 18,
+   "name": "Statutory Liquidity Ratio",
    "timeMonth": null,
-   "timeDate": 1796322600000
+   "timeDate": 1586543400000
   },
   {
    "currencyDesc": null,
@@ -72636,10 +72629,17 @@
   },
   {
    "currencyDesc": null,
-   "rate": 18,
-   "name": "Statutory Liquidity Ratio",
+   "rate": 5.75,
+   "name": "Standing Deposit Facility (SDF) Rate",
    "timeMonth": null,
-   "timeDate": 1586543400000
+   "timeDate": 1796322600000
+  },
+  {
+   "currencyDesc": null,
+   "rate": 3,
+   "name": "Cash Reserve Ratio",
+   "timeMonth": null,
+   "timeDate": 1764354600000
   },
   {
    "currencyDesc": null,

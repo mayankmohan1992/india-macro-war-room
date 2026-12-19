@@ -2,7 +2,7 @@
 
 # Data dictionary
 
-**45 indicators** · dataset as-of **2026-12-18** · generated 2026-12-18 12:18 UTC
+**45 indicators** · dataset as-of **2026-12-18** · generated 2026-12-19 11:46 UTC
 
 Every series is derived from a published RBI table; `kind` distinguishes a policy **setting** (a rate that changes occasionally, dated by when it took effect) from a **reading** (an observation dated by the period it covers). Values are in the unit shown; growth rates are year-on-year per cent unless stated otherwise.
 
@@ -36,10 +36,10 @@ Machine-readable equivalents: `api/v1/index.json` (catalogue), `api/v1/series/<i
 
 | id | indicator | unit | kind | frequency | latest | as at | source table | definition |
 |---|---|---|---|---|---:|---|---|---|
-| `fca` | RBI foreign currency assets | % | reading | weekly | 7.42 | 2026-12-04 | RBI r39 | [Foreign Currency Assets (FCA) and India's foreign exchange reserves](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
+| `fca` | RBI foreign currency assets | % | reading | weekly | 6.88 | 2026-12-11 | RBI r39 | [Foreign Currency Assets (FCA) and India's foreign exchange reserves](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
 | `fwd3m` | 3-month US$ forward premia | % | reading | weekly | 5.41 | 2026-12-11 | RBI r10 (weekly WSS) | [US dollar forward premia (1, 3 and 6 months), per cent per annum](https://www.fbil.org.in/uploads/REVISED_ETHODOLOGY_FOR_FORWARD_PREMIA_AND_MIFOR_CURVE_4b25a32468.pdf) |
 | `fxa` | Net FX assets (banking sector) | % | reading | fortnightly | 8.55 | 2026-11-30 | RBI r13 | [Net foreign exchange assets of the banking sector](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=17618) |
-| `gold` | RBI gold holdings | % | reading | weekly | -7.36 | 2026-12-04 | RBI r39 | [RBI gold holdings (gold component of the reserves)](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
+| `gold` | RBI gold holdings | % | reading | weekly | -9.49 | 2026-12-11 | RBI r39 | [RBI gold holdings (gold component of the reserves)](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
 | `usdinr` | USD/INR | ₹ | reading | weekly | 92.3659 | 2026-12-18 | RBI r10 (weekly) + DBIE key rates (daily) | [USD/INR and EUR/INR spot exchange rates (Reference Rate)](https://www.fbil.org.in/securities?mq=o&op=referencerate) |
 
 ## Fiscal
@@ -47,14 +47,14 @@ Machine-readable equivalents: `api/v1/index.json` (catalogue), `api/v1/series/<i
 | id | indicator | unit | kind | frequency | latest | as at | source table | definition |
 |---|---|---|---|---|---:|---|---|---|
 | `rbicredit` | RBI credit to the Centre | ₹ crore | reading | weekly | 93,392 *(stale)* | 2026-04-17 | RBI r39 | [RBI loans and advances to the Central Government](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
-| `rupeesec` | RBI rupee securities | % | reading | weekly | 21.66 | 2026-12-04 | RBI r39 | [RBI rupee securities (including treasury bills)](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
+| `rupeesec` | RBI rupee securities | % | reading | weekly | 19.1 | 2026-12-11 | RBI r39 | [RBI rupee securities (including treasury bills)](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
 | `tbill` | T-bill outstanding | ₹ crore | reading | weekly | 830,495 | 2026-12-11 | RBI r2 | [Treasury bills (91-day, 182-day, 364-day) and Cash Management Bills](https://rbi.org.in/scripts/FS_FAQs.aspx?Id=79) |
 
 ## Liquidity
 
 | id | indicator | unit | kind | frequency | latest | as at | source table | definition |
 |---|---|---|---|---|---:|---|---|---|
-| `bankdep` | Bankers' deposits with RBI | % | reading | weekly | 17.1 | 2026-12-04 | RBI r39 | [Bankers' deposits with the Reserve Bank](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
+| `bankdep` | Bankers' deposits with RBI | % | reading | weekly | 15.24 | 2026-12-11 | RBI r39 | [Bankers' deposits with the Reserve Bank](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
 | `liquidity` | Liquidity (1-month avg net ops) | ₹ crore | reading | daily | -75,276.227 | 2026-12-13 | RBI r8 | [Liquidity Adjustment Facility: net injection (+) / absorption (-), SDF and MSF](https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62917) |
 
 ## Markets
@@ -75,7 +75,7 @@ Machine-readable equivalents: `api/v1/index.json` (catalogue), `api/v1/series/<i
 | `m1` | M1 (narrow money) growth | % | reading | fortnightly | 15.15 | 2026-11-30 | RBI r13 | [M1 / narrow money](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
 | `m3` | M3 (broad money) growth | % | reading | fortnightly | 16.43 | 2026-11-30 | RBI r13 | [M3 / broad money](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
 | `moneymult` | Money multiplier | x | reading | fortnightly | 6.18 | 2026-11-30 | derived (r13 ÷ r7) | [Money multiplier (M3 ÷ reserve money)](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=17618) |
-| `notes` | Notes in circulation growth | % | reading | weekly | 14.3 | 2026-12-04 | RBI r39 | [Notes in circulation](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
+| `notes` | Notes in circulation growth | % | reading | weekly | 14.05 | 2026-12-11 | RBI r39 | [Notes in circulation](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
 | `rm` | Reserve money growth | % | reading | weekly | 14.07 | 2026-11-30 | RBI r7 | [Reserve money / base money (M0)](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
 
 ## Policy

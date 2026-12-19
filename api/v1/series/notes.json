@@ -10,6 +10,13 @@
   "group": "Money",
   "history": [
    {
+    "change": -0.25,
+    "date": "2026-12-11",
+    "prev": 14.3,
+    "previous": 14.3,
+    "value": 14.05
+   },
+   {
     "change": -0.46,
     "date": "2026-12-04",
     "prev": 14.76,
@@ -141,13 +148,6 @@
     "prev": 12.78,
     "previous": 12.78,
     "value": 12.8
-   },
-   {
-    "change": 0.07,
-    "date": "2026-07-24",
-    "prev": 12.71,
-    "previous": 12.71,
-    "value": 12.78
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "Notes in circulation growth",
   "latest": {
-   "change": -0.46,
-   "date": "2026-12-04",
-   "value": 14.3
+   "change": -0.25,
+   "date": "2026-12-11",
+   "value": 14.05
   },
   "links": {
    "csv": "series/notes.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2022-05-06",
-    10.0
-   ],
    [
     "2022-05-13",
     9.69
@@ -1125,6 +1121,10 @@
    [
     "2026-12-04",
     14.3
+   ],
+   [
+    "2026-12-11",
+    14.05
    ]
   ],
   "release_date": null,
@@ -1132,9 +1132,9 @@
   "series": "notes_yoy",
   "source": "RBI r39",
   "stale": false,
-  "stale_days": 14,
+  "stale_days": 7,
   "status": "bad",
-  "status_reason": "14.3% - cash demand surging - outside money system",
+  "status_reason": "14.1% - cash demand surging - outside money system",
   "unit": "%"
  },
  "meta": {
@@ -1165,7 +1165,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-18T12:18:16Z",
+  "retrieved_at": "2026-12-19T11:46:32Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

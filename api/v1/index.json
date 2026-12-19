@@ -403,9 +403,9 @@
    "kind": "reading",
    "label": "RBI foreign currency assets",
    "latest": {
-    "change": -1.65,
-    "date": "2026-12-04",
-    "value": 7.42
+    "change": -0.54,
+    "date": "2026-12-11",
+    "value": 6.88
    },
    "links": {
     "csv": "series/fca.csv",
@@ -417,9 +417,9 @@
    "series": "fca_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 14,
+   "stale_days": 7,
    "status": "good",
-   "status_reason": "7.4% - foreign currency assets building",
+   "status_reason": "6.9% - foreign currency assets building",
    "unit": "%"
   },
   {
@@ -851,9 +851,9 @@
    "kind": "reading",
    "label": "Bankers' deposits with RBI",
    "latest": {
-    "change": 5.95,
-    "date": "2026-12-04",
-    "value": 17.1
+    "change": -1.86,
+    "date": "2026-12-11",
+    "value": 15.24
    },
    "links": {
     "csv": "series/bankdep.csv",
@@ -865,9 +865,9 @@
    "series": "bankers_dep_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 14,
+   "stale_days": 7,
    "status": "good",
-   "status_reason": "17.1% - bank reserves building - ample system liquidity",
+   "status_reason": "15.2% - bank reserves building - ample system liquidity",
    "unit": "%"
   },
   {
@@ -915,9 +915,9 @@
    "kind": "reading",
    "label": "RBI rupee securities",
    "latest": {
-    "change": -0.34,
-    "date": "2026-12-04",
-    "value": 21.66
+    "change": -2.56,
+    "date": "2026-12-11",
+    "value": 19.1
    },
    "links": {
     "csv": "series/rupeesec.csv",
@@ -929,9 +929,9 @@
    "series": "rupeesec_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 14,
+   "stale_days": 7,
    "status": "watch",
-   "status_reason": "21.7% - fast growth - heavy government paper absorption",
+   "status_reason": "19.1% - fast growth - heavy government paper absorption",
    "unit": "%"
   },
   {
@@ -1087,9 +1087,9 @@
    "kind": "reading",
    "label": "RBI gold holdings",
    "latest": {
-    "change": 3.03,
-    "date": "2026-12-04",
-    "value": -7.36
+    "change": -2.13,
+    "date": "2026-12-11",
+    "value": -9.49
    },
    "links": {
     "csv": "series/gold.csv",
@@ -1101,9 +1101,9 @@
    "series": "gold_growth",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 14,
+   "stale_days": 7,
    "status": "bad",
-   "status_reason": "-7.4% - RBI gold holdings shrinking",
+   "status_reason": "-9.5% - RBI gold holdings shrinking",
    "unit": "%"
   },
   {
@@ -1215,9 +1215,9 @@
    "kind": "reading",
    "label": "Notes in circulation growth",
    "latest": {
-    "change": -0.46,
-    "date": "2026-12-04",
-    "value": 14.3
+    "change": -0.25,
+    "date": "2026-12-11",
+    "value": 14.05
    },
    "links": {
     "csv": "series/notes.csv",
@@ -1229,9 +1229,9 @@
    "series": "notes_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 14,
+   "stale_days": 7,
    "status": "bad",
-   "status_reason": "14.3% - cash demand surging - outside money system",
+   "status_reason": "14.1% - cash demand surging - outside money system",
    "unit": "%"
   },
   {
@@ -1487,7 +1487,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-18T12:18:16Z",
+  "retrieved_at": "2026-12-19T11:46:32Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

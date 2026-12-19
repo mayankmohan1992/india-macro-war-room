@@ -659,9 +659,9 @@
    "kind": "reading",
    "label": "RBI foreign currency assets",
    "latest": {
-    "change": -1.65,
-    "date": "2026-12-04",
-    "value": 7.42
+    "change": -0.54,
+    "date": "2026-12-11",
+    "value": 6.88
    },
    "links": {
     "csv": "series/fca.csv",
@@ -673,9 +673,9 @@
    "series": "fca_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 14,
+   "stale_days": 7,
    "status": "good",
-   "status_reason": "7.4% - foreign currency assets building",
+   "status_reason": "6.9% - foreign currency assets building",
    "unit": "%"
   },
   {
@@ -1107,9 +1107,9 @@
    "kind": "reading",
    "label": "Bankers' deposits with RBI",
    "latest": {
-    "change": 5.95,
-    "date": "2026-12-04",
-    "value": 17.1
+    "change": -1.86,
+    "date": "2026-12-11",
+    "value": 15.24
    },
    "links": {
     "csv": "series/bankdep.csv",
@@ -1121,9 +1121,9 @@
    "series": "bankers_dep_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 14,
+   "stale_days": 7,
    "status": "good",
-   "status_reason": "17.1% - bank reserves building - ample system liquidity",
+   "status_reason": "15.2% - bank reserves building - ample system liquidity",
    "unit": "%"
   },
   {
@@ -1171,9 +1171,9 @@
    "kind": "reading",
    "label": "RBI rupee securities",
    "latest": {
-    "change": -0.34,
-    "date": "2026-12-04",
-    "value": 21.66
+    "change": -2.56,
+    "date": "2026-12-11",
+    "value": 19.1
    },
    "links": {
     "csv": "series/rupeesec.csv",
@@ -1185,9 +1185,9 @@
    "series": "rupeesec_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 14,
+   "stale_days": 7,
    "status": "watch",
-   "status_reason": "21.7% - fast growth - heavy government paper absorption",
+   "status_reason": "19.1% - fast growth - heavy government paper absorption",
    "unit": "%"
   },
   {
@@ -1343,9 +1343,9 @@
    "kind": "reading",
    "label": "RBI gold holdings",
    "latest": {
-    "change": 3.03,
-    "date": "2026-12-04",
-    "value": -7.36
+    "change": -2.13,
+    "date": "2026-12-11",
+    "value": -9.49
    },
    "links": {
     "csv": "series/gold.csv",
@@ -1357,9 +1357,9 @@
    "series": "gold_growth",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 14,
+   "stale_days": 7,
    "status": "bad",
-   "status_reason": "-7.4% - RBI gold holdings shrinking",
+   "status_reason": "-9.5% - RBI gold holdings shrinking",
    "unit": "%"
   },
   {
@@ -1471,9 +1471,9 @@
    "kind": "reading",
    "label": "Notes in circulation growth",
    "latest": {
-    "change": -0.46,
-    "date": "2026-12-04",
-    "value": 14.3
+    "change": -0.25,
+    "date": "2026-12-11",
+    "value": 14.05
    },
    "links": {
     "csv": "series/notes.csv",
@@ -1485,9 +1485,9 @@
    "series": "notes_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 14,
+   "stale_days": 7,
    "status": "bad",
-   "status_reason": "14.3% - cash demand surging - outside money system",
+   "status_reason": "14.1% - cash demand surging - outside money system",
    "unit": "%"
   },
   {
@@ -1743,13 +1743,20 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-18T12:18:16Z",
+  "retrieved_at": "2026-12-19T11:46:32Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  },
  "series": {
   "bankdep": {
    "history": [
+    {
+     "change": -1.86,
+     "date": "2026-12-11",
+     "prev": 17.1,
+     "previous": 17.1,
+     "value": 15.24
+    },
     {
      "change": 5.95,
      "date": "2026-12-04",
@@ -1882,20 +1889,9 @@
      "prev": -12.45,
      "previous": -12.45,
      "value": -18.18
-    },
-    {
-     "change": 0.22,
-     "date": "2026-07-24",
-     "prev": -12.67,
-     "previous": -12.67,
-     "value": -12.45
     }
    ],
    "points": [
-    [
-     "2022-05-06",
-     26.81
-    ],
     [
      "2022-05-13",
      21.79
@@ -2851,6 +2847,10 @@
     [
      "2026-12-04",
      17.1
+    ],
+    [
+     "2026-12-11",
+     15.24
     ]
    ]
   },
@@ -13812,6 +13812,13 @@
   "fca": {
    "history": [
     {
+     "change": -0.54,
+     "date": "2026-12-11",
+     "prev": 7.42,
+     "previous": 7.42,
+     "value": 6.88
+    },
+    {
      "change": -1.65,
      "date": "2026-12-04",
      "prev": 9.07,
@@ -13943,20 +13950,9 @@
      "prev": 5.18,
      "previous": 5.18,
      "value": 5.67
-    },
-    {
-     "change": 0.53,
-     "date": "2026-07-24",
-     "prev": 4.65,
-     "previous": 4.65,
-     "value": 5.18
     }
    ],
    "points": [
-    [
-     "2022-05-06",
-     1.56
-    ],
     [
      "2022-05-13",
      2.31
@@ -14912,6 +14908,10 @@
     [
      "2026-12-04",
      7.42
+    ],
+    [
+     "2026-12-11",
+     6.88
     ]
    ]
   },
@@ -17996,6 +17996,13 @@
   "gold": {
    "history": [
     {
+     "change": -2.13,
+     "date": "2026-12-11",
+     "prev": -7.36,
+     "previous": -7.36,
+     "value": -9.49
+    },
+    {
      "change": 3.03,
      "date": "2026-12-04",
      "prev": -10.39,
@@ -18127,20 +18134,9 @@
      "prev": 34.18,
      "previous": 34.18,
      "value": 35.94
-    },
-    {
-     "change": -0.38,
-     "date": "2026-07-24",
-     "prev": 34.56,
-     "previous": 34.56,
-     "value": 34.18
     }
    ],
    "points": [
-    [
-     "2022-05-06",
-     19.68
-    ],
     [
      "2022-05-13",
      17.0
@@ -19096,6 +19092,10 @@
     [
      "2026-12-04",
      -7.36
+    ],
+    [
+     "2026-12-11",
+     -9.49
     ]
    ]
   },
@@ -27086,6 +27086,13 @@
   "notes": {
    "history": [
     {
+     "change": -0.25,
+     "date": "2026-12-11",
+     "prev": 14.3,
+     "previous": 14.3,
+     "value": 14.05
+    },
+    {
      "change": -0.46,
      "date": "2026-12-04",
      "prev": 14.76,
@@ -27217,20 +27224,9 @@
      "prev": 12.78,
      "previous": 12.78,
      "value": 12.8
-    },
-    {
-     "change": 0.07,
-     "date": "2026-07-24",
-     "prev": 12.71,
-     "previous": 12.71,
-     "value": 12.78
     }
    ],
    "points": [
-    [
-     "2022-05-06",
-     10.0
-    ],
     [
      "2022-05-13",
      9.69
@@ -28186,6 +28182,10 @@
     [
      "2026-12-04",
      14.3
+    ],
+    [
+     "2026-12-11",
+     14.05
     ]
    ]
   },
@@ -33740,6 +33740,13 @@
   "rupeesec": {
    "history": [
     {
+     "change": -2.56,
+     "date": "2026-12-11",
+     "prev": 21.66,
+     "previous": 21.66,
+     "value": 19.1
+    },
+    {
      "change": -0.34,
      "date": "2026-12-04",
      "prev": 22.0,
@@ -33871,20 +33878,9 @@
      "prev": 28.18,
      "previous": 28.18,
      "value": 28.4
-    },
-    {
-     "change": -0.11,
-     "date": "2026-07-24",
-     "prev": 28.29,
-     "previous": 28.29,
-     "value": 28.18
     }
    ],
    "points": [
-    [
-     "2022-05-06",
-     2.57
-    ],
     [
      "2022-05-13",
      3.18
@@ -34840,6 +34836,10 @@
     [
      "2026-12-04",
      21.66
+    ],
+    [
+     "2026-12-11",
+     19.1
     ]
    ]
   },
