@@ -283,7 +283,7 @@
    "series": "cpi_yoy_official",
    "source": "RBI DBIE indicator series (RBIB18)",
    "stale": false,
-   "stale_days": 18,
+   "stale_days": 21,
    "status": "bad",
    "status_reason": "6.17% - above the 6% upper tolerance limit (an index-derived y-o-y for the same month gives 6.15%; the two differ because the published index is rounded to one decimal)",
    "unit": "%"
@@ -315,7 +315,7 @@
    "series": "wpi_yoy",
    "source": "RBI r11 (WPI 2023=100)",
    "stale": false,
-   "stale_days": 18,
+   "stale_days": 21,
    "status": "bad",
    "status_reason": "11.92% - high wholesale inflation. Caveat: the series carries an unusual +4% month-on-month step in Apr-2026 (both index bases show it), so treat the level as provisional.",
    "unit": "%"
@@ -353,7 +353,7 @@
    },
    "source": "RBI r10 (weekly WSS)",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "bad",
    "status_reason": "a 50bp hike on 2026-12-04 took it from 5.50% to 6.00%; the weekly table has not published a newer week yet",
    "unit": "%"
@@ -385,7 +385,7 @@
    "series": "m3_yoy",
    "source": "RBI r13",
    "stale": false,
-   "stale_days": 18,
+   "stale_days": 21,
    "status": "watch",
    "status_reason": "16.4% - very fast money growth - inflation risk",
    "unit": "%"
@@ -417,7 +417,7 @@
    "series": "rm_yoy",
    "source": "RBI r7",
    "stale": false,
-   "stale_days": 18,
+   "stale_days": 21,
    "status": "watch",
    "status_reason": "14.1% - very fast base-money growth",
    "unit": "%"
@@ -435,9 +435,9 @@
    "kind": "reading",
    "label": "Bank credit growth",
    "latest": {
-    "change": -0.23,
-    "date": "2026-11-15",
-    "value": 19.31
+    "change": 0.96,
+    "date": "2026-11-30",
+    "value": 20.27
    },
    "links": {
     "csv": "series/credit.csv",
@@ -449,9 +449,9 @@
    "series": "credit_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 33,
-   "status": "watch",
-   "status_reason": "19.3% - very fast credit growth",
+   "stale_days": 21,
+   "status": "bad",
+   "status_reason": "20.3% - credit boom - systemic risk",
    "unit": "%"
   },
   {
@@ -467,9 +467,9 @@
    "kind": "reading",
    "label": "Aggregate deposit growth",
    "latest": {
-    "change": -0.45,
-    "date": "2026-11-15",
-    "value": 16.41
+    "change": 0.39,
+    "date": "2026-11-30",
+    "value": 16.8
    },
    "links": {
     "csv": "series/deposit.csv",
@@ -481,9 +481,9 @@
    "series": "deposit_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 33,
+   "stale_days": 21,
    "status": "watch",
-   "status_reason": "16.4% - deposit surge - could signal risk aversion",
+   "status_reason": "16.8% - deposit surge - could signal risk aversion",
    "unit": "%"
   },
   {
@@ -499,9 +499,9 @@
    "kind": "reading",
    "label": "Credit-to-deposit ratio",
    "latest": {
-    "change": 0.34,
-    "date": "2026-11-15",
-    "value": 82.4
+    "change": 0.5,
+    "date": "2026-11-30",
+    "value": 82.9
    },
    "links": {
     "csv": "series/cdr.csv",
@@ -513,9 +513,9 @@
    "series": "cd_ratio",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 33,
+   "stale_days": 21,
    "status": "good",
-   "status_reason": "82.4% - credit deployment in the usual range",
+   "status_reason": "82.9% - credit deployment in the usual range",
    "unit": "%"
   },
   {
@@ -545,7 +545,7 @@
    "series": "laf_net_30d",
    "source": "RBI r8",
    "stale": false,
-   "stale_days": 5,
+   "stale_days": 8,
    "status": "good",
    "status_reason": "-75,276 cr (-0.8 lakh cr), +398,140 cr vs 3 months ago - liquidity easing - the 1-month average is over ₹25k cr less absorbed than a quarter ago",
    "unit": "₹ crore"
@@ -577,7 +577,7 @@
    "series": "call_rate",
    "source": "RBI r10",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "good",
    "status_reason": "5.93% vs the same week's repo 6.00% (spread -0.07pp) - anchored to the repo rate",
    "unit": "%"
@@ -609,7 +609,7 @@
    "series": "gsec10y",
    "source": "RBI r10",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "watch",
    "status_reason": "7.20% (+15 bp over 3m) - yields broadly flat",
    "unit": "%"
@@ -641,7 +641,7 @@
    "series": "fxa_yoy",
    "source": "RBI r13",
    "stale": false,
-   "stale_days": 18,
+   "stale_days": 21,
    "status": "good",
    "status_reason": "8.6% - net FX assets building",
    "unit": "%"
@@ -673,7 +673,7 @@
    "series": "fca_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "good",
    "status_reason": "6.9% - foreign currency assets building",
    "unit": "%"
@@ -705,7 +705,7 @@
    "series": "tbill",
    "source": "RBI r2",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "watch",
    "status_reason": "830,495 cr (+3.6% over 3m) - stable short-term borrowing",
    "unit": "₹ crore"
@@ -737,7 +737,7 @@
    "series": "cd_out",
    "source": "RBI r4",
    "stale": false,
-   "stale_days": 3,
+   "stale_days": 6,
    "status": "good",
    "status_reason": "613,802 cr (+11% y-o-y) - CD market functioning normally",
    "unit": "₹ crore"
@@ -769,7 +769,7 @@
    "series": "cp_out",
    "source": "RBI r5",
    "stale": false,
-   "stale_days": 3,
+   "stale_days": 6,
    "status": "good",
    "status_reason": "609,635 cr (+29% y-o-y) - CP market functioning normally",
    "unit": "₹ crore"
@@ -801,7 +801,7 @@
    "series": "turnover",
    "source": "RBI r12",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "good",
    "status_reason": "1,634,309 cr/day (+6% y-o-y) - money-market turnover in line with last year",
    "unit": "₹ crore"
@@ -833,7 +833,7 @@
    "series": "yld91",
    "source": "RBI r10 (weekly WSS)",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "bad",
    "status_reason": "6.14% (+93 bp over 3 months) - short-end yields rising, tighter funding conditions",
    "unit": "%"
@@ -865,7 +865,7 @@
    "series": "fwd3m",
    "source": "RBI r10 (weekly WSS)",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "watch",
    "status_reason": "5.41% - premia elevated - hedging demand or depreciation expectations building",
    "unit": "%"
@@ -897,7 +897,7 @@
    "series": "wpi_fuel_yoy",
    "source": "RBI r11",
    "stale": false,
-   "stale_days": 18,
+   "stale_days": 21,
    "status": "bad",
    "status_reason": "31.22% - very high - pushes the headline up",
    "unit": "%"
@@ -929,7 +929,7 @@
    "series": "wpi_manu_yoy",
    "source": "RBI r11",
    "stale": false,
-   "stale_days": 18,
+   "stale_days": 21,
    "status": "bad",
    "status_reason": "9.05% - very high - pushes the headline up",
    "unit": "%"
@@ -961,7 +961,7 @@
    "series": "wpi_primary_yoy",
    "source": "RBI r11",
    "stale": false,
-   "stale_days": 18,
+   "stale_days": 21,
    "status": "bad",
    "status_reason": "9.35% - very high - pushes the headline up",
    "unit": "%"
@@ -993,7 +993,7 @@
    "series": "cpi_rural_yoy",
    "source": "RBI r11",
    "stale": false,
-   "stale_days": 18,
+   "stale_days": 21,
    "status": "bad",
    "status_reason": "6.72% - above the upper tolerance limit",
    "unit": "%"
@@ -1025,7 +1025,7 @@
    "series": "cpi_urban_yoy",
    "source": "RBI r11",
    "stale": false,
-   "stale_days": 18,
+   "stale_days": 21,
    "status": "watch",
    "status_reason": "5.49% - above target",
    "unit": "%"
@@ -1057,7 +1057,7 @@
    "series": "m1_yoy",
    "source": "RBI r13",
    "stale": false,
-   "stale_days": 18,
+   "stale_days": 21,
    "status": "good",
    "status_reason": "15.2% - healthy transactions demand",
    "unit": "%"
@@ -1089,7 +1089,7 @@
    "series": "money_mult",
    "source": "derived (r13 ÷ r7)",
    "stale": false,
-   "stale_days": 18,
+   "stale_days": 21,
    "status": "good",
    "status_reason": "6.18x (+0.13 vs a year ago) - multiplier stable",
    "unit": "x"
@@ -1121,7 +1121,7 @@
    "series": "bankers_dep_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "good",
    "status_reason": "15.2% - bank reserves building - ample system liquidity",
    "unit": "%"
@@ -1153,7 +1153,7 @@
    "series": "rbi_govt_level",
    "source": "RBI r39",
    "stale": true,
-   "stale_days": 245,
+   "stale_days": 248,
    "status": "watch",
    "status_reason": "₹93,392 cr as last reported on 2026-04-17; the RBI table carries no value for this line on any later date (a nil balance is published as a blank cell)",
    "unit": "₹ crore"
@@ -1185,7 +1185,7 @@
    "series": "rupeesec_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "watch",
    "status_reason": "19.1% - fast growth - heavy government paper absorption",
    "unit": "%"
@@ -1223,7 +1223,7 @@
    },
    "source": "RBI r10",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "good",
    "status_reason": "a 25bp cut on 2025-12-05 took it from 3.25% to 3.00%; the rate has been unchanged in all 53 weekly rows published since",
    "unit": "%"
@@ -1261,7 +1261,7 @@
    },
    "source": "RBI r10",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "watch",
    "status_reason": "a 25bp cut on 2020-04-17 took it from 18.25% to 18.00%; the rate has been unchanged in all 347 weekly rows published since",
    "unit": "%"
@@ -1279,9 +1279,9 @@
    "kind": "reading",
    "label": "USD/INR",
    "latest": {
-    "change": -0.334,
-    "date": "2026-12-18",
-    "value": 92.3659
+    "change": -0.347,
+    "date": "2026-12-21",
+    "value": 92.3532
    },
    "links": {
     "csv": "series/usdinr.csv",
@@ -1295,7 +1295,7 @@
    "stale": false,
    "stale_days": 0,
    "status": "good",
-   "status_reason": "92.37 (-3.57% over 3m) - rupee appreciating",
+   "status_reason": "92.35 (-3.59% over 3m) - rupee appreciating",
    "unit": "₹"
   },
   {
@@ -1325,7 +1325,7 @@
    "series": "term_spread",
    "source": "derived (r10)",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "good",
    "status_reason": "+1.06pp - normally sloped",
    "unit": "pp"
@@ -1357,7 +1357,7 @@
    "series": "gold_growth",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "bad",
    "status_reason": "-9.5% - RBI gold holdings shrinking",
    "unit": "%"
@@ -1375,9 +1375,9 @@
    "kind": "reading",
    "label": "SCB investments growth",
    "latest": {
-    "change": 1.57,
-    "date": "2026-11-15",
-    "value": 10.83
+    "change": -0.35,
+    "date": "2026-11-30",
+    "value": 10.48
    },
    "links": {
     "csv": "series/invest.csv",
@@ -1389,9 +1389,9 @@
    "series": "invest_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 33,
+   "stale_days": 21,
    "status": "good",
-   "status_reason": "10.8% - banks funding government borrowing at a normal pace",
+   "status_reason": "10.5% - banks funding government borrowing at a normal pace",
    "unit": "%"
   },
   {
@@ -1407,9 +1407,9 @@
    "kind": "reading",
    "label": "Non-food credit growth",
    "latest": {
-    "change": -0.24,
-    "date": "2026-11-15",
-    "value": 19.09
+    "change": 0.97,
+    "date": "2026-11-30",
+    "value": 20.06
    },
    "links": {
     "csv": "series/nonfood.csv",
@@ -1421,9 +1421,9 @@
    "series": "nonfood_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 33,
-   "status": "watch",
-   "status_reason": "19.1% - very fast non-food credit growth",
+   "stale_days": 21,
+   "status": "bad",
+   "status_reason": "20.1% - credit boom - systemic risk",
    "unit": "%"
   },
   {
@@ -1439,9 +1439,9 @@
    "kind": "reading",
    "label": "Food credit growth",
    "latest": {
-    "change": -2.44,
-    "date": "2026-11-15",
-    "value": 72.73
+    "change": 0.08,
+    "date": "2026-11-30",
+    "value": 72.81
    },
    "links": {
     "csv": "series/food.csv",
@@ -1453,9 +1453,9 @@
    "series": "food_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 33,
+   "stale_days": 21,
    "status": "watch",
-   "status_reason": "72.7% - food credit surging - heavy procurement financing",
+   "status_reason": "72.8% - food credit surging - heavy procurement financing",
    "unit": "%"
   },
   {
@@ -1485,7 +1485,7 @@
    "series": "notes_yoy",
    "source": "RBI r39",
    "stale": false,
-   "stale_days": 7,
+   "stale_days": 10,
    "status": "bad",
    "status_reason": "14.1% - cash demand surging - outside money system",
    "unit": "%"
@@ -1517,7 +1517,7 @@
    "series": "act_ur",
    "source": "MoSPI PLFS monthly (CWS), both",
    "stale": false,
-   "stale_days": 47,
+   "stale_days": 50,
    "status": "good",
    "status_reason": "4.7% - below 6% - inside India's recent structural range",
    "unit": "%"
@@ -1549,7 +1549,7 @@
    "series": "act_lfpr",
    "source": "MoSPI PLFS monthly (CWS), both",
    "stale": false,
-   "stale_days": 47,
+   "stale_days": 50,
    "status": "good",
    "status_reason": "56.3% - at or above the norm of the past year",
    "unit": "%"
@@ -1581,7 +1581,7 @@
    "series": "act_wpr",
    "source": "MoSPI PLFS monthly (CWS), both",
    "stale": false,
-   "stale_days": 47,
+   "stale_days": 50,
    "status": "good",
    "status_reason": "53.7% - at or above the recent norm",
    "unit": "%"
@@ -1613,7 +1613,7 @@
    "series": "act_iip_growth",
    "source": "MoSPI IIP monthly",
    "stale": false,
-   "stale_days": 78,
+   "stale_days": 81,
    "status": "watch",
    "status_reason": "13.2% - very fast - often a base effect rather than real momentum",
    "unit": "%"
@@ -1645,7 +1645,7 @@
    "series": "act_gva_yoyt",
    "source": "MoSPI NAS quarterly (computed from published levels)",
    "stale": false,
-   "stale_days": 170,
+   "stale_days": 173,
    "status": "good",
    "status_reason": "7.8% - growth in the healthy range",
    "unit": "%"
@@ -1677,7 +1677,7 @@
    "series": "act_oppi_yoy",
    "source": "MoSPI OPPI monthly (computed from published levels)",
    "stale": false,
-   "stale_days": 78,
+   "stale_days": 81,
    "status": "watch",
    "status_reason": "12.1% - producer prices running hot",
    "unit": "%"
@@ -1709,7 +1709,7 @@
    "series": "act_iip_capital",
    "source": "MoSPI IIP monthly, use-based: Capital Goods",
    "stale": false,
-   "stale_days": 78,
+   "stale_days": 81,
    "status": "watch",
    "status_reason": "22.5% - very fast - check the base before reading it as a boom",
    "unit": "%"
@@ -1731,7 +1731,7 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-18",
+  "dataset_as_of": "2026-12-21",
   "dataset_as_of_by_frequency": {
    "daily": "2026-12-13",
    "fortnightly": "2026-12-15",
@@ -1743,7 +1743,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-19T11:46:32Z",
+  "retrieved_at": "2026-12-21T14:36:25Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  },
@@ -4989,6 +4989,13 @@
   "cdr": {
    "history": [
     {
+     "change": 0.5,
+     "date": "2026-11-30",
+     "prev": 82.4,
+     "previous": 82.4,
+     "value": 82.9
+    },
+    {
      "change": 0.34,
      "date": "2026-11-15",
      "prev": 82.06,
@@ -5120,20 +5127,9 @@
      "prev": 82.29,
      "previous": 82.29,
      "value": 82.47
-    },
-    {
-     "change": 0.11,
-     "date": "2026-01-31",
-     "prev": 82.18,
-     "previous": 82.18,
-     "value": 82.29
     }
    ],
    "points": [
-    [
-     "2019-03-01",
-     77.84
-    ],
     [
      "2019-03-15",
      78.15
@@ -5929,6 +5925,10 @@
     [
      "2026-11-15",
      82.4
+    ],
+    [
+     "2026-11-30",
+     82.9
     ]
    ]
   },
@@ -8540,6 +8540,13 @@
   "credit": {
    "history": [
     {
+     "change": 0.96,
+     "date": "2026-11-30",
+     "prev": 19.31,
+     "previous": 19.31,
+     "value": 20.27
+    },
+    {
      "change": -0.23,
      "date": "2026-11-15",
      "prev": 19.54,
@@ -8671,20 +8678,9 @@
      "prev": 13.98,
      "previous": 13.98,
      "value": 13.57
-    },
-    {
-     "change": 0.86,
-     "date": "2026-01-31",
-     "prev": 13.12,
-     "previous": 13.12,
-     "value": 13.98
     }
    ],
    "points": [
-    [
-     "2019-03-01",
-     14.44
-    ],
     [
      "2019-03-15",
      14.49
@@ -9480,6 +9476,10 @@
     [
      "2026-11-15",
      19.31
+    ],
+    [
+     "2026-11-30",
+     20.27
     ]
    ]
   },
@@ -12866,6 +12866,13 @@
   "deposit": {
    "history": [
     {
+     "change": 0.39,
+     "date": "2026-11-30",
+     "prev": 16.41,
+     "previous": 16.41,
+     "value": 16.8
+    },
+    {
      "change": -0.45,
      "date": "2026-11-15",
      "prev": 16.86,
@@ -12997,20 +13004,9 @@
      "prev": 11.45,
      "previous": 11.45,
      "value": 11.17
-    },
-    {
-     "change": 0.85,
-     "date": "2026-01-31",
-     "prev": 10.6,
-     "previous": 10.6,
-     "value": 11.45
     }
    ],
    "points": [
-    [
-     "2019-03-01",
-     9.82
-    ],
     [
      "2019-03-15",
      10.04
@@ -13806,6 +13802,10 @@
     [
      "2026-11-15",
      16.41
+    ],
+    [
+     "2026-11-30",
+     16.8
     ]
    ]
   },
@@ -14918,6 +14918,13 @@
   "food": {
    "history": [
     {
+     "change": 0.08,
+     "date": "2026-11-30",
+     "prev": 72.73,
+     "previous": 72.73,
+     "value": 72.81
+    },
+    {
      "change": -2.44,
      "date": "2026-11-15",
      "prev": 75.17,
@@ -15049,20 +15056,9 @@
      "prev": 65.53,
      "previous": 65.53,
      "value": 79.79
-    },
-    {
-     "change": 12.78,
-     "date": "2026-01-31",
-     "prev": 52.75,
-     "previous": 52.75,
-     "value": 65.53
     }
    ],
    "points": [
-    [
-     "2019-03-01",
-     21.93
-    ],
     [
      "2019-03-15",
      24.92
@@ -15858,6 +15854,10 @@
     [
      "2026-11-15",
      72.73
+    ],
+    [
+     "2026-11-30",
+     72.81
     ]
    ]
   },
@@ -20864,6 +20864,13 @@
   "invest": {
    "history": [
     {
+     "change": -0.35,
+     "date": "2026-11-30",
+     "prev": 10.83,
+     "previous": 10.83,
+     "value": 10.48
+    },
+    {
      "change": 1.57,
      "date": "2026-11-15",
      "prev": 9.26,
@@ -20995,20 +21002,9 @@
      "prev": 2.01,
      "previous": 2.01,
      "value": 3.03
-    },
-    {
-     "change": -0.7,
-     "date": "2026-01-31",
-     "prev": 2.71,
-     "previous": 2.71,
-     "value": 2.01
     }
    ],
    "points": [
-    [
-     "2019-03-01",
-     0.0
-    ],
     [
      "2019-03-15",
      1.78
@@ -21804,6 +21800,10 @@
     [
      "2026-11-15",
      10.83
+    ],
+    [
+     "2026-11-30",
+     10.48
     ]
    ]
   },
@@ -26140,6 +26140,13 @@
   "nonfood": {
    "history": [
     {
+     "change": 0.97,
+     "date": "2026-11-30",
+     "prev": 19.09,
+     "previous": 19.09,
+     "value": 20.06
+    },
+    {
      "change": -0.24,
      "date": "2026-11-15",
      "prev": 19.33,
@@ -26271,20 +26278,9 @@
      "prev": 13.83,
      "previous": 13.83,
      "value": 13.4
-    },
-    {
-     "change": 0.84,
-     "date": "2026-01-31",
-     "prev": 12.99,
-     "previous": 12.99,
-     "value": 13.83
     }
    ],
    "points": [
-    [
-     "2019-03-01",
-     14.4
-    ],
     [
      "2019-03-15",
      14.44
@@ -27080,6 +27076,10 @@
     [
      "2026-11-15",
      19.09
+    ],
+    [
+     "2026-11-30",
+     20.06
     ]
    ]
   },
@@ -41770,11 +41770,11 @@
   "usdinr": {
    "history": [
     {
-     "change": -0.334,
-     "date": "2026-12-18",
+     "change": -0.347,
+     "date": "2026-12-21",
      "prev": 92.7,
      "previous": 92.7,
-     "value": 92.3659
+     "value": 92.3532
     },
     {
      "change": -0.34,
@@ -42952,8 +42952,8 @@
      92.7
     ],
     [
-     "2026-12-18",
-     92.3659
+     "2026-12-21",
+     92.3532
     ]
    ]
   },
@@ -45522,12 +45522,12 @@
    "value": 5.93
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "kind": "reading",
    "name": "USD/INR",
    "src": "key rates",
    "unit": "₹/US$",
-   "value": 92.3659
+   "value": 92.3532
   },
   {
    "announced_from": "2025-11-29",

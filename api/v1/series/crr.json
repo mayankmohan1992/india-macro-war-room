@@ -3412,7 +3412,7 @@
   },
   "source": "RBI r10",
   "stale": false,
-  "stale_days": 7,
+  "stale_days": 10,
   "status": "good",
   "status_reason": "a 25bp cut on 2025-12-05 took it from 3.25% to 3.00%; the rate has been unchanged in all 53 weekly rows published since",
   "unit": "%"
@@ -3433,7 +3433,7 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-18",
+  "dataset_as_of": "2026-12-21",
   "dataset_as_of_by_frequency": {
    "daily": "2026-12-13",
    "fortnightly": "2026-12-15",
@@ -3445,7 +3445,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-19T11:46:32Z",
+  "retrieved_at": "2026-12-21T14:36:25Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

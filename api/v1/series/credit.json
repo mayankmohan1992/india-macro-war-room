@@ -10,6 +10,13 @@
   "group": "Credit",
   "history": [
    {
+    "change": 0.96,
+    "date": "2026-11-30",
+    "prev": 19.31,
+    "previous": 19.31,
+    "value": 20.27
+   },
+   {
     "change": -0.23,
     "date": "2026-11-15",
     "prev": 19.54,
@@ -141,13 +148,6 @@
     "prev": 13.98,
     "previous": 13.98,
     "value": 13.57
-   },
-   {
-    "change": 0.86,
-    "date": "2026-01-31",
-    "prev": 13.12,
-    "previous": 13.12,
-    "value": 13.98
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "Bank credit growth",
   "latest": {
-   "change": -0.23,
-   "date": "2026-11-15",
-   "value": 19.31
+   "change": 0.96,
+   "date": "2026-11-30",
+   "value": 20.27
   },
   "links": {
    "csv": "series/credit.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2019-03-01",
-    14.44
-   ],
    [
     "2019-03-15",
     14.49
@@ -965,6 +961,10 @@
    [
     "2026-11-15",
     19.31
+   ],
+   [
+    "2026-11-30",
+    20.27
    ]
   ],
   "release_date": null,
@@ -972,9 +972,9 @@
   "series": "credit_yoy",
   "source": "RBI r9",
   "stale": false,
-  "stale_days": 33,
-  "status": "watch",
-  "status_reason": "19.3% - very fast credit growth",
+  "stale_days": 21,
+  "status": "bad",
+  "status_reason": "20.3% - credit boom - systemic risk",
   "unit": "%"
  },
  "meta": {
@@ -993,7 +993,7 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-18",
+  "dataset_as_of": "2026-12-21",
   "dataset_as_of_by_frequency": {
    "daily": "2026-12-13",
    "fortnightly": "2026-12-15",
@@ -1005,7 +1005,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-19T11:46:32Z",
+  "retrieved_at": "2026-12-21T14:36:25Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

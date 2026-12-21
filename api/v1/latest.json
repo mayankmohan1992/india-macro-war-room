@@ -28,13 +28,13 @@
    "value": 613802.0
   },
   "cdr": {
-   "change": 0.34,
-   "date": "2026-11-15",
+   "change": 0.5,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "Credit-to-deposit ratio",
    "status": "good",
    "unit": "%",
-   "value": 82.4
+   "value": 82.9
   },
   "cpi": {
    "change": 0.08,
@@ -73,13 +73,13 @@
    "value": 609635.0
   },
   "credit": {
-   "change": -0.23,
-   "date": "2026-11-15",
+   "change": 0.96,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "Bank credit growth",
-   "status": "watch",
+   "status": "bad",
    "unit": "%",
-   "value": 19.31
+   "value": 20.27
   },
   "crr": {
    "change": null,
@@ -91,13 +91,13 @@
    "value": 3.0
   },
   "deposit": {
-   "change": -0.45,
-   "date": "2026-11-15",
+   "change": 0.39,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "Aggregate deposit growth",
    "status": "watch",
    "unit": "%",
-   "value": 16.41
+   "value": 16.8
   },
   "fca": {
    "change": -0.54,
@@ -109,13 +109,13 @@
    "value": 6.88
   },
   "food": {
-   "change": -2.44,
-   "date": "2026-11-15",
+   "change": 0.08,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "Food credit growth",
    "status": "watch",
    "unit": "%",
-   "value": 72.73
+   "value": 72.81
   },
   "fwd3m": {
    "change": -0.47,
@@ -181,13 +181,13 @@
    "value": 22.5
   },
   "invest": {
-   "change": 1.57,
-   "date": "2026-11-15",
+   "change": -0.35,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "SCB investments growth",
    "status": "good",
    "unit": "%",
-   "value": 10.83
+   "value": 10.48
   },
   "lfpr": {
    "change": 0.6,
@@ -235,13 +235,13 @@
    "value": 6.18
   },
   "nonfood": {
-   "change": -0.24,
-   "date": "2026-11-15",
+   "change": 0.97,
+   "date": "2026-11-30",
    "kind": "reading",
    "label": "Non-food credit growth",
-   "status": "watch",
+   "status": "bad",
    "unit": "%",
-   "value": 19.09
+   "value": 20.06
   },
   "notes": {
    "change": -0.25,
@@ -343,13 +343,13 @@
    "value": 4.7
   },
   "usdinr": {
-   "change": -0.334,
-   "date": "2026-12-18",
+   "change": -0.347,
+   "date": "2026-12-21",
    "kind": "reading",
    "label": "USD/INR",
    "status": "good",
    "unit": "₹",
-   "value": 92.3659
+   "value": 92.3532
   },
   "wpi": {
    "change": -0.37,
@@ -422,7 +422,7 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-18",
+  "dataset_as_of": "2026-12-21",
   "dataset_as_of_by_frequency": {
    "daily": "2026-12-13",
    "fortnightly": "2026-12-15",
@@ -434,7 +434,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-19T11:46:32Z",
+  "retrieved_at": "2026-12-21T14:36:25Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

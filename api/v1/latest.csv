@@ -4,9 +4,9 @@ wpi,WPI inflation,11.92,%,2026-11-30,bad,-0.37
 repo,Policy repo rate,6.0,%,2026-12-11,bad,
 m3,M3 (broad money) growth,16.43,%,2026-11-30,watch,0.2
 rm,Reserve money growth,14.07,%,2026-11-30,watch,0.18
-credit,Bank credit growth,19.31,%,2026-11-15,watch,-0.23
-deposit,Aggregate deposit growth,16.41,%,2026-11-15,watch,-0.45
-cdr,Credit-to-deposit ratio,82.4,%,2026-11-15,good,0.34
+credit,Bank credit growth,20.27,%,2026-11-30,bad,0.96
+deposit,Aggregate deposit growth,16.8,%,2026-11-30,watch,0.39
+cdr,Credit-to-deposit ratio,82.9,%,2026-11-30,good,0.5
 liquidity,Liquidity (1-month avg net ops),-75276.227,₹ crore,2026-12-13,good,-3647.182
 callmoney,Call money rate,5.93,%,2026-12-11,good,0.24
 gsec,10-year G-sec yield,7.2,%,2026-12-11,watch,-0.14
@@ -30,12 +30,12 @@ rbicredit,RBI credit to the Centre,93392.0,₹ crore,2026-04-17,watch,-6882.0
 rupeesec,RBI rupee securities,19.1,%,2026-12-11,watch,-2.56
 crr,Cash Reserve Ratio,3.0,%,2026-12-11,good,
 slr,Statutory Liquidity Ratio,18.0,%,2026-12-11,watch,
-usdinr,USD/INR,92.3659,₹,2026-12-18,good,-0.334
+usdinr,USD/INR,92.3532,₹,2026-12-21,good,-0.347
 termspread,Term spread (10y − 91d),1.06,pp,2026-12-11,good,-0.17
 gold,RBI gold holdings,-9.49,%,2026-12-11,bad,-2.13
-invest,SCB investments growth,10.83,%,2026-11-15,good,1.57
-nonfood,Non-food credit growth,19.09,%,2026-11-15,watch,-0.24
-food,Food credit growth,72.73,%,2026-11-15,watch,-2.44
+invest,SCB investments growth,10.48,%,2026-11-30,good,-0.35
+nonfood,Non-food credit growth,20.06,%,2026-11-30,bad,0.97
+food,Food credit growth,72.81,%,2026-11-30,watch,0.08
 notes,Notes in circulation growth,14.05,%,2026-12-11,bad,-0.25
 ur,Unemployment rate (15+),4.7,%,2026-11-01,good,-0.2
 lfpr,Labour force participation (15+),56.3,%,2026-11-01,good,0.6
