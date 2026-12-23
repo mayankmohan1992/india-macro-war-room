@@ -2,7 +2,7 @@
 
 # Data dictionary
 
-**45 indicators** · dataset as-of **2026-12-22** · generated 2026-12-22 13:48 UTC
+**45 indicators** · dataset as-of **2026-12-23** · generated 2026-12-23 13:23 UTC
 
 Every series is derived from a published RBI table; `kind` distinguishes a policy **setting** (a rate that changes occasionally, dated by when it took effect) from a **reading** (an observation dated by the period it covers). Values are in the unit shown; growth rates are year-on-year per cent unless stated otherwise.
 
@@ -25,7 +25,7 @@ Machine-readable equivalents: `api/v1/index.json` (catalogue), `api/v1/series/<i
 
 | id | indicator | unit | kind | frequency | latest | as at | source table | definition |
 |---|---|---|---|---|---:|---|---|---|
-| `cdr` | Credit-to-deposit ratio | % | reading | fortnightly | 82.9 | 2026-11-30 | RBI r9 | [Credit-deposit ratio (outstanding and incremental)](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=17618) |
+| `cdr` | Credit-to-deposit ratio | % | reading | fortnightly | 82.89 | 2026-11-30 | RBI r9 | [Credit-deposit ratio (outstanding and incremental)](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=17618) |
 | `credit` | Bank credit growth | % | reading | fortnightly | 20.27 | 2026-11-30 | RBI r9 | [Bank credit of scheduled commercial banks](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
 | `deposit` | Aggregate deposit growth | % | reading | fortnightly | 16.8 | 2026-11-30 | RBI r9 | [Aggregate deposits with scheduled commercial banks](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12131) |
 | `food` | Food credit growth | % | reading | fortnightly | 72.81 | 2026-11-30 | RBI r9 | [Food credit (procurement credit to FCI and state agencies)](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
@@ -40,7 +40,7 @@ Machine-readable equivalents: `api/v1/index.json` (catalogue), `api/v1/series/<i
 | `fwd3m` | 3-month US$ forward premia | % | reading | weekly | 5.41 | 2026-12-11 | RBI r10 (weekly WSS) | [US dollar forward premia (1, 3 and 6 months), per cent per annum](https://www.fbil.org.in/uploads/REVISED_ETHODOLOGY_FOR_FORWARD_PREMIA_AND_MIFOR_CURVE_4b25a32468.pdf) |
 | `fxa` | Net FX assets (banking sector) | % | reading | fortnightly | 8.55 | 2026-11-30 | RBI r13 | [Net foreign exchange assets of the banking sector](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=17618) |
 | `gold` | RBI gold holdings | % | reading | weekly | -9.49 | 2026-12-11 | RBI r39 | [RBI gold holdings (gold component of the reserves)](https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/HWSSF170614.pdf) |
-| `usdinr` | USD/INR | ₹ | reading | weekly | 92.6505 | 2026-12-22 | RBI r10 (weekly) + DBIE key rates (daily) | [USD/INR and EUR/INR spot exchange rates (Reference Rate)](https://www.fbil.org.in/securities?mq=o&op=referencerate) |
+| `usdinr` | USD/INR | ₹ | reading | weekly | 92.9061 | 2026-12-23 | RBI r10 (weekly) + DBIE key rates (daily) | [USD/INR and EUR/INR spot exchange rates (Reference Rate)](https://www.fbil.org.in/securities?mq=o&op=referencerate) |
 
 ## Fiscal
 

@@ -80,8 +80,8 @@
    ],
    "description": "food credit + non-food credit = bank credit",
    "status": "pass",
-   "residual": 0.0,
-   "detail": "23,488,536 vs 23,488,536"
+   "residual": 4e-06,
+   "detail": "23,488,439 vs 23,488,440"
   },
   {
    "id": "scb_deposits",
@@ -182,8 +182,8 @@
    ],
    "description": "weekly WSS INR/US$ = portal daily FBIL reference rate",
    "status": "pass",
-   "residual": 0.053398,
-   "detail": "different observation dates (2026-12-11 weekly vs 2026-12-22 daily) - values 92.7000 vs 92.6505, consistent"
+   "residual": 0.22233,
+   "detail": "different observation dates (2026-12-11 weekly vs 2026-12-23 daily) - values 92.7000 vs 92.9061, consistent"
   },
   {
    "id": "cpi_published_vs_derived",
