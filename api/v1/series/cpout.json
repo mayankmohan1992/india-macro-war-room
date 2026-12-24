@@ -972,7 +972,7 @@
   "series": "cp_out",
   "source": "RBI r5",
   "stale": false,
-  "stale_days": 8,
+  "stale_days": 9,
   "status": "good",
   "status_reason": "609,635 cr (+29% y-o-y) - CP market functioning normally",
   "unit": "₹ crore"
@@ -993,7 +993,7 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-23",
+  "dataset_as_of": "2026-12-24",
   "dataset_as_of_by_frequency": {
    "daily": "2026-12-13",
    "fortnightly": "2026-12-15",
@@ -1005,7 +1005,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-23T13:23:25Z",
+  "retrieved_at": "2026-12-24T13:32:31Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

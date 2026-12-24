@@ -127,13 +127,13 @@
    "value": 5.41
   },
   "fxa": {
-   "change": -2.78,
+   "change": -3.37,
    "date": "2026-11-30",
    "kind": "reading",
    "label": "Net FX assets (banking sector)",
    "status": "good",
    "unit": "%",
-   "value": 8.55
+   "value": 7.77
   },
   "gold": {
    "change": -2.13,
@@ -343,13 +343,13 @@
    "value": 4.7
   },
   "usdinr": {
-   "change": 0.206,
-   "date": "2026-12-23",
+   "change": 0.131,
+   "date": "2026-12-24",
    "kind": "reading",
    "label": "USD/INR",
    "status": "good",
    "unit": "₹",
-   "value": 92.9061
+   "value": 92.8311
   },
   "wpi": {
    "change": -0.37,
@@ -422,7 +422,7 @@
     "worst_month": "2026-10-31"
    }
   ],
-  "dataset_as_of": "2026-12-23",
+  "dataset_as_of": "2026-12-24",
   "dataset_as_of_by_frequency": {
    "daily": "2026-12-13",
    "fortnightly": "2026-12-15",
@@ -434,7 +434,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-23T13:23:25Z",
+  "retrieved_at": "2026-12-24T13:32:31Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }
