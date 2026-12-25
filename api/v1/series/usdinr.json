@@ -10,11 +10,18 @@
   "group": "External",
   "history": [
    {
-    "change": 0.131,
+    "change": 0.461,
     "date": "2026-12-24",
+    "prev": 92.37,
+    "previous": 92.37,
+    "value": 92.8311
+   },
+   {
+    "change": -0.33,
+    "date": "2026-12-18",
     "prev": 92.7,
     "previous": 92.7,
-    "value": 92.8311
+    "value": 92.37
    },
    {
     "change": -0.34,
@@ -141,13 +148,6 @@
     "prev": 95.21,
     "previous": 95.21,
     "value": 95.43
-   },
-   {
-    "change": -0.16,
-    "date": "2026-08-07",
-    "prev": 95.37,
-    "previous": 95.37,
-    "value": 95.21
    }
   ],
   "history_kind": "reading",
@@ -156,7 +156,7 @@
   "kind": "reading",
   "label": "USD/INR",
   "latest": {
-   "change": 0.131,
+   "change": 0.461,
    "date": "2026-12-24",
    "value": 92.8311
   },
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2021-12-17",
-    76.17
-   ],
    [
     "2021-12-24",
     75.15
@@ -1207,6 +1203,10 @@
     92.7
    ],
    [
+    "2026-12-18",
+    92.37
+   ],
+   [
     "2026-12-24",
     92.8311
    ]
@@ -1239,17 +1239,17 @@
   ],
   "dataset_as_of": "2026-12-24",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-12-13",
+   "daily": "2026-12-20",
    "fortnightly": "2026-12-15",
    "monthly": "2026-11-30",
    "quarterly": "2026-07-01",
-   "weekly": "2026-12-11"
+   "weekly": "2026-12-18"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-24T13:32:31Z",
+  "retrieved_at": "2026-12-25T13:21:27Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

@@ -72,13 +72,13 @@
    "frequency": "weekly",
    "group": "Policy",
    "history_kind": "setting",
-   "history_note": "819 published rows in the source table; the setting changed 40 time(s) in that window, the newest 14 are listed",
+   "history_note": "820 published rows in the source table; the setting changed 40 time(s) in that window, the newest 14 are listed",
    "id": "repo",
    "kind": "setting",
    "label": "Policy repo rate",
    "latest": {
     "change": null,
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "value": 6.0
    },
    "links": {
@@ -97,7 +97,7 @@
    },
    "source": "RBI r10 (weekly WSS)",
    "stale": false,
-   "stale_days": 13,
+   "stale_days": 6,
    "status": "bad",
    "status_reason": "a 50bp hike on 2026-12-04 took it from 5.50% to 6.00%; the weekly table has not published a newer week yet",
    "unit": "%"
@@ -115,9 +115,9 @@
    "kind": "reading",
    "label": "M3 (broad money) growth",
    "latest": {
-    "change": 0.2,
-    "date": "2026-11-30",
-    "value": 16.43
+    "change": -0.85,
+    "date": "2026-12-15",
+    "value": 15.58
    },
    "links": {
     "csv": "series/m3.csv",
@@ -129,9 +129,9 @@
    "series": "m3_yoy",
    "source": "RBI r13",
    "stale": false,
-   "stale_days": 24,
+   "stale_days": 9,
    "status": "watch",
-   "status_reason": "16.4% - very fast money growth - inflation risk",
+   "status_reason": "15.6% - very fast money growth - inflation risk",
    "unit": "%"
   },
   {
@@ -147,9 +147,9 @@
    "kind": "reading",
    "label": "Reserve money growth",
    "latest": {
-    "change": 0.18,
-    "date": "2026-11-30",
-    "value": 14.07
+    "change": -0.74,
+    "date": "2026-12-15",
+    "value": 13.33
    },
    "links": {
     "csv": "series/rm.csv",
@@ -161,9 +161,9 @@
    "series": "rm_yoy",
    "source": "RBI r7",
    "stale": false,
-   "stale_days": 24,
-   "status": "watch",
-   "status_reason": "14.1% - very fast base-money growth",
+   "stale_days": 9,
+   "status": "good",
+   "status_reason": "13.3% - ample base-money expansion",
    "unit": "%"
   },
   {
@@ -179,9 +179,9 @@
    "kind": "reading",
    "label": "Bank credit growth",
    "latest": {
-    "change": 0.96,
-    "date": "2026-11-30",
-    "value": 20.27
+    "change": -0.73,
+    "date": "2026-12-15",
+    "value": 19.54
    },
    "links": {
     "csv": "series/credit.csv",
@@ -193,9 +193,9 @@
    "series": "credit_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 24,
-   "status": "bad",
-   "status_reason": "20.3% - credit boom - systemic risk",
+   "stale_days": 9,
+   "status": "watch",
+   "status_reason": "19.5% - very fast credit growth",
    "unit": "%"
   },
   {
@@ -211,9 +211,9 @@
    "kind": "reading",
    "label": "Aggregate deposit growth",
    "latest": {
-    "change": 0.39,
-    "date": "2026-11-30",
-    "value": 16.8
+    "change": -0.57,
+    "date": "2026-12-15",
+    "value": 16.23
    },
    "links": {
     "csv": "series/deposit.csv",
@@ -225,9 +225,9 @@
    "series": "deposit_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 24,
+   "stale_days": 9,
    "status": "watch",
-   "status_reason": "16.8% - deposit surge - could signal risk aversion",
+   "status_reason": "16.2% - deposit surge - could signal risk aversion",
    "unit": "%"
   },
   {
@@ -243,9 +243,9 @@
    "kind": "reading",
    "label": "Credit-to-deposit ratio",
    "latest": {
-    "change": 0.49,
-    "date": "2026-11-30",
-    "value": 82.89
+    "change": 1.05,
+    "date": "2026-12-15",
+    "value": 83.94
    },
    "links": {
     "csv": "series/cdr.csv",
@@ -257,9 +257,9 @@
    "series": "cd_ratio",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 24,
+   "stale_days": 9,
    "status": "good",
-   "status_reason": "82.9% - credit deployment in the usual range",
+   "status_reason": "83.9% - credit deployment in the usual range",
    "unit": "%"
   },
   {
@@ -275,9 +275,9 @@
    "kind": "reading",
    "label": "Liquidity (1-month avg net ops)",
    "latest": {
-    "change": -3647.182,
-    "date": "2026-12-13",
-    "value": -75276.227
+    "change": -1167.409,
+    "date": "2026-12-20",
+    "value": -82548.864
    },
    "links": {
     "csv": "series/liquidity.csv",
@@ -289,9 +289,9 @@
    "series": "laf_net_30d",
    "source": "RBI r8",
    "stale": false,
-   "stale_days": 11,
+   "stale_days": 4,
    "status": "good",
-   "status_reason": "-75,276 cr (-0.8 lakh cr), +398,140 cr vs 3 months ago - liquidity easing - the 1-month average is over ₹25k cr less absorbed than a quarter ago",
+   "status_reason": "-82,549 cr (-0.8 lakh cr), +406,117 cr vs 3 months ago - liquidity easing - the 1-month average is over ₹25k cr less absorbed than a quarter ago",
    "unit": "₹ crore"
   },
   {
@@ -307,9 +307,9 @@
    "kind": "reading",
    "label": "Call money rate",
    "latest": {
-    "change": 0.24,
-    "date": "2026-12-11",
-    "value": 5.93
+    "change": 0.08,
+    "date": "2026-12-18",
+    "value": 6.01
    },
    "links": {
     "csv": "series/callmoney.csv",
@@ -321,9 +321,9 @@
    "series": "call_rate",
    "source": "RBI r10",
    "stale": false,
-   "stale_days": 13,
+   "stale_days": 6,
    "status": "good",
-   "status_reason": "5.93% vs the same week's repo 6.00% (spread -0.07pp) - anchored to the repo rate",
+   "status_reason": "6.01% vs the same week's repo 6.00% (spread +0.01pp) - anchored to the repo rate",
    "unit": "%"
   },
   {
@@ -339,9 +339,9 @@
    "kind": "reading",
    "label": "10-year G-sec yield",
    "latest": {
-    "change": -0.14,
-    "date": "2026-12-11",
-    "value": 7.2
+    "change": 0.01,
+    "date": "2026-12-18",
+    "value": 7.21
    },
    "links": {
     "csv": "series/gsec.csv",
@@ -353,9 +353,9 @@
    "series": "gsec10y",
    "source": "RBI r10",
    "stale": false,
-   "stale_days": 13,
+   "stale_days": 6,
    "status": "watch",
-   "status_reason": "7.20% (+15 bp over 3m) - yields broadly flat",
+   "status_reason": "7.21% (+13 bp over 3m) - yields broadly flat",
    "unit": "%"
   },
   {
@@ -371,9 +371,9 @@
    "kind": "reading",
    "label": "Net FX assets (banking sector)",
    "latest": {
-    "change": -3.37,
-    "date": "2026-11-30",
-    "value": 7.77
+    "change": -2.42,
+    "date": "2026-12-15",
+    "value": 5.35
    },
    "links": {
     "csv": "series/fxa.csv",
@@ -385,9 +385,9 @@
    "series": "fxa_yoy",
    "source": "RBI r13",
    "stale": false,
-   "stale_days": 24,
+   "stale_days": 9,
    "status": "good",
-   "status_reason": "7.8% - net FX assets building",
+   "status_reason": "5.3% - net FX assets building",
    "unit": "%"
   },
   {
@@ -435,9 +435,9 @@
    "kind": "reading",
    "label": "T-bill outstanding",
    "latest": {
-    "change": 13050.0,
-    "date": "2026-12-11",
-    "value": 830495.0
+    "change": -1155.0,
+    "date": "2026-12-18",
+    "value": 829340.0
    },
    "links": {
     "csv": "series/tbill.csv",
@@ -449,9 +449,9 @@
    "series": "tbill",
    "source": "RBI r2",
    "stale": false,
-   "stale_days": 13,
+   "stale_days": 6,
    "status": "watch",
-   "status_reason": "830,495 cr (+3.6% over 3m) - stable short-term borrowing",
+   "status_reason": "829,340 cr (+3.4% over 3m) - stable short-term borrowing",
    "unit": "₹ crore"
   },
   {
@@ -531,9 +531,9 @@
    "kind": "reading",
    "label": "Money-market turnover",
    "latest": {
-    "change": -351797.0,
-    "date": "2026-12-11",
-    "value": 1634309.0
+    "change": 227338.0,
+    "date": "2026-12-18",
+    "value": 1861647.0
    },
    "links": {
     "csv": "series/turnover.csv",
@@ -545,9 +545,9 @@
    "series": "turnover",
    "source": "RBI r12",
    "stale": false,
-   "stale_days": 13,
+   "stale_days": 6,
    "status": "good",
-   "status_reason": "1,634,309 cr/day (+6% y-o-y) - money-market turnover in line with last year",
+   "status_reason": "1,861,647 cr/day (+5% y-o-y) - money-market turnover in line with last year",
    "unit": "₹ crore"
   },
   {
@@ -563,9 +563,9 @@
    "kind": "reading",
    "label": "91-day T-bill yield",
    "latest": {
-    "change": 0.03,
-    "date": "2026-12-11",
-    "value": 6.14
+    "change": -0.01,
+    "date": "2026-12-18",
+    "value": 6.13
    },
    "links": {
     "csv": "series/yld91.csv",
@@ -577,9 +577,9 @@
    "series": "yld91",
    "source": "RBI r10 (weekly WSS)",
    "stale": false,
-   "stale_days": 13,
+   "stale_days": 6,
    "status": "bad",
-   "status_reason": "6.14% (+93 bp over 3 months) - short-end yields rising, tighter funding conditions",
+   "status_reason": "6.13% (+85 bp over 3 months) - short-end yields rising, tighter funding conditions",
    "unit": "%"
   },
   {
@@ -595,9 +595,9 @@
    "kind": "reading",
    "label": "3-month US$ forward premia",
    "latest": {
-    "change": -0.47,
-    "date": "2026-12-11",
-    "value": 5.41
+    "change": -0.73,
+    "date": "2026-12-18",
+    "value": 4.68
    },
    "links": {
     "csv": "series/fwd3m.csv",
@@ -609,9 +609,9 @@
    "series": "fwd3m",
    "source": "RBI r10 (weekly WSS)",
    "stale": false,
-   "stale_days": 13,
+   "stale_days": 6,
    "status": "watch",
-   "status_reason": "5.41% - premia elevated - hedging demand or depreciation expectations building",
+   "status_reason": "4.68% - premia elevated - hedging demand or depreciation expectations building",
    "unit": "%"
   },
   {
@@ -787,9 +787,9 @@
    "kind": "reading",
    "label": "M1 (narrow money) growth",
    "latest": {
-    "change": 1.07,
-    "date": "2026-11-30",
-    "value": 15.15
+    "change": -0.83,
+    "date": "2026-12-15",
+    "value": 14.32
    },
    "links": {
     "csv": "series/m1.csv",
@@ -801,9 +801,9 @@
    "series": "m1_yoy",
    "source": "RBI r13",
    "stale": false,
-   "stale_days": 24,
+   "stale_days": 9,
    "status": "good",
-   "status_reason": "15.2% - healthy transactions demand",
+   "status_reason": "14.3% - healthy transactions demand",
    "unit": "%"
   },
   {
@@ -819,9 +819,9 @@
    "kind": "reading",
    "label": "Money multiplier",
    "latest": {
-    "change": 0.02,
-    "date": "2026-11-30",
-    "value": 6.18
+    "change": -0.04,
+    "date": "2026-12-15",
+    "value": 6.14
    },
    "links": {
     "csv": "series/moneymult.csv",
@@ -833,9 +833,9 @@
    "series": "money_mult",
    "source": "derived (r13 ÷ r7)",
    "stale": false,
-   "stale_days": 24,
+   "stale_days": 9,
    "status": "good",
-   "status_reason": "6.18x (+0.13 vs a year ago) - multiplier stable",
+   "status_reason": "6.14x (+0.12 vs a year ago) - multiplier stable",
    "unit": "x"
   },
   {
@@ -942,13 +942,13 @@
    "frequency": "weekly",
    "group": "Policy",
    "history_kind": "setting",
-   "history_note": "819 published rows in the source table; the setting changed 15 time(s) in that window, the newest 14 are listed",
+   "history_note": "820 published rows in the source table; the setting changed 15 time(s) in that window, the newest 14 are listed",
    "id": "crr",
    "kind": "setting",
    "label": "Cash Reserve Ratio",
    "latest": {
     "change": null,
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "value": 3.0
    },
    "links": {
@@ -967,9 +967,9 @@
    },
    "source": "RBI r10",
    "stale": false,
-   "stale_days": 13,
+   "stale_days": 6,
    "status": "good",
-   "status_reason": "a 25bp cut on 2025-12-05 took it from 3.25% to 3.00%; the rate has been unchanged in all 53 weekly rows published since",
+   "status_reason": "a 25bp cut on 2025-12-05 took it from 3.25% to 3.00%; the rate has been unchanged in all 54 weekly rows published since",
    "unit": "%"
   },
   {
@@ -980,13 +980,13 @@
    "frequency": "weekly",
    "group": "Policy",
    "history_kind": "setting",
-   "history_note": "819 published rows in the source table; the setting changed 16 time(s) in that window, the newest 14 are listed",
+   "history_note": "820 published rows in the source table; the setting changed 16 time(s) in that window, the newest 14 are listed",
    "id": "slr",
    "kind": "setting",
    "label": "Statutory Liquidity Ratio",
    "latest": {
     "change": null,
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "value": 18.0
    },
    "links": {
@@ -1005,9 +1005,9 @@
    },
    "source": "RBI r10",
    "stale": false,
-   "stale_days": 13,
+   "stale_days": 6,
    "status": "watch",
-   "status_reason": "a 25bp cut on 2020-04-17 took it from 18.25% to 18.00%; the rate has been unchanged in all 347 weekly rows published since",
+   "status_reason": "a 25bp cut on 2020-04-17 took it from 18.25% to 18.00%; the rate has been unchanged in all 348 weekly rows published since",
    "unit": "%"
   },
   {
@@ -1023,7 +1023,7 @@
    "kind": "reading",
    "label": "USD/INR",
    "latest": {
-    "change": 0.131,
+    "change": 0.461,
     "date": "2026-12-24",
     "value": 92.8311
    },
@@ -1055,9 +1055,9 @@
    "kind": "reading",
    "label": "Term spread (10y − 91d)",
    "latest": {
-    "change": -0.17,
-    "date": "2026-12-11",
-    "value": 1.06
+    "change": 0.02,
+    "date": "2026-12-18",
+    "value": 1.08
    },
    "links": {
     "csv": "series/termspread.csv",
@@ -1069,9 +1069,9 @@
    "series": "term_spread",
    "source": "derived (r10)",
    "stale": false,
-   "stale_days": 13,
+   "stale_days": 6,
    "status": "good",
-   "status_reason": "+1.06pp - normally sloped",
+   "status_reason": "+1.08pp - normally sloped",
    "unit": "pp"
   },
   {
@@ -1119,9 +1119,9 @@
    "kind": "reading",
    "label": "SCB investments growth",
    "latest": {
-    "change": -0.35,
-    "date": "2026-11-30",
-    "value": 10.48
+    "change": 0.48,
+    "date": "2026-12-15",
+    "value": 10.96
    },
    "links": {
     "csv": "series/invest.csv",
@@ -1133,9 +1133,9 @@
    "series": "invest_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 24,
+   "stale_days": 9,
    "status": "good",
-   "status_reason": "10.5% - banks funding government borrowing at a normal pace",
+   "status_reason": "11.0% - banks funding government borrowing at a normal pace",
    "unit": "%"
   },
   {
@@ -1151,9 +1151,9 @@
    "kind": "reading",
    "label": "Non-food credit growth",
    "latest": {
-    "change": 0.97,
-    "date": "2026-11-30",
-    "value": 20.06
+    "change": -0.7,
+    "date": "2026-12-15",
+    "value": 19.36
    },
    "links": {
     "csv": "series/nonfood.csv",
@@ -1165,9 +1165,9 @@
    "series": "nonfood_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 24,
-   "status": "bad",
-   "status_reason": "20.1% - credit boom - systemic risk",
+   "stale_days": 9,
+   "status": "watch",
+   "status_reason": "19.4% - very fast non-food credit growth",
    "unit": "%"
   },
   {
@@ -1183,9 +1183,9 @@
    "kind": "reading",
    "label": "Food credit growth",
    "latest": {
-    "change": 0.08,
-    "date": "2026-11-30",
-    "value": 72.81
+    "change": -10.27,
+    "date": "2026-12-15",
+    "value": 62.54
    },
    "links": {
     "csv": "series/food.csv",
@@ -1197,9 +1197,9 @@
    "series": "food_yoy",
    "source": "RBI r9",
    "stale": false,
-   "stale_days": 24,
+   "stale_days": 9,
    "status": "watch",
-   "status_reason": "72.8% - food credit surging - heavy procurement financing",
+   "status_reason": "62.5% - food credit surging - heavy procurement financing",
    "unit": "%"
   },
   {
@@ -1477,17 +1477,17 @@
   ],
   "dataset_as_of": "2026-12-24",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-12-13",
+   "daily": "2026-12-20",
    "fortnightly": "2026-12-15",
    "monthly": "2026-11-30",
    "quarterly": "2026-07-01",
-   "weekly": "2026-12-11"
+   "weekly": "2026-12-18"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-24T13:32:31Z",
+  "retrieved_at": "2026-12-25T13:21:27Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

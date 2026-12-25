@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-18",
  "tolerance_pct": 0.01,
  "summary": {
   "checks": 19,
@@ -22,7 +22,7 @@
    "description": "currency with public + demand + time + other deposits = M3",
    "status": "pass",
    "residual": 3e-06,
-   "detail": "33,924,025 vs 33,924,024"
+   "detail": "33,584,514 vs 33,584,513"
   },
   {
    "id": "m3_sources",
@@ -33,8 +33,8 @@
    ],
    "description": "net bank credit to govt + credit to commercial sector + net FX assets + govt currency liability - non-monetary liabilities = M3",
    "status": "pass",
-   "residual": 0.0,
-   "detail": "33,924,024 vs 33,924,024"
+   "residual": 3e-06,
+   "detail": "33,584,514 vs 33,584,513"
   },
   {
    "id": "m1_against_m3",
@@ -45,7 +45,7 @@
    "description": "(currency with public + demand deposits + other deposits with RBI) + time deposits = M3",
    "status": "pass",
    "residual": 3e-06,
-   "detail": "33,924,025 vs 33,924,024"
+   "detail": "33,584,514 vs 33,584,513"
   },
   {
    "id": "rm_components",
@@ -57,7 +57,7 @@
    "description": "currency in circulation + bankers' deposits + other deposits = reserve money",
    "status": "pass",
    "residual": 0.0,
-   "detail": "5,491,649 vs 5,491,649"
+   "detail": "5,468,403 vs 5,468,403"
   },
   {
    "id": "rm_sources",
@@ -67,8 +67,8 @@
    ],
    "description": "net RBI credit to govt + RBI credit to banks & commercial sector + net FX assets + govt currency liabilities - non-monetary liabilities = reserve money",
    "status": "pass",
-   "residual": 0.0,
-   "detail": "5,491,649 vs 5,491,649"
+   "residual": 1.8e-05,
+   "detail": "5,468,404 vs 5,468,403"
   },
   {
    "id": "scb_food_nonfood",
@@ -80,8 +80,8 @@
    ],
    "description": "food credit + non-food credit = bank credit",
    "status": "pass",
-   "residual": 4e-06,
-   "detail": "23,488,439 vs 23,488,440"
+   "residual": 0.0,
+   "detail": "23,543,536 vs 23,543,536"
   },
   {
    "id": "scb_deposits",
@@ -92,7 +92,7 @@
    "description": "demand deposits + time deposits = aggregate deposits",
    "status": "pass",
    "residual": 0.0,
-   "detail": "28,335,254 vs 28,335,254"
+   "detail": "28,049,514 vs 28,049,514"
   },
   {
    "id": "scb_investments",
@@ -103,7 +103,7 @@
    "description": "government securities + other approved securities = investments",
    "status": "pass",
    "residual": 0.0,
-   "detail": "7,607,864 vs 7,607,864"
+   "detail": "7,635,873 vs 7,635,873"
   },
   {
    "id": "notes_split",
@@ -138,8 +138,8 @@
    ],
    "description": "each tenor total = banks + primary dealers + state govts + others",
    "status": "pass",
-   "residual": 0.0,
-   "detail": "91d: 250,864 vs 250,864; 182d: 219,613 vs 219,613; 364d: 360,018 vs 360,018"
+   "residual": 0.000277,
+   "detail": "91d: 247,379 vs 247,379; 182d: 221,513 vs 221,513; 364d: 360,447 vs 360,448"
   },
   {
    "id": "repo_cross_feed",
@@ -182,8 +182,8 @@
    ],
    "description": "weekly WSS INR/US$ = portal daily FBIL reference rate",
    "status": "pass",
-   "residual": 0.141424,
-   "detail": "different observation dates (2026-12-11 weekly vs 2026-12-24 daily) - values 92.7000 vs 92.8311, consistent"
+   "residual": 0.499188,
+   "detail": "different observation dates (2026-12-18 weekly vs 2026-12-24 daily) - values 92.3700 vs 92.8311, consistent"
   },
   {
    "id": "cpi_published_vs_derived",

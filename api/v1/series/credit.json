@@ -10,6 +10,13 @@
   "group": "Credit",
   "history": [
    {
+    "change": -0.73,
+    "date": "2026-12-15",
+    "prev": 20.27,
+    "previous": 20.27,
+    "value": 19.54
+   },
+   {
     "change": 0.96,
     "date": "2026-11-30",
     "prev": 19.31,
@@ -141,13 +148,6 @@
     "prev": 13.57,
     "previous": 13.57,
     "value": 14.49
-   },
-   {
-    "change": -0.41,
-    "date": "2026-02-15",
-    "prev": 13.98,
-    "previous": 13.98,
-    "value": 13.57
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "Bank credit growth",
   "latest": {
-   "change": 0.96,
-   "date": "2026-11-30",
-   "value": 20.27
+   "change": -0.73,
+   "date": "2026-12-15",
+   "value": 19.54
   },
   "links": {
    "csv": "series/credit.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2019-03-15",
-    14.49
-   ],
    [
     "2019-03-29",
     13.29
@@ -965,6 +961,10 @@
    [
     "2026-11-30",
     20.27
+   ],
+   [
+    "2026-12-15",
+    19.54
    ]
   ],
   "release_date": null,
@@ -972,9 +972,9 @@
   "series": "credit_yoy",
   "source": "RBI r9",
   "stale": false,
-  "stale_days": 24,
-  "status": "bad",
-  "status_reason": "20.3% - credit boom - systemic risk",
+  "stale_days": 9,
+  "status": "watch",
+  "status_reason": "19.5% - very fast credit growth",
   "unit": "%"
  },
  "meta": {
@@ -995,17 +995,17 @@
   ],
   "dataset_as_of": "2026-12-24",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-12-13",
+   "daily": "2026-12-20",
    "fortnightly": "2026-12-15",
    "monthly": "2026-11-30",
    "quarterly": "2026-07-01",
-   "weekly": "2026-12-11"
+   "weekly": "2026-12-18"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-24T13:32:31Z",
+  "retrieved_at": "2026-12-25T13:21:27Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

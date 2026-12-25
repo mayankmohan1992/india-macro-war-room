@@ -10,6 +10,13 @@
   "group": "Credit",
   "history": [
    {
+    "change": -10.27,
+    "date": "2026-12-15",
+    "prev": 72.81,
+    "previous": 72.81,
+    "value": 62.54
+   },
+   {
     "change": 0.08,
     "date": "2026-11-30",
     "prev": 72.73,
@@ -141,13 +148,6 @@
     "prev": 79.79,
     "previous": 79.79,
     "value": 94.22
-   },
-   {
-    "change": 14.26,
-    "date": "2026-02-15",
-    "prev": 65.53,
-    "previous": 65.53,
-    "value": 79.79
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "Food credit growth",
   "latest": {
-   "change": 0.08,
-   "date": "2026-11-30",
-   "value": 72.81
+   "change": -10.27,
+   "date": "2026-12-15",
+   "value": 62.54
   },
   "links": {
    "csv": "series/food.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2019-03-15",
-    24.92
-   ],
    [
     "2019-03-29",
     -0.9
@@ -965,6 +961,10 @@
    [
     "2026-11-30",
     72.81
+   ],
+   [
+    "2026-12-15",
+    62.54
    ]
   ],
   "release_date": null,
@@ -972,9 +972,9 @@
   "series": "food_yoy",
   "source": "RBI r9",
   "stale": false,
-  "stale_days": 24,
+  "stale_days": 9,
   "status": "watch",
-  "status_reason": "72.8% - food credit surging - heavy procurement financing",
+  "status_reason": "62.5% - food credit surging - heavy procurement financing",
   "unit": "%"
  },
  "meta": {
@@ -995,17 +995,17 @@
   ],
   "dataset_as_of": "2026-12-24",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-12-13",
+   "daily": "2026-12-20",
    "fortnightly": "2026-12-15",
    "monthly": "2026-11-30",
    "quarterly": "2026-07-01",
-   "weekly": "2026-12-11"
+   "weekly": "2026-12-18"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-24T13:32:31Z",
+  "retrieved_at": "2026-12-25T13:21:27Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

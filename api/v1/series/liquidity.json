@@ -10,6 +10,55 @@
   "group": "Liquidity",
   "history": [
    {
+    "change": -1167.409,
+    "date": "2026-12-20",
+    "prev": -81381.455,
+    "previous": -81381.455,
+    "value": -82548.864
+   },
+   {
+    "change": -4859.682,
+    "date": "2026-12-19",
+    "prev": -76521.773,
+    "previous": -76521.773,
+    "value": -81381.455
+   },
+   {
+    "change": -4592.228,
+    "date": "2026-12-18",
+    "prev": -71929.545,
+    "previous": -71929.545,
+    "value": -76521.773
+   },
+   {
+    "change": -409.409,
+    "date": "2026-12-17",
+    "prev": -71520.136,
+    "previous": -71520.136,
+    "value": -71929.545
+   },
+   {
+    "change": 10471.137,
+    "date": "2026-12-16",
+    "prev": -81991.273,
+    "previous": -81991.273,
+    "value": -71520.136
+   },
+   {
+    "change": -5174.637,
+    "date": "2026-12-15",
+    "prev": -76816.636,
+    "previous": -76816.636,
+    "value": -81991.273
+   },
+   {
+    "change": -1540.409,
+    "date": "2026-12-14",
+    "prev": -75276.227,
+    "previous": -75276.227,
+    "value": -76816.636
+   },
+   {
     "change": -3647.182,
     "date": "2026-12-13",
     "prev": -71629.045,
@@ -99,55 +148,6 @@
     "prev": -100666.318,
     "previous": -100666.318,
     "value": -95771.955
-   },
-   {
-    "change": 4732.591,
-    "date": "2026-11-30",
-    "prev": -105398.909,
-    "previous": -105398.909,
-    "value": -100666.318
-   },
-   {
-    "change": 3342.409,
-    "date": "2026-11-29",
-    "prev": -108741.318,
-    "previous": -108741.318,
-    "value": -105398.909
-   },
-   {
-    "change": 6401.409,
-    "date": "2026-11-28",
-    "prev": -115142.727,
-    "previous": -115142.727,
-    "value": -108741.318
-   },
-   {
-    "change": 8542.046,
-    "date": "2026-11-27",
-    "prev": -123684.773,
-    "previous": -123684.773,
-    "value": -115142.727
-   },
-   {
-    "change": 7473.136,
-    "date": "2026-11-26",
-    "prev": -131157.909,
-    "previous": -131157.909,
-    "value": -123684.773
-   },
-   {
-    "change": 7472.273,
-    "date": "2026-11-25",
-    "prev": -138630.182,
-    "previous": -138630.182,
-    "value": -131157.909
-   },
-   {
-    "change": 3708.727,
-    "date": "2026-11-24",
-    "prev": -142338.909,
-    "previous": -142338.909,
-    "value": -138630.182
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "Liquidity (1-month avg net ops)",
   "latest": {
-   "change": -3647.182,
-   "date": "2026-12-13",
-   "value": -75276.227
+   "change": -1167.409,
+   "date": "2026-12-20",
+   "value": -82548.864
   },
   "links": {
    "csv": "series/liquidity.csv",
@@ -166,34 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2026-05-28",
-    -183553.045
-   ],
-   [
-    "2026-05-29",
-    -177626.227
-   ],
-   [
-    "2026-05-30",
-    -177737.545
-   ],
-   [
-    "2026-05-31",
-    -178970.0
-   ],
-   [
-    "2026-06-01",
-    -173590.136
-   ],
-   [
-    "2026-06-02",
-    -169953.773
-   ],
-   [
-    "2026-06-03",
-    -168210.091
-   ],
    [
     "2026-06-04",
     -167738.273
@@ -965,6 +937,34 @@
    [
     "2026-12-13",
     -75276.227
+   ],
+   [
+    "2026-12-14",
+    -76816.636
+   ],
+   [
+    "2026-12-15",
+    -81991.273
+   ],
+   [
+    "2026-12-16",
+    -71520.136
+   ],
+   [
+    "2026-12-17",
+    -71929.545
+   ],
+   [
+    "2026-12-18",
+    -76521.773
+   ],
+   [
+    "2026-12-19",
+    -81381.455
+   ],
+   [
+    "2026-12-20",
+    -82548.864
    ]
   ],
   "release_date": null,
@@ -972,9 +972,9 @@
   "series": "laf_net_30d",
   "source": "RBI r8",
   "stale": false,
-  "stale_days": 11,
+  "stale_days": 4,
   "status": "good",
-  "status_reason": "-75,276 cr (-0.8 lakh cr), +398,140 cr vs 3 months ago - liquidity easing - the 1-month average is over ₹25k cr less absorbed than a quarter ago",
+  "status_reason": "-82,549 cr (-0.8 lakh cr), +406,117 cr vs 3 months ago - liquidity easing - the 1-month average is over ₹25k cr less absorbed than a quarter ago",
   "unit": "₹ crore"
  },
  "meta": {
@@ -995,17 +995,17 @@
   ],
   "dataset_as_of": "2026-12-24",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-12-13",
+   "daily": "2026-12-20",
    "fortnightly": "2026-12-15",
    "monthly": "2026-11-30",
    "quarterly": "2026-07-01",
-   "weekly": "2026-12-11"
+   "weekly": "2026-12-18"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-24T13:32:31Z",
+  "retrieved_at": "2026-12-25T13:21:27Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

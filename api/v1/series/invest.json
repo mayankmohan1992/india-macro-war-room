@@ -10,6 +10,13 @@
   "group": "Credit",
   "history": [
    {
+    "change": 0.48,
+    "date": "2026-12-15",
+    "prev": 10.48,
+    "previous": 10.48,
+    "value": 10.96
+   },
+   {
     "change": -0.35,
     "date": "2026-11-30",
     "prev": 10.83,
@@ -141,13 +148,6 @@
     "prev": 3.03,
     "previous": 3.03,
     "value": 3.25
-   },
-   {
-    "change": 1.02,
-    "date": "2026-02-15",
-    "prev": 2.01,
-    "previous": 2.01,
-    "value": 3.03
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "SCB investments growth",
   "latest": {
-   "change": -0.35,
-   "date": "2026-11-30",
-   "value": 10.48
+   "change": 0.48,
+   "date": "2026-12-15",
+   "value": 10.96
   },
   "links": {
    "csv": "series/invest.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2019-03-15",
-    1.78
-   ],
    [
     "2019-03-29",
     1.89
@@ -965,6 +961,10 @@
    [
     "2026-11-30",
     10.48
+   ],
+   [
+    "2026-12-15",
+    10.96
    ]
   ],
   "release_date": null,
@@ -972,9 +972,9 @@
   "series": "invest_yoy",
   "source": "RBI r9",
   "stale": false,
-  "stale_days": 24,
+  "stale_days": 9,
   "status": "good",
-  "status_reason": "10.5% - banks funding government borrowing at a normal pace",
+  "status_reason": "11.0% - banks funding government borrowing at a normal pace",
   "unit": "%"
  },
  "meta": {
@@ -995,17 +995,17 @@
   ],
   "dataset_as_of": "2026-12-24",
   "dataset_as_of_by_frequency": {
-   "daily": "2026-12-13",
+   "daily": "2026-12-20",
    "fortnightly": "2026-12-15",
    "monthly": "2026-11-30",
    "quarterly": "2026-07-01",
-   "weekly": "2026-12-11"
+   "weekly": "2026-12-18"
   },
   "docs": "docs/API.md",
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-24T13:32:31Z",
+  "retrieved_at": "2026-12-25T13:21:27Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }
