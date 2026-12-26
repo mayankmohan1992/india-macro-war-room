@@ -11,7 +11,7 @@ liquidity,Liquidity (1-month avg net ops),-82548.864,₹ crore,2026-12-20,good,-
 callmoney,Call money rate,6.01,%,2026-12-18,good,0.08
 gsec,10-year G-sec yield,7.21,%,2026-12-18,watch,0.01
 fxa,Net FX assets (banking sector),5.35,%,2026-12-15,good,-2.42
-fca,RBI foreign currency assets,6.88,%,2026-12-11,good,-0.54
+fca,RBI foreign currency assets,7.86,%,2026-12-18,good,0.98
 tbill,T-bill outstanding,829340.0,₹ crore,2026-12-18,watch,-1155.0
 cdout,CD outstanding,613802.0,₹ crore,2026-12-15,good,-22804.0
 cpout,Commercial paper outstanding,609635.0,₹ crore,2026-12-15,good,-34152.0
@@ -25,18 +25,18 @@ cpirural,CPI rural,6.72,%,2026-11-30,bad,0.18
 cpiurban,CPI urban,5.49,%,2026-11-30,watch,0.08
 m1,M1 (narrow money) growth,14.32,%,2026-12-15,good,-0.83
 moneymult,Money multiplier,6.14,x,2026-12-15,good,-0.04
-bankdep,Bankers' deposits with RBI,15.24,%,2026-12-11,good,-1.86
+bankdep,Bankers' deposits with RBI,11.12,%,2026-12-18,good,-4.12
 rbicredit,RBI credit to the Centre,93392.0,₹ crore,2026-04-17,watch,-6882.0
-rupeesec,RBI rupee securities,19.1,%,2026-12-11,watch,-2.56
+rupeesec,RBI rupee securities,15.8,%,2026-12-18,watch,-3.3
 crr,Cash Reserve Ratio,3.0,%,2026-12-18,good,
 slr,Statutory Liquidity Ratio,18.0,%,2026-12-18,watch,
 usdinr,USD/INR,92.8311,₹,2026-12-24,good,0.461
 termspread,Term spread (10y − 91d),1.08,pp,2026-12-18,good,0.02
-gold,RBI gold holdings,-9.49,%,2026-12-11,bad,-2.13
+gold,RBI gold holdings,-12.66,%,2026-12-18,bad,-3.17
 invest,SCB investments growth,10.96,%,2026-12-15,good,0.48
 nonfood,Non-food credit growth,19.36,%,2026-12-15,watch,-0.7
 food,Food credit growth,62.54,%,2026-12-15,watch,-10.27
-notes,Notes in circulation growth,14.05,%,2026-12-11,bad,-0.25
+notes,Notes in circulation growth,13.68,%,2026-12-18,watch,-0.37
 ur,Unemployment rate (15+),4.7,%,2026-11-01,good,-0.2
 lfpr,Labour force participation (15+),56.3,%,2026-11-01,good,0.6
 wpr,Worker population ratio (15+),53.7,%,2026-11-01,good,0.7

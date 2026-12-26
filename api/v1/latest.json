@@ -1,13 +1,13 @@
 {
  "latest": {
   "bankdep": {
-   "change": -1.86,
-   "date": "2026-12-11",
+   "change": -4.12,
+   "date": "2026-12-18",
    "kind": "reading",
    "label": "Bankers' deposits with RBI",
    "status": "good",
    "unit": "%",
-   "value": 15.24
+   "value": 11.12
   },
   "callmoney": {
    "change": 0.08,
@@ -100,13 +100,13 @@
    "value": 16.23
   },
   "fca": {
-   "change": -0.54,
-   "date": "2026-12-11",
+   "change": 0.98,
+   "date": "2026-12-18",
    "kind": "reading",
    "label": "RBI foreign currency assets",
    "status": "good",
    "unit": "%",
-   "value": 6.88
+   "value": 7.86
   },
   "food": {
    "change": -10.27,
@@ -136,13 +136,13 @@
    "value": 5.35
   },
   "gold": {
-   "change": -2.13,
-   "date": "2026-12-11",
+   "change": -3.17,
+   "date": "2026-12-18",
    "kind": "reading",
    "label": "RBI gold holdings",
    "status": "bad",
    "unit": "%",
-   "value": -9.49
+   "value": -12.66
   },
   "gsec": {
    "change": 0.01,
@@ -244,13 +244,13 @@
    "value": 19.36
   },
   "notes": {
-   "change": -0.25,
-   "date": "2026-12-11",
+   "change": -0.37,
+   "date": "2026-12-18",
    "kind": "reading",
    "label": "Notes in circulation growth",
-   "status": "bad",
+   "status": "watch",
    "unit": "%",
-   "value": 14.05
+   "value": 13.68
   },
   "oppi": {
    "change": 0.68,
@@ -289,13 +289,13 @@
    "value": 13.33
   },
   "rupeesec": {
-   "change": -2.56,
-   "date": "2026-12-11",
+   "change": -3.3,
+   "date": "2026-12-18",
    "kind": "reading",
    "label": "RBI rupee securities",
    "status": "watch",
    "unit": "%",
-   "value": 19.1
+   "value": 15.8
   },
   "slr": {
    "change": null,
@@ -434,7 +434,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-25T13:21:27Z",
+  "retrieved_at": "2026-12-26T12:41:58Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }

@@ -10,6 +10,13 @@
   "group": "Fiscal",
   "history": [
    {
+    "change": -3.3,
+    "date": "2026-12-18",
+    "prev": 19.1,
+    "previous": 19.1,
+    "value": 15.8
+   },
+   {
     "change": -2.56,
     "date": "2026-12-11",
     "prev": 21.66,
@@ -141,13 +148,6 @@
     "prev": 28.4,
     "previous": 28.4,
     "value": 29.13
-   },
-   {
-    "change": 0.22,
-    "date": "2026-07-31",
-    "prev": 28.18,
-    "previous": 28.18,
-    "value": 28.4
    }
   ],
   "history_kind": "reading",
@@ -156,9 +156,9 @@
   "kind": "reading",
   "label": "RBI rupee securities",
   "latest": {
-   "change": -2.56,
-   "date": "2026-12-11",
-   "value": 19.1
+   "change": -3.3,
+   "date": "2026-12-18",
+   "value": 15.8
   },
   "links": {
    "csv": "series/rupeesec.csv",
@@ -166,10 +166,6 @@
   },
   "period_label": null,
   "points": [
-   [
-    "2022-05-13",
-    3.18
-   ],
    [
     "2022-05-20",
     0.15
@@ -1125,6 +1121,10 @@
    [
     "2026-12-11",
     19.1
+   ],
+   [
+    "2026-12-18",
+    15.8
    ]
   ],
   "release_date": null,
@@ -1132,9 +1132,9 @@
   "series": "rupeesec_yoy",
   "source": "RBI r39",
   "stale": false,
-  "stale_days": 13,
+  "stale_days": 6,
   "status": "watch",
-  "status_reason": "19.1% - fast growth - heavy government paper absorption",
+  "status_reason": "15.8% - fast growth - heavy government paper absorption",
   "unit": "%"
  },
  "meta": {
@@ -1165,7 +1165,7 @@
   "indicators": 45,
   "license": "Code: MIT. Data: compiled from RBI public publications, with attribution.",
   "provenance": "Compiled from RBI public publications. Not an official RBI product: verify anything critical at the source. Figures may be revised by the publisher without notice.",
-  "retrieved_at": "2026-12-25T13:21:27Z",
+  "retrieved_at": "2026-12-26T12:41:58Z",
   "source": "Reserve Bank of India — Database on Indian Economy (DBIE)",
   "source_url": "https://data.rbi.org.in/"
  }
